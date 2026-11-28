@@ -21,8 +21,11 @@ Documentacao/
   Auditoria/                           medições que fizemos antes de propor (ALGLIB e dados do WIN$)
 Proposta/                              texto da proposta entregue na primeira etapa
 Apresentacao/Proposta/                 slides da proposta (HTML e PDF)
+Apresentacao/Final/                    slides do trabalho final (HTML e PDF)
 Testes/                                uma pasta por teste, com descrição, parâmetros, relatório, CSVs e diário
 ```
+
+A apresentação final está em `Apresentacao/Final/`. O HTML abre em qualquer navegador e tem modo de apresentação (tecla F); o PDF tem as mesmas 12 lâminas.
 
 ## Como o robô funciona
 
