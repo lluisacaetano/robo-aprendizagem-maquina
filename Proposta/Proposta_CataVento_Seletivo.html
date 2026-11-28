@@ -75,161 +75,142 @@
 
 <div class="eyebrow">Proposta de trabalho · Modelagem e Projeto de Algoritmos para o Mercado Financeiro</div>
 <h1>Cata-vento Seletivo</h1>
-<p class="sub">Robô de day trade no Mini Índice, escrito em MQL5 para rodar no MetaTrader 5, que usa Random Forest para escolher quais sinais operar, com retreino em janela móvel feito dentro do próprio robô</p>
+<p class="sub">Robô de day trade no Mini Índice: uma regra propõe as entradas, e um Random Forest escolhe quais operar.</p>
 
-<!-- ============================================================ -->
 <h2><span class="n">4.1</span>Título e identificação</h2>
 <table class="ident">
-  <tr><td>Título</td><td><b>Cata-vento Seletivo</b>: robô de day trade no Índice Futuro (WIN) para MetaTrader 5, com filtro de sinais por Random Forest retreinado em janela móvel (<i>walk-forward</i>)</td></tr>
+  <tr><td>Título</td><td><b>Cata-vento Seletivo</b>: robô de day trade no Índice Futuro com filtro de sinais por Random Forest em janela móvel</td></tr>
   <tr><td>Integrantes</td><td>Luisa Caetano Araujo · RA 0076937<br>Raíssa Faria Ferreira · RA 0070311</td></tr>
   <tr><td>Disciplina</td><td>Modelagem e Projeto de Algoritmos para o Mercado Financeiro</td></tr>
   <tr><td>Professor</td><td>Dr. Alexandre Pimenta</td></tr>
   <tr><td>Data de entrega</td><td>03/11/2026</td></tr>
-  <tr><td>Etapa</td><td>Proposta conceitual e metodológica. A implementação em MQL5 é a próxima etapa</td></tr>
-  <tr><td>Plataforma</td><td>MetaTrader 5: Expert Advisor em MQL5, Random Forest da biblioteca ALGLIB que acompanha o MT5, backtest no Testador de Estratégias</td></tr>
+  <tr><td>Etapa</td><td>Proposta conceitual e metodológica. A implementação é a próxima etapa</td></tr>
+  <tr><td>Plataforma</td><td>MetaTrader 5, MQL5 e biblioteca ALGLIB</td></tr>
 </table>
 
-<!-- ============================================================ -->
 <h2><span class="n">4.2</span>Objetivo e justificativa</h2>
 
 <h3>Objetivo específico do robô</h3>
-<p>Operar day trade no <b>Mini Índice Futuro da B3</b> (série contínua <code>WIN$</code> no backtest), no tempo gráfico de <b>15 minutos</b>. Uma regra de seguimento de tendência baseada no <b>DMI/ADX</b> gera os <i>candidatos</i> a entrada. Um classificador <b>Random Forest</b> estima, para cada candidato, a probabilidade de a operação atingir o alvo antes do stop, e o robô só entra quando essa probabilidade passa de um limiar <i>p*</i>. O modelo é <b>retreinado a cada 20 pregões</b> (cerca de um mês) com os 120 pregões imediatamente anteriores.</p>
-<p>Todo o sistema é um único <b>Expert Advisor em MQL5</b>: a regra, as variáveis, a rotulagem, o treino do Random Forest, a escolha do limiar e a execução das ordens rodam dentro do MetaTrader 5. Não há etapa fora da plataforma. Assim, o mesmo arquivo que é testado no Testador de Estratégias é o que vai operar na conta.</p>
+<p>Operar day trade no <b>Mini Índice Futuro da B3</b> (<code>WIN$</code> no backtest), em barras de <b>15 minutos</b>. Uma regra de tendência baseada em <b>DMI/ADX</b> gera candidatos a entrada. Um <b>Random Forest</b> avalia cada candidato, e o robô só entra se a fração de votos <i>P</i> alcançar o limiar <i>p*</i>. O modelo é <b>retreinado a cada 20 pregões</b>, com os 120 pregões anteriores.</p>
 
-<h3>Por que usar Aprendizado de Máquina</h3>
+<h3>Por que usar aprendizado de máquina</h3>
 <ul>
-  <li><b>A mesma regra acerta em um contexto e erra em outro.</b> Um cruzamento de DI com ADX forte às 10h, logo após um gap, não é o mesmo sinal que o cruzamento às 16h num dia sem volatilidade. Uma regra fixa trata os dois igual. O modelo aprende, a partir do histórico, em quais contextos o sinal funciona.</li>
-  <li><b>As interações são não lineares.</b> "ADX alto só ajuda quando a volatilidade é média" é o tipo de condição que ninguém escreve à mão, mas que uma árvore de decisão encontra sozinha.</li>
-  <li><b>O mercado muda de regime.</b> O que separa sinal bom de sinal ruim em 2024 pode não valer em 2026. Retreinar em janela móvel mantém o modelo atualizado.</li>
+  <li><b>O sinal depende do contexto.</b> Um sinal às 10h, logo após um gap, não equivale ao mesmo sinal às 16h num dia parado. A hipótese é que o histórico revele em quais contextos ele funciona.</li>
+  <li><b>As interações não são lineares.</b> Uma árvore de decisão encontra combinações entre variáveis sem que elas sejam escritas à mão.</li>
+  <li><b>O mercado muda de regime.</b> O retreino em janela móvel mantém o modelo atualizado.</li>
 </ul>
 
 <h3>Vantagem competitiva esperada</h3>
-<ul>
-  <li><b>Menos operações ruins.</b> A regra base gera sinais em excesso de propósito. O filtro descarta os de baixa probabilidade, o que deve subir o fator de lucro e reduzir o rebaixamento, mesmo operando menos.</li>
-  <li><b>Base conhecida, com vantagem a provar.</b> A regra de entrada vem do robô <i>ADX Cata-vento</i> (Trabalho 01), que fez fator de lucro de 1,36 em 533 operações no WINV26 (77 pregões, dentro da amostra e sem custos) e 1,11 em 1.742 operações no <code>WIN$</code> em 2026, também sem custos. Com o custo desta proposta (R$ 3 por operação), esses fatores seriam 1,13 e 0,92. Uma medição preliminar e simplificada da regra desta proposta, sem o filtro e em barras de 1 minuto, deu 1,09 sem custos e 1,03 com custos de 2023 a 2026. A margem é fina, e é por isso que o filtro precisa operar menos e melhor: essa é a hipótese a testar.</li>
-  <li><b>Validação honesta.</b> No Trabalho 01, o resultado principal foi medido no próprio WINV26, sem período fora da amostra planejado, porque o contrato vence e o histórico some. O teste posterior no <code>WIN$</code> em 2026 ajuda, mas não é totalmente inédito. A série contínua permite dezenas de meses realmente fora da amostra.</li>
-  <li><b>Decisão explicável.</b> A importância das variáveis dá uma indicação do que o modelo está usando. Se ele passar a depender de algo sem sentido econômico, isso aparece.</li>
-</ul>
+<p style="break-after:avoid">O filtro deve reduzir as operações ruins, subindo o fator de lucro e baixando o rebaixamento. Essa vantagem <b>ainda precisa ser provada</b>, porque a margem da regra base é fina:</p>
+<table class="t">
+  <tr><th>Regra</th><th>Período</th><th>Fator de lucro sem custos</th><th>Com R$ 3 por operação</th></tr>
+  <tr><td>Trabalho 01</td><td>WINV26, 77 pregões, 533 operações</td><td class="num">1,36</td><td class="num">1,13</td></tr>
+  <tr><td>Trabalho 01</td><td><code>WIN$</code> em 2026, 1.742 operações</td><td class="num">1,11</td><td class="num">0,92</td></tr>
+  <tr><td>Esta proposta, sem filtro</td><td><code>WIN$</code>, jan/2023 a out/2026, 2.736 operações</td><td class="num">1,09</td><td class="num">1,03</td></tr>
+</table>
+<p>A última linha é uma simulação preliminar em barras de 1 minuto, não um teste no Testador de Estratégias. Com custos, 2025 e 2026 ficaram abaixo de 1 (0,96 e 0,998). O desempenho do filtro ainda não foi medido.</p>
 
 <h3>Oportunidade de mercado</h3>
-<p>O Mini Índice é um dos contratos mais negociados da B3. Tem liquidez alta durante todo o pregão, margem baixa e valor de <b>R$ 0,20 por ponto</b> (variação mínima de 5 pontos), o que permite operar com capital pequeno e dimensionar posição em passos finos. O índice brasileiro tem movimentos intradiários direcionais frequentes, que são o terreno de uma estratégia de tendência. A obrigação de zerar no fim do dia elimina o risco de gap noturno.</p>
+<ul>
+  <li>O Mini Índice é um dos contratos mais negociados da B3 e tem margem baixa.</li>
+  <li>Vale <b>R$ 0,20 por ponto</b>, com variação mínima de 5 pontos (B3).</li>
+  <li>Como é day trade, não há risco de gap noturno.</li>
+</ul>
 
-<!-- ============================================================ -->
 <h2><span class="n">4.3</span>Descrição da estratégia</h2>
 
 <h3>Fundamentos</h3>
-<p>A estratégia segue tendência e tem duas camadas. A <b>camada de regra</b> usa o sistema DMI de Wilder: <b>DI+ e DI−</b> dizem <i>para onde</i> (qual lado manda) e o <b>ADX</b> diz se há força. O <b>ATR</b> mede a volatilidade corrente e define o tamanho do stop e do alvo. A <b>camada de aprendizado</b> recebe cada sinal da regra e decide se ele vale a pena naquele contexto.</p>
+<p>A estratégia segue tendência, com o sistema DMI de Wilder (1978), e tem duas camadas: a <b>regra</b> define o lado e gera candidatos em excesso; o <b>modelo</b> decide quais vale operar. O ADX mínimo é 20, e não o 25 do Trabalho 01, justamente para gerar mais candidatos.</p>
 
 <h3>Indicadores técnicos</h3>
 <table class="t">
-  <tr><th>Indicador</th><th>Uso na regra</th><th>Uso como variável do modelo</th></tr>
-  <tr><td>DI+ / DI− (12)</td><td>Lado dominante define compra ou venda</td><td>Diferença DI+ − DI−, no sentido da operação</td></tr>
-  <tr><td>ADX (12)</td><td>Filtro mínimo de força (ADX ≥ 20)</td><td>Nível e inclinação do ADX</td></tr>
-  <tr><td>ATR (14)</td><td>Escala stop, alvo e trava no zero a zero</td><td>ATR relativo ao preço e seu percentil recente</td></tr>
-  <tr><td>VWAP do dia</td><td>—</td><td>Distância do preço à VWAP, em ATRs</td></tr>
+  <tr><th>Indicador</th><th>Função na regra</th><th>Função no modelo</th></tr>
+  <tr><td>DI+ / DI− (12)</td><td>Lado dominante: compra ou venda</td><td>Diferença DI+ − DI−, no sentido da operação</td></tr>
+  <tr><td>ADX (12)</td><td>Força mínima: ADX ≥ 20 e subindo</td><td>Nível e inclinação</td></tr>
+  <tr><td>ATR (14)</td><td>Escala stop, alvo e zero a zero</td><td>ATR relativo ao preço e seu percentil</td></tr>
+  <tr><td>VWAP do dia</td><td>Não usada</td><td>Distância do preço à VWAP, em ATRs</td></tr>
 </table>
-<p>DMI 12 e ADX ≥ 20 ficam fixos. No Trabalho 01 (WINV26, sem custos), o fator de lucro ficou entre 1,24 e 1,42 com o período do DMI variando de 8 a 20, então esse valor não é crítico. O limiar 20 é mais permissivo que o clássico 25 de propósito: a regra gera mais candidatos e a floresta faz a seleção fina.</p>
+<p>O período 12 fica fixo. No Trabalho 01 (WINV26, sem custos), o fator de lucro ficou entre 1,24 e 1,42 com períodos de 8 a 20, sem indicar um valor decisivo.</p>
 
 <h3>Regras de entrada</h3>
-<p>Avaliadas apenas no fechamento de cada barra de 15 minutos, sobre barras já fechadas:</p>
+<p>Avaliadas somente no fechamento da barra de 15 minutos:</p>
 <ul>
-  <li><span class="up">Candidato de compra:</span> DI+ &gt; DI− &nbsp;e&nbsp; ADX ≥ 20 &nbsp;e&nbsp; ADX subindo em relação à barra anterior.</li>
-  <li><span class="down">Candidato de venda:</span> DI− &gt; DI+ &nbsp;e&nbsp; ADX ≥ 20 &nbsp;e&nbsp; ADX subindo em relação à barra anterior.</li>
-  <li><b>Filtro do modelo:</b> o robô entra somente se <i>P</i>(alvo antes do stop) ≥ <i>p*</i>, onde <i>P</i> vem do Random Forest e <i>p*</i> é escolhido na validação (seção 4.4).</li>
-  <li><b>Filtros operacionais:</b> horário entre 09:15 e 17:00, nenhuma posição aberta, limites diários não atingidos.</li>
+  <li><span class="up">Candidato de compra:</span> DI+ &gt; DI−, ADX ≥ 20 e ADX subindo.</li>
+  <li><span class="down">Candidato de venda:</span> DI− &gt; DI+, ADX ≥ 20 e ADX subindo.</li>
+  <li><b>Filtro do modelo:</b> <i>P</i> ≥ <i>p*</i>.</li>
+  <li><b>Filtros operacionais:</b> entre 09:15 e 17:00, sem posição aberta e com os limites do dia livres.</li>
 </ul>
 
 <h3>Regras de saída, com justificativa</h3>
 <table class="t">
   <tr><th>Saída</th><th>Regra</th><th>Justificativa</th></tr>
-  <tr><td>Stop loss</td><td>1,5 × ATR a partir da entrada</td><td>Limita a perda a um múltiplo do ruído normal do mercado. Um stop fixo em pontos fica curto em dia volátil e largo em dia calmo.</td></tr>
-  <tr><td>Take profit</td><td>3,0 × ATR a partir da entrada</td><td>Relação 2:1 entre alvo e stop, próxima da usada no Trabalho 01 (375 / 150 pontos). Com ela, basta acertar mais de 1/3 das operações para cobrir as perdas antes dos custos.</td></tr>
-  <tr><td>Trava no zero a zero</td><td>Stop vai ao preço de entrada após 1,5 × ATR a favor</td><td>Impede que uma operação que já andou a favor vire perda. No Trabalho 01 a trava melhorou o modo de entrada por estado (1,26 → 1,34, no WINV26 e sem custos).</td></tr>
-  <tr><td>Fim do pregão</td><td>Zera tudo às 17:30</td><td>É day trade: não carrega posição para o dia seguinte, o que elimina o risco de gap noturno e a margem de custódia.</td></tr>
+  <tr><td>Stop loss</td><td>1,5 × ATR</td><td>Acompanha o ruído do dia: não fica curto em dia agitado nem largo em dia calmo.</td></tr>
+  <tr><td>Take profit</td><td>3,0 × ATR</td><td>Relação 2:1. Só com alvo e stop, o empate é em 1/3 de acertos, antes dos custos.</td></tr>
+  <tr><td>Zero a zero</td><td>Stop vai à entrada após 1,5 × ATR a favor</td><td>Protege o que já andou a favor.</td></tr>
+  <tr><td>Encerramento</td><td>17:30</td><td>É day trade: nenhuma posição atravessa o pregão.</td></tr>
 </table>
-<p>As mesmas regras de saída, inclusive a trava no zero a zero, definem o <b>rótulo</b> com que o modelo é treinado (seção 4.4). Assim o modelo aprende o mesmo evento que decide o resultado da operação real.</p>
 
 <h3>Gestão de risco e tamanho de posição</h3>
 <ul>
-  <li><b>Toda ordem sai com stop e alvo</b> registrados no servidor da corretora no momento da entrada.</li>
-  <li><b>Tamanho por risco, modulado pela confiança do modelo:</b> o risco por operação é <i>R</i> = 0,25% do capital se <i>p*</i> ≤ <i>P</i> &lt; 0,65, e <i>R</i> = 0,5% se <i>P</i> ≥ 0,65. Se o limiar escolhido no ciclo for <i>p*</i> ≥ 0,65, todas as entradas usam 0,5%. Ajustar o tamanho pela probabilidade estimada segue a ideia de <i>bet sizing</i> de López de Prado (2018, cap. 10).
-    <div class="formula">contratos = max(1, min(5, ⌊ R × Capital / (1,5 × ATR × R$ 0,20) ⌋ ))</div>
-    Com capital de R$ 20.000, <i>R</i> = 0,5% e ATR de 380 pontos (mediana medida nos candidatos do <code>WIN$</code>, 2023–2026), o stop é de 570 pontos, R$ 114 por contrato: ⌊100 / 114⌋ = 0, e vale o mínimo de 1 contrato, com risco real de 0,57% do capital. Nesse capital, a fórmula dá 1 contrato em praticamente todos os casos, e o risco em reais sobe com a volatilidade. O ajuste pela confiança do modelo só passa a mudar o tamanho a partir de cerca de R$ 46 mil, quando o risco tende a ficar constante.</li>
-  <li><b>Trava diária:</b> no máximo 4 operações por dia. O robô para no dia após perder 1,5% do capital ou após 3 stops seguidos.</li>
-  <li><b>Uma posição por vez</b>, sem preço médio e sem aumentar posição perdedora.</li>
+  <li><b>Proteção:</b> toda ordem sai com stop e alvo no servidor da corretora.</li>
+  <li><b>Limites:</b> uma posição por vez, sem preço médio. No máximo 4 operações por dia. O robô para após perder 1,5% do capital ou após 3 stops seguidos.</li>
+  <li><b>Tamanho:</b> o risco <i>R</i> é de 0,25% do capital se <i>p*</i> ≤ <i>P</i> &lt; 0,65, e de 0,50% se <i>P</i> ≥ 0,65 (López de Prado, 2018, cap. 10).</li>
 </ul>
+<div class="formula">contratos = ⌊ R × Capital ÷ (1,5 × ATR × R$ 0,20) ⌋, entre 1 e 5</div>
+<p><b>Limite prático:</b> com R$ 20 mil e ATR mediano de 380 pontos, 1 contrato perde R$ 114 no stop, e a fórmula dá 1 contrato quase sempre. O risco real sobe com a volatilidade (0,57% do capital na mediana). O tamanho só muda a partir de R$ 46 mil, aproximadamente.</p>
 
-<!-- ============================================================ -->
 <h2><span class="n">4.4</span>Sistema de aprendizado de máquina</h2>
 
 <h3>Técnica escolhida: Random Forest</h3>
-<p>O problema é de <b>classificação</b>: dado o contexto do mercado no momento de um sinal, a operação vai atingir o alvo antes do stop? O Random Forest (Breiman, 2001) é um conjunto de árvores de decisão, cada uma treinada numa amostra diferente dos dados e com um subconjunto aleatório das variáveis. A probabilidade final é a fração de árvores que votam em y = 1: na ALGLIB, cada árvore cresce até a folha ficar pura, e a folha guarda só a classe. Como o treino é balanceado, <i>P</i> serve para ordenar os sinais e não é a chance real de bater o alvo; a curva de calibração acompanha essa diferença.</p>
-<p>A arquitetura é a que López de Prado (2018, cap. 3) chama de <b>meta-rotulagem</b> (<i>meta-labeling</i>): um modelo primário, aqui a regra do DMI/ADX, decide o <i>lado</i> da operação, e um modelo secundário, o Random Forest, decide <i>se</i> entra e com que tamanho. O modelo de ML não precisa prever a direção do mercado, só se aquele sinal específico costuma dar certo naquele contexto, o que é um problema bem mais fácil.</p>
-<p>Escolhemos a técnica por cinco motivos:</p>
+<p>O problema é de <b>classificação</b>: a operação bate o alvo antes do stop? O Random Forest (Breiman, 2001) combina árvores de decisão treinadas em amostras diferentes dos dados. É a <b>meta-rotulagem</b> de López de Prado (2018, cap. 3): a regra escolhe o lado, e a floresta decide se entra.</p>
+<p>Cada árvore termina numa classe e dá um voto. <i>P</i> é a fração de votos de 100 árvores. Como o treino é balanceado, <b><i>P</i> ordena os sinais, mas não é a chance real de bater o alvo</b>.</p>
+<table class="t">
+  <tr><th>Técnica</th><th>Poucos dados</th><th>Treino</th><th>Explicável</th><th>Usa o contexto</th></tr>
+  <tr><td><b>Random Forest</b></td><td>Bom</td><td>Segundos</td><td>Sim</td><td>Sim</td></tr>
+  <tr><td>Rede LSTM</td><td>Fraco</td><td>Lento</td><td>Não</td><td>Sim</td></tr>
+  <tr><td>Algoritmo Genético</td><td>Bom</td><td>Horas (estimado)</td><td>Sim</td><td>Não</td></tr>
+  <tr><td>Lógica Fuzzy</td><td>Bom</td><td>Rápido</td><td>Sim</td><td>Regras à mão</td></tr>
+</table>
 <ul>
-  <li><b>Funciona com poucos dados.</b> Seis meses geram cerca de 1.700 candidatos, mas eles são muito parecidos entre si e só cerca de 12% batem o alvo, então a informação real é bem menor que esse número. O Random Forest lida bem com esse tamanho. Uma rede LSTM precisaria de muito mais exemplos e tenderia a decorar ruído.</li>
-  <li><b>Resiste ao sobreajuste.</b> A média de muitas árvores diferentes reduz a variância de uma árvore isolada (Breiman, 2001; Hastie, Tibshirani e Friedman, 2009, cap. 15).</li>
-  <li><b>Capta interações não lineares</b> entre variáveis sem que precisemos especificá-las, e dispensa normalização.</li>
-  <li><b>Já existe pronto dentro do MetaTrader 5.</b> A <b>ALGLIB</b>, biblioteca numérica distribuída com o MT5 em <code>MQL5\Include\Math\Alglib</code>, implementa o Random Forest na classe <code>CDForest</code>: treino (<code>DFBuilderBuildRandomForest</code>), previsão de probabilidade (<code>DFProcess</code>), importância das variáveis e gravação do modelo em arquivo (<code>DFSerialize</code>). Por isso o robô inteiro pode ser escrito em MQL5, sem Python e sem bibliotecas externas.</li>
-  <li><b>Treina em segundos.</b> Com alguns milhares de exemplos e 17 variáveis, cada floresta treinou em menos de 5 segundos em teste com a ALGLIB do MT5 (até 5.000 linhas), então retreinar a cada ciclo tem custo baixo. Um Algoritmo Genético precisaria de um backtest por indivíduo, o que custaria horas por ciclo.</li>
+  <li><b>Dados:</b> 120 pregões dão cerca de 1.700 candidatos parecidos entre si. Uma LSTM tenderia a decorar ruído.</li>
+  <li><b>Sobreajuste:</b> a média de árvores diferentes reduz a variância de uma árvore isolada (Hastie, Tibshirani e Friedman, 2009, cap. 15).</li>
+  <li><b>Viabilidade:</b> a ALGLIB, que acompanha o MetaTrader 5, tem o Random Forest. Em teste, cada floresta treinou em menos de 5 segundos, com até 5.000 linhas.</li>
 </ul>
-<p>As alternativas foram descartadas por motivos específicos. <b>Redes neurais (LSTM)</b> exigem muitos dados, são lentas de treinar, sensíveis a hiperparâmetros e opacas, e em MQL5 teriam de ser escritas à mão ou treinadas fora da plataforma. O <b>Algoritmo Genético</b> otimiza parâmetros fixos, mas não olha o contexto de cada operação. A <b>Lógica Fuzzy</b> depende de funções de pertinência definidas à mão. Treinar fora (em Python) e carregar o modelo pronto no MT5 em formato ONNX também foi descartado: o modelo ficaria congelado, e o retreino a cada ciclo exigiria um processo fora da plataforma.</p>
 
 <h3>Variáveis de entrada (features)</h3>
-<p>Calculadas no fechamento da barra do sinal, só com informação disponível naquele instante. As variáveis de direção são multiplicadas pelo sentido da operação (+1 compra, −1 venda), para que "a favor" signifique o mesmo nos dois lados e um único modelo sirva para compra e venda. São 17 variáveis no total.</p>
+<p>São <b>17 variáveis</b>, calculadas na barra do sinal, só com dados do passado. O que tem direção é multiplicado pelo sentido (+1 compra, −1 venda), para que um único modelo sirva aos dois lados.</p>
 <table class="t">
-  <tr><th>Grupo</th><th>Variável</th><th>Como sai no MQL5</th></tr>
-  <tr><td>Tendência</td><td>ADX; inclinação do ADX em 3 barras; (DI+ − DI−) × sentido</td><td>buffers do mesmo indicador ADX do Trabalho 01 (<code>CopyBuffer</code>)</td></tr>
-  <tr><td>Volatilidade</td><td>ATR / preço; percentil do ATR nos últimos 20 pregões; amplitude do dia até agora em ATRs</td><td><code>iATR</code> + barras M15 (<code>CopyRates</code>)</td></tr>
-  <tr><td>Momento</td><td>Retorno das últimas 1, 4 e 16 barras × sentido, em ATRs</td><td>barras M15</td></tr>
-  <tr><td>Posição no dia</td><td>Distância à VWAP × sentido, em ATRs; posição do preço na máxima e mínima do dia (0 a 1); gap de abertura × sentido, em ATRs</td><td>VWAP calculada no robô com o volume real (<code>real_volume</code>) das barras do dia</td></tr>
-  <tr><td>Fluxo</td><td>Volume da barra ÷ média do mesmo horário nos últimos 20 pregões</td><td>barras M15</td></tr>
-  <tr><td>Calendário</td><td>Minutos desde a abertura; dia da semana</td><td><code>TimeToStruct</code></td></tr>
-  <tr><td>Sinal</td><td>Sentido (+1/−1); candidatos já ocorridos no dia</td><td>contagem pela regra, sem depender do filtro</td></tr>
+  <tr><th>Grupo</th><th>Variáveis</th><th>O que indica</th></tr>
+  <tr><td>Tendência</td><td>ADX; inclinação do ADX em 3 barras; DI+ − DI−</td><td>Força e lado da tendência</td></tr>
+  <tr><td>Volatilidade</td><td>ATR ÷ preço; percentil do ATR em 20 pregões; amplitude do dia em ATRs</td><td>Dia agitado ou calmo</td></tr>
+  <tr><td>Momento</td><td>Retorno de 1, 4 e 16 barras, em ATRs</td><td>Quanto o preço andou até o sinal</td></tr>
+  <tr><td>Posição no dia</td><td>Distância à VWAP; posição entre máxima e mínima; gap de abertura</td><td>Onde o preço está no dia</td></tr>
+  <tr><td>Fluxo</td><td>Volume ÷ média do mesmo horário em 20 pregões</td><td>Mais ou menos negócios que o normal</td></tr>
+  <tr><td>Calendário</td><td>Minutos desde a abertura; dia da semana</td><td>Quando o sinal ocorreu</td></tr>
+  <tr><td>Sinal</td><td>Sentido; candidatos já ocorridos no dia</td><td>Lado e frequência dos sinais</td></tr>
 </table>
 
-<h3>Rótulo (o que o modelo aprende)</h3>
-<p>Cada sinal da regra base no histórico é simulado com as mesmas saídas da seção 4.3 (stop, alvo, trava no zero a zero e encerramento às 17:30), numa adaptação do método das três barreiras (López de Prado, 2018, cap. 3):</p>
-<div class="formula">
-y = 1 &nbsp;se a operação sai no alvo (3,0 × ATR)<br>
-y = 0 &nbsp;se sai no stop (1,5 × ATR), na trava no zero a zero ou no encerramento das 17:30
-</div>
-<p>No histórico, <b>toda barra que satisfaz a regra vira um exemplo</b>, mesmo quando a barra anterior também era candidata. É o que acontece na operação real: se o modelo recusa um sinal, a barra seguinte é avaliada de novo. Exemplos consecutivos do mesmo movimento são parecidos entre si, por isso a validação usa sempre um bloco de tempo posterior, nunca uma amostra aleatória. Já a simulação das operações (validação e execução) respeita uma posição por vez e o limite diário de 4 operações.</p>
-<p><b>Como o robô calcula o rótulo:</b> a simulação percorre as <b>barras de 1 minuto</b> do restante do pregão (<code>CopyRates</code> em <code>PERIOD_M1</code>), e não as de 15 minutos, para saber o que foi tocado primeiro. Se uma mesma barra de 1 minuto toca o stop e o alvo, conta como stop. É uma premissa conservadora: na dúvida, o modelo aprende o pior caso.</p>
+<h3>Rótulo</h3>
+<p>Cada candidato é simulado com as mesmas saídas do robô, em barras de 1 minuto, pelo método das três barreiras (López de Prado, 2018, cap. 3). Se a mesma barra toca alvo e stop, conta como stop.</p>
+<div class="formula">y = 1 se sai no alvo<br>y = 0 se sai no stop, no zero a zero ou às 17:30</div>
+<p>Na medição preliminar, 11,9% dos candidatos saem no alvo. Outros 27,7% fecham com lucro às 17:30 e contam como y = 0. Essa definição será comparada com alternativas na implementação.</p>
 
 <h3>O que se pretende otimizar</h3>
-<ul>
-  <li><b>A seleção das operações:</b> o modelo aprende a probabilidade <i>P</i>(y = 1 | contexto).</li>
-  <li><b>O limiar de entrada <i>p*</i></b>, entre 0,40 e 0,70 em passos de 0,025 (13 valores): define quantos sinais passam pelo filtro.</li>
-  <li><b>Os hiperparâmetros do Random Forest</b>, nos termos que a ALGLIB oferece (tabela abaixo).</li>
-</ul>
-<table class="t longa">
-  <tr><th>Hiperparâmetro e função na ALGLIB</th><th>Valores</th><th>Justificativa</th></tr>
-  <tr><td>Fração do treino sorteada por árvore<br><code>DFBuilderSetSubsampleRatio</code></td><td class="num">0,20 · 0,35 · 0,50</td><td>É o principal controle de sobreajuste da ALGLIB, que não limita a profundidade das árvores. A documentação da biblioteca indica reduzir a fração para reduzir o sobreajuste. López de Prado (2018, cap. 6) recomenda o mesmo quando os exemplos se sobrepõem no tempo, como os nossos.</td></tr>
-  <tr><td>Variáveis sorteadas por divisão<br><code>DFBuilderSetRndVars</code></td><td class="num">4 (≈ √17) · 8</td><td>√p é o padrão para classificação (Hastie, Tibshirani e Friedman, 2009) e o padrão da própria ALGLIB. Junto com a fração da amostra, é o hiperparâmetro que mais muda o resultado (Probst, Wright e Boulesteix, 2019).</td></tr>
-  <tr><td>Número de árvores<br><code>DFBuilderBuildRandomForest</code></td><td class="num">100, fixo</td><td>Não precisa ser otimizado: em Brier e log loss, mais árvores não pioram; em taxa de erro e AUC pode haver pequenas oscilações, mas ajustar o número de árvores não é recomendado (Probst e Boulesteix, 2018). Acima de 64 a 128 árvores o ganho é desprezível (Oshiro, Perez e Baranauskas, 2012).</td></tr>
-  <tr><td>Semente aleatória<br><code>DFBuilderSetSeed</code></td><td class="num">fixa</td><td>O mesmo backtest dá sempre o mesmo resultado, o que permite conferir e comparar.</td></tr>
+<p>As regras de DMI/ADX e as saídas em ATR <b>ficam fixas</b>, para não multiplicar o risco de sobreajuste. A cada ciclo, são escolhidos:</p>
+<table class="t">
+  <tr><th>Parâmetro</th><th>Valores</th><th>Justificativa</th></tr>
+  <tr><td>Limiar <i>p*</i></td><td class="num">0,40 a 0,70, em passos de 0,025</td><td>Define quantos sinais passam pelo filtro.</td></tr>
+  <tr><td>Fração do treino por árvore</td><td class="num">0,20 · 0,35 · 0,50</td><td>Principal controle de sobreajuste da ALGLIB (López de Prado, 2018, cap. 6).</td></tr>
+  <tr><td>Variáveis por divisão</td><td class="num">4 (≈ √17) · 8</td><td>Junto com a fração, é o que mais muda o resultado (Probst, Wright e Boulesteix, 2019).</td></tr>
 </table>
-<ul>
-  <li><b>Desbalanceamento de classes:</b> uma medição preliminar no <code>WIN$</code> dá cerca de 12% de exemplos y = 1. A ALGLIB não aceita peso por classe, então o robô <b>replica as linhas da classe minoritária</b> (cerca de 7 vezes) só na matriz de treino, até as classes terem peso próximo, o que se aproxima do peso por classe no critério de Gini. A validação usa os dados sem réplicas.</li>
-</ul>
-<p>São 6 configurações × 13 limiares = <b>78 combinações por ciclo</b>, uma grade pequena de propósito. Quanto mais combinações se testam no mesmo trecho de dados, maior a chance de a melhor ser só sorte (Bailey <i>et al.</i>, 2014).</p>
-<p>Assim, o aprendizado de máquina otimiza a cada ciclo os parâmetros que decidem <i>se</i> a estratégia entra (o limiar <i>p*</i> e a configuração do modelo), atendendo ao requisito de usar ML para otimizar parâmetros. As regras de DMI/ADX e as saídas em ATR ficam fixas. Isso mantém o rótulo estável e evita otimizar a regra e o filtro ao mesmo tempo, o que multiplicaria o risco de sobreajuste.</p>
+<p>São <b>78 combinações por ciclo</b> (6 configurações × 13 limiares). A grade é pequena de propósito: quanto mais se testa, maior a chance de a melhor ser sorte (Bailey <i>et al.</i>, 2014). O número de árvores fica em 100 (Oshiro, Perez e Baranauskas, 2012; Probst e Boulesteix, 2018), e a semente é fixa, para o resultado ser reproduzível.</p>
 
 <h3>Função objetivo</h3>
-<p>São dois níveis. As <b>árvores</b> são construídas minimizando a impureza de Gini, o critério padrão de classificação e o que a ALGLIB usa. A <b>escolha de hiperparâmetros e limiar</b> não usa acurácia, porque acurácia alta não garante dinheiro. Ela usa o resultado financeiro das operações filtradas no trecho de validação, já com custos:</p>
-<div class="formula">
-F(θ, p*) = LucroLíquido / RebaixamentoMáximo &nbsp;&nbsp;(fator de recuperação)<br>
-<span style="color:var(--dim)">sujeito a: N ≥ 20 operações e fator de lucro ≥ 1,05; se violar, F = −1</span>
-</div>
-<ul>
-  <li><b>Fator de recuperação:</b> premia ganhar muito arriscando pouco. Maximizar só o lucro escolheria filtros que ganham com rebaixamentos insuportáveis. É a mesma métrica que o relatório do Testador de Estratégias do MT5 mostra, o que facilita conferir.</li>
-  <li><b>N ≥ 20:</b> impede que o limiar suba tanto que sobrem três operações de sorte.</li>
-  <li><b>Custos:</b> R$ 0,50 por contrato por lado de emolumentos e corretagem, mais 1 tick (5 pontos) de derrapagem por lado. É uma premissa conservadora.</li>
-  <li><b>Métricas de acompanhamento</b>, que não decidem nada: AUC, precisão e a curva de calibração das probabilidades, medidas na validação. O erro fora da bolsa (<i>out-of-bag</i>) da ALGLIB não é usado como evidência: as réplicas podem cair dos dois lados do sorteio e deixá-lo otimista. Em teste com dados aleatórios e fração 0,35, ele mostrou 7,5% de erro, quando o erro real era 50%. Pelo mesmo motivo, a importância das variáveis é só indicativa.</li>
-</ul>
+<p>As árvores minimizam a impureza de Gini. A escolha dos parâmetros usa o resultado em reais das operações filtradas na validação, porque um modelo pode acertar muito e ainda perder dinheiro:</p>
+<div class="formula">F = Lucro líquido ÷ Rebaixamento máximo (fator de recuperação)<br><span style="color:var(--dim)">sujeito a: N ≥ 20 operações e fator de lucro ≥ 1,05; se violar, F = −1</span></div>
+<p><b>Custos:</b> R$ 0,50 por contrato por lado, mais 1 tick de derrapagem por lado, o que dá R$ 3 por operação com 1 contrato.</p>
 
-<h3>Arquitetura temporal: janela móvel (walk-forward)</h3>
+<h3>Arquitetura temporal: janela móvel</h3>
 <figure>
 <svg viewBox="0 0 740 200" width="100%" role="img" aria-label="Janelas de treinamento, validação e execução deslizando no tempo">
   <style>
@@ -257,58 +238,55 @@ F(θ, p*) = LucroLíquido / RebaixamentoMáximo &nbsp;&nbsp;(fator de recuperaç
   <text class="lb" x="70" y="192">tempo →</text>
   <text class="lb" x="400" y="150">execuções concatenadas = curva fora da amostra</text>
 </svg>
-<figcaption>Janela de treinamento de 120 pregões: os 90 primeiros ajustam o modelo e os 30 últimos escolhem hiperparâmetros e limiar. Depois o modelo é retreinado nos 120 pregões completos e opera nos 20 seguintes. Tudo avança 20 pregões e o ciclo se repete.</figcaption>
+<figcaption>Cada ciclo escolhe os parâmetros em 120 pregões (90 + 30), retreina nos 120 e opera os 20 seguintes.</figcaption>
 </figure>
 <ul>
-  <li><b>Janela de treinamento:</b> 120 pregões contínuos (cerca de 6 meses e 1.700 candidatos). Os 90 primeiros treinam candidatos, e os 30 últimos, sempre posteriores, escolhem hiperparâmetros e <i>p*</i> pela função objetivo. O modelo final é retreinado nos 120 pregões com a configuração vencedora.</li>
-  <li><b>Janela de execução:</b> os 20 pregões seguintes (cerca de 1 mês). O robô opera com o modelo congelado.</li>
-  <li><b>Deslocamento:</b> ao fim de cada execução, as janelas avançam 20 pregões e o modelo é retreinado. O próprio robô faz isso, no primeiro tick do pregão, antes das 09:15 (seção 4.5).</li>
-  <li><b>Período de estudo:</b> <code>WIN$</code> M15 de janeiro de 2023 a outubro de 2026, cerca de 960 pregões e <b>~40 ciclos</b> fora da amostra.</li>
+  <li><b>Janela de treinamento:</b> 120 pregões. Os 90 primeiros treinam, e os 30 seguintes escolhem os parâmetros.</li>
+  <li><b>Modelo final:</b> a configuração vencedora é retreinada nos 120 pregões.</li>
+  <li><b>Janela de execução:</b> esse modelo opera congelado nos 20 pregões seguintes.</li>
+  <li><b>Deslocamento:</b> tudo avança 20 pregões, e as execuções formam uma só curva fora da amostra.</li>
+  <li><b>Período de estudo:</b> <code>WIN$</code> M15, de janeiro de 2023 a outubro de 2026, com ~960 pregões e ~40 ciclos.</li>
 </ul>
 
 <h3>Por que esses tamanhos de janela</h3>
 <table class="t longa">
-  <tr><th>Escolha</th><th>Justificativa</th></tr>
-  <tr><td>Treino de <b>120 pregões</b></td><td>É um meio-termo entre dois erros. Janela curta acompanha a mudança de regime, mas tem poucos exemplos e o modelo varia muito de um ciclo para o outro; janela longa é estável, mas mistura regimes que já não valem. Esse dilema é o problema central do aprendizado com <i>concept drift</i>, e janelas deslizantes de tamanho fixo são a solução clássica (Gama <i>et al.</i>, 2014). Seis meses dão cerca de 1.700 candidatos (medição preliminar; o menor valor de 2023 a 2026 foi 1.661). <b>Regra prévia:</b> se a contagem no histórico mostrar menos de 200 candidatos por janela, o treino passa para 180 pregões, decidido antes de ver qualquer resultado fora da amostra.</td></tr>
-  <tr><td>Validação de <b>30 pregões</b>, sempre depois do treino</td><td>Em série temporal, a validação tem de vir depois do treino: embaralhar os dados deixaria o modelo "ver o futuro" (Tashman, 2000; López de Prado, 2018, cap. 7). Trinta pregões é o tamanho que, com o filtro ligado, ainda deve render as 20 operações que a função objetivo exige: sem o filtro, a medição preliminar dá de 70 a 97 operações em 30 pregões.</td></tr>
-  <tr><td>Execução de <b>20 pregões</b>, avançando 20</td><td>É a análise walk-forward de Pardo (2008): otimiza num trecho, opera no trecho seguinte, que o modelo nunca viu, e repete. Como o deslocamento é igual à execução, as janelas de execução não se sobrepõem e, emendadas, formam uma única curva fora da amostra. Um mês por ciclo mantém o modelo atualizado e ainda dá cerca de 40 ciclos para avaliar.</td></tr>
-  <tr><td>Fronteira das janelas no <b>fim do pregão</b></td><td>Todo rótulo se resolve até as 17:30 do mesmo dia, então nenhum exemplo do treino usa preços da validação ou da execução. É a condição de "purga" de López de Prado (2018, cap. 7), satisfeita aqui sem precisar descartar exemplos.</td></tr>
-  <tr><td><b>Robustez</b>, não escolha</td><td>O backtest também será rodado com treino de 60 e de 250 pregões. Esses resultados serão <b>relatados, e não usados para escolher</b> a janela, porque escolher a melhor depois de ver o resultado seria sobreajuste à janela (Bailey <i>et al.</i>, 2014).</td></tr>
+  <tr><th>Escolha</th><th>Justificativa</th><th>Referência</th></tr>
+  <tr><td>Treinamento: 120 pregões</td><td>Janela curta tem poucos exemplos; janela longa mistura regimes (<i>concept drift</i>). Com menos de 200 candidatos, passaria a 180 pregões; o menor valor medido foi 1.661.</td><td>Gama <i>et al.</i>, 2014</td></tr>
+  <tr><td>Validação: 30 pregões, sempre depois</td><td>Validar antes do treino seria ver o futuro. Sem filtro, rendem de 70 a 97 operações, mas 21 de 42 validações ficam abaixo do fator de lucro de 1,05.</td><td>Tashman, 2000; López de Prado, 2018, cap. 7</td></tr>
+  <tr><td>Execução: 20 pregões, avança 20</td><td>Otimiza num trecho e opera no seguinte. As execuções não se sobrepõem.</td><td>Pardo, 2008</td></tr>
+  <tr><td>Robustez: 60 e 250 pregões</td><td>Servem só para relatar. Escolher a melhor depois seria sobreajuste à janela.</td><td>Bailey <i>et al.</i>, 2014</td></tr>
 </table>
 
 <h3>Restrições do problema</h3>
 <ul>
-  <li><b>Operacionais:</b> apenas day trade, com tudo zerado às 17:30. Uma posição por vez. Toda ordem com stop e alvo. Máximo de 4 operações por dia.</li>
-  <li><b>Sem olhar o futuro:</b> as variáveis usam só barras fechadas. Validação sempre posterior ao treino, sem embaralhar a ordem temporal. A janela de execução nunca influencia o modelo. No Testador de Estratégias essa garantia é reforçada pela própria plataforma: o robô só enxerga os dados até o instante simulado.</li>
-  <li><b>Sem vazamento de rótulo:</b> toda operação simulada fecha até as 17:30 do mesmo pregão, então o rótulo de um sinal nunca usa dados de outro dia. Nenhum rótulo do treino depende de preços da validação ou da execução.</li>
-  <li><b>Estatísticas:</b> desbalanceamento de classes tratado pela replicação da classe minoritária. Mínimo de 20 operações na validação para aceitar uma configuração.</li>
-  <li><b>Da série contínua:</b> o <code>WIN$</code> emenda contratos com vencimentos diferentes. Por ser day trade, nenhuma posição atravessa a rolagem, e as variáveis que dependem de vários dias são recalculadas a partir do novo contrato.</li>
+  <li><b>Operacionais:</b> só day trade, uma posição por vez, stop e alvo em toda ordem e até 4 operações por dia.</li>
+  <li><b>Sem olhar o futuro:</b> só barras fechadas, e a validação vem sempre depois do treino.</li>
+  <li><b>Sem vazamento de rótulo:</b> todo rótulo se resolve até as 17:30, e as janelas terminam no fim do pregão.</li>
+  <li><b>Desbalanceamento:</b> só cerca de 12% dos candidatos batem o alvo. Os exemplos y = 1 são replicados só no treino, cerca de 7 vezes; a validação fica sem réplicas. Por isso, o erro <i>out-of-bag</i> não serve como evidência: em teste com dados aleatórios, mostrou 7,5% quando o erro real era 50%.</li>
+  <li><b>Mínimos estatísticos:</b> 20 operações e fator de lucro de 1,05 na validação. Se nenhuma combinação passar, o robô não opera no ciclo seguinte.</li>
+  <li><b>Série contínua:</b> o <code>WIN$</code> emenda contratos, mas nenhuma posição atravessa a rolagem.</li>
 </ul>
 
-<!-- ============================================================ -->
-<h2><span class="n">4.5</span>Implementação no MetaTrader 5</h2>
+<h2><span class="n">4.5</span>Viabilidade no MetaTrader 5</h2>
+<p>A regra, o treino e as ordens ficam num único robô em MQL5, sem Python nem biblioteca externa (Bochkanov; MetaQuotes). A implementação e o plano de testes são a próxima etapa do trabalho.</p>
 
-<div class="destaque">O robô é um <b>Expert Advisor (EA) em MQL5</b>. Tudo o que foi descrito acima, inclusive o treino do Random Forest e o laço walk-forward, roda dentro dele. O mesmo arquivo <code>.ex5</code> é usado no Testador de Estratégias e, depois, num gráfico de uma conta da B3, sem nenhuma etapa fora do MetaTrader 5.</div>
-
-<ul>
-  <li><b>Treino:</b> usa o Random Forest da ALGLIB, que acompanha o MT5, sem Python nem biblioteca externa. Em teste, cada floresta treinou em menos de 5 segundos, com até 5.000 linhas.</li>
-  <li><b>Backtest:</b> um único teste no Testador de Estratégias, com <code>WIN$</code> M15 de janeiro de 2023 a outubro de 2026, já é o walk-forward completo. Os primeiros 120 pregões são só aquecimento.</li>
-  <li><b>Conta:</b> os indicadores vêm do <code>WIN$</code>, e as ordens vão para o contrato vigente. Antes do dinheiro real, são pelo menos 20 pregões em conta demonstração.</li>
-  <li><b>Conferência:</b> com o filtro desligado e os parâmetros do Trabalho 01, o robô tem de reproduzir as operações no WINV26. Com a semente fixa, dois testes têm de dar o mesmo relatório.</li>
-</ul>
-<p>O código e o plano de testes detalhados são a próxima etapa do trabalho.</p>
-
-<!-- ============================================================ -->
 <h2><span class="n">5</span>Avaliação</h2>
-<h3>Como o resultado será medido</h3>
-<p>Só a curva <b>fora da amostra</b> (a concatenação das janelas de execução) conta como resultado. Ela será comparada com duas referências no mesmo período e com os mesmos custos:</p>
-<ol>
-  <li><b>Regra sem filtro:</b> o mesmo robô com o filtro desligado por um parâmetro de entrada, operando todos os sinais da regra base. Essa comparação isola o valor do Random Forest.</li>
-  <li><b>Cata-vento original:</b> o robô do Trabalho 01 com seus parâmetros fixos.</li>
-</ol>
-<p>Métricas: lucro líquido, fator de lucro, rebaixamento máximo, fator de recuperação, taxa de acerto, número de operações e AUC fora da amostra. A hipótese se confirma se o filtro superar a regra sem filtro em fator de recuperação na curva fora da amostra completa e na maioria dos ciclos; ciclo em que o filtro não opera conta como não superado. Se não superar, isso também é um resultado e será relatado como tal.</p>
+<p>Só conta o resultado <b>fora da amostra</b>, no mesmo período e com os mesmos custos das duas referências:</p>
+<ul>
+  <li><b>Regra sem filtro:</b> o mesmo robô com o filtro desligado, para isolar o valor do Random Forest.</li>
+  <li><b>Cata-vento original:</b> o robô do Trabalho 01, com parâmetros fixos, para medir se há ganho sobre a base.</li>
+</ul>
+<p><b>Métricas:</b> lucro líquido, fator de lucro, rebaixamento máximo, fator de recuperação, acerto, número de operações e AUC.</p>
+<p><b>Critério:</b> a hipótese se confirma se o filtro superar a regra sem filtro em fator de recuperação, na curva completa fora da amostra e na maioria dos ciclos. Ciclo em que o filtro não opera conta como não superado. Se a hipótese não se confirmar, isso será relatado.</p>
 
-<h2><span class="n">6</span>Referências</h2>
+<h2><span class="n">6</span>Conclusão</h2>
+<ul>
+  <li><b>Problema:</b> a regra tem margem fina depois dos custos: 1,03 sem filtro, de 2023 a 2026.</li>
+  <li><b>Solução:</b> a regra propõe, e um Random Forest, retreinado a cada 20 pregões, escolhe quais sinais operar.</li>
+  <li><b>Avaliação:</b> só conta o resultado fora da amostra. O filtro precisa superar a regra sem filtro; se não superar, será relatado.</li>
+</ul>
+
+<h2><span class="n">7</span>Referências</h2>
 <ul class="refs">
   <li>BAILEY, David H.; BORWEIN, Jonathan M.; LÓPEZ DE PRADO, Marcos; ZHU, Qiji Jim. Pseudo-mathematics and financial charlatanism: the effects of backtest overfitting on out-of-sample performance. <i>Notices of the American Mathematical Society</i>, v. 61, n. 5, p. 458–471, 2014.</li>
   <li>BOCHKANOV, Sergey. <i>ALGLIB: decision forest (random forest)</i>. Manual de referência. Disponível em: alglib.net. Versão em MQL5 distribuída com o MetaTrader 5 em <code>MQL5\Include\Math\Alglib</code>.</li>
