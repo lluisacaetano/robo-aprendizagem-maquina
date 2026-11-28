@@ -187,6 +187,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `12_lote_fixo` | Lote fixo de 3 contratos | As 96 operações saíram com 3 contratos |
 | `13_lote_por_risco` | Lote por risco com R$ 100 mil | De 1 a 5 contratos, conforme o ATR e o P do modelo |
 | `14_parametros_invalidos` | Seis parâmetros inválidos | O robô recusa os seis na inicialização, com o motivo no diário |
+| `15_demonstracao_do_filtro` | Três meses com diário detalhado | Treino, retreino e cada decisão do modelo visíveis no diário (66 aceitos, 644 recusados) |
 
 ## Decisões
 
