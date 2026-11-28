@@ -183,6 +183,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `08_conferencia_trabalho01` | Modelo desligado e parâmetros do Trabalho 01, contra o robô antigo | 383 operações e R$ 1.567,00 nos dois robôs: resultados idênticos |
 | `09_trava_de_ganho` | Limite diário de ganho em 0,5% do capital | Atingido em 58 pregões; fecha a posição e para até o dia seguinte |
 | `10_trava_de_perda` | Limite diário de perda em 0,5% do capital | Atingido em 50 pregões; fecha a posição e para até o dia seguinte |
+| `11_limites_de_operacoes` | 4 operações por dia, 3 stops seguidos, zero a zero e encerramento | Todos registrados no diário; as 179 ordens saíram com stop e alvo |
 
 ## Decisões
 
