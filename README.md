@@ -163,6 +163,8 @@ Fator de lucro por ano, com custos:
 
 **O modelo ordena os sinais, e sabemos por quê.** A AUC fora da amostra, medida em cada ciclo nos 20 pregões que o modelo operou sem nunca ter visto, teve média 0,68 e ficou acima de 0,5 em todos os ciclos. A variável que mais pesa, de longe, é `minutos_abertura` (queda média de 0,07 na AUC ao ser embaralhada; a segunda, `candidatos_no_dia`, fica em 0,015). O modelo aprendeu sobretudo que um sinal tardio não tem tempo de andar 3 ATR até as 17:30. Isso é consequência direta do rótulo: fechar com lucro no encerramento conta como 0.
 
+**O resultado do filtro otimizado depende do tamanho da janela.** Na proposta nos comprometemos a rodar outras janelas só para relatar, sem escolher a melhor depois. Com 60 pregões de treino, o filtro otimizado fez 916 operações, fator de lucro de 1,05 com custos e fator de recuperação de 0,72, abaixo da regra sem filtro (1,40). O rebaixamento subiu de R$ 2.182,20 para R$ 3.730,60.
+
 **Nenhum dos três é consistente ano a ano.** Cada versão tem um ano próximo de 1 ou abaixo. A margem continua fina depois dos custos.
 
 ## Testes
@@ -174,6 +176,8 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `01_regra_sem_filtro` | A regra sozinha, com o modelo desligado | 2.672 operações, fator de lucro 1,11 (1,05 com custos) |
 | `02_filtro_padrao` | Random Forest com parâmetros fixos | 604 operações, fator de lucro 1,21 (1,15 com custos) |
 | `03_filtro_otimizado` | Random Forest com parâmetros escolhidos a cada ciclo | 813 operações, fator de lucro 1,15 (1,09 com custos) |
+| `04_reprodutibilidade` | Segunda execução do teste 03, com a mesma semente | As 813 operações e os parâmetros escolhidos em cada ciclo são idênticos |
+| `05_janela_treino_60` | Filtro otimizado com 60 pregões de treino em vez de 90 | 916 operações, fator de lucro 1,11 (1,05 com custos), recuperação 0,72 com custos |
 
 ## Decisões
 
