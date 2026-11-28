@@ -47,6 +47,12 @@ enum ENUM_MODO_FILTRO {
    FILTRO_OTIMIZADO   // Otimizado: parametros escolhidos na validacao a cada ciclo
 };
 
+// O que conta como acerto no treino do modelo.
+enum ENUM_CRITERIO_ROTULO {
+   ROTULO_ALVO,    // Alvo: 1 so quando a operacao sai no alvo (proposta original)
+   ROTULO_LUCRO    // Lucro: 1 quando a operacao termina com lucro apos os custos
+};
+
 enum ENUM_MODO_LOTE {
    LOTE_FIXO,       // Fixo: sempre a quantidade informada
    LOTE_POR_RISCO   // Por risco: contratos pelo risco em % do capital
@@ -143,6 +149,11 @@ input int    InpMaxStopsSeguidos = 3;      // Para no dia apos tantos stops segu
 
 input group "Aprendizado de maquina (Random Forest)"
 input ENUM_MODO_FILTRO InpModoFiltro = FILTRO_OTIMIZADO;  // O que o modelo faz com os candidatos
+// ALVO e o rotulo da nossa proposta. Com ele, a operacao que fecha com lucro
+// no encerramento conta como erro, e o modelo aprende sobretudo a evitar
+// sinais tardios. LUCRO e a nossa segunda tentativa: conta como acerto toda
+// operacao que termina com lucro depois dos custos, por qualquer saida.
+input ENUM_CRITERIO_ROTULO InpCriterioRotulo = ROTULO_ALVO;  // O que o modelo aprende como acerto
 input int    InpPregoesTreino    = 90;    // Janela de treino (pregoes)
 input int    InpPregoesValidacao = 30;    // Janela de validacao (pregoes), sempre depois do treino
 input int    InpPregoesExecucao  = 20;    // Janela de execucao: retreina a cada tantos pregoes
@@ -622,6 +633,13 @@ bool RotularCandidato(const MqlRates &m1[], const int &dia_m1[], const int &minu
    return true;
 }
 
+// Aplica o criterio de acerto escolhido ao desfecho ja simulado.
+int RotuloDoCandidato(const Candidato &c) {
+   if(InpCriterioRotulo == ROTULO_LUCRO)
+      return (c.pontos * g_valor_ponto - InpCustoOperacao > 0) ? 1 : 0;
+   return (c.tipo_saida == SAIDA_ALVO) ? 1 : 0;
+}
+
 //+------------------------------------------------------------------+
 //| Random Forest (ALGLIB)                                           |
 //+------------------------------------------------------------------+
@@ -691,8 +709,8 @@ void PreverCandidatos(CDecisionForestShell &floresta, Candidato &cs[], const int
          cs[i].p = FracaoDeVotos(floresta, cs[i].x);
 }
 
-// Area sob a curva ROC dos pregoes [de, ate): a chance de um candidato que
-// bateu o alvo ter recebido P maior que um que nao bateu. 0,5 = sorteio.
+// Area sob a curva ROC dos pregoes [de, ate): a chance de um candidato com
+// rotulo 1 ter recebido P maior que um com rotulo 0. 0,5 = sorteio.
 double CalcularAUC(const Candidato &cs[], const int de, const int ate) {
    double pares[][2];
    int total = ArraySize(cs), n = 0;
@@ -1051,6 +1069,7 @@ bool ExecutarCiclo(const int pregoes_treino) {
          descartados++;
          continue;
       }
+      c.rotulo = RotuloDoCandidato(c);
       int n = ArraySize(cs);
       ArrayResize(cs, n + 1, 4096);
       cs[n] = c;
@@ -1854,6 +1873,10 @@ int OnInit() {
       Log(StringFormat("Modelo %s | Random Forest de %d arvores | treino %d + validacao %d pregoes, retreina a cada %d",
                        InpModoFiltro == FILTRO_PADRAO ? "PADRAO" : "OTIMIZADO",
                        InpArvores, InpPregoesTreino, InpPregoesValidacao, InpPregoesExecucao));
+   if(InpModoFiltro != FILTRO_DESLIGADO)
+      Log(InpCriterioRotulo == ROTULO_ALVO
+          ? "Rotulo do treino: ALVO (acerto = operacao que sai no alvo)"
+          : "Rotulo do treino: LUCRO (acerto = operacao com lucro apos os custos)");
    Log(StringFormat("Janela %s as %s | encerramento %s | limites diarios +%.2f%% / -%.2f%% do capital | %d operacoes | %d stops seguidos",
                     InpHoraInicio, InpHoraFim, InpHoraFechamento,
                     InpGanhoMaxDiaPct, InpPerdaMaxDiaPct, InpMaxOperacoesDia, InpMaxStopsSeguidos));
