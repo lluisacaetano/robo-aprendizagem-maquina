@@ -1,0 +1,58 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 184604 bytes loaded
+Tester	5869 Mb available, 72 blocks set for ticks generating
+Tester	initial deposit 20000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WIN$,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WIN$,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2026.10.01 00:00 to 2026.10.31 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=20.0
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=150
+Tester	  InpAlvoPontos=0.0
+Tester	  InpGatilhoPontos=0.0
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=1
+Tester	  InpLote=1.0
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=17:00
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=3.0
+Tester	  InpPerdaMaxDiaPct=1.5
+Tester	  InpMaxOperacoesDia=4
+Tester	  InpMaxStopsSeguidos=3
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=0
+Tester	  InpPregoesTreino=90
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=false
+Tester	  InpRotulo=14e_invalido_so_stop_fixo
+2026.10.01 00:00:00   Parametro invalido: para saidas fixas, informe stop E alvo em pontos (ou deixe os dois em 0).
+2026.10.01 00:00:00   Cata-vento Seletivo finalizado (motivo 8).
+Tester	tester stopped because OnInit reports incorrect input parameters
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WIN$,M15 thread finished

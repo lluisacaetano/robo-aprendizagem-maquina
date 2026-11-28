@@ -186,6 +186,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `11_limites_de_operacoes` | 4 operações por dia, 3 stops seguidos, zero a zero e encerramento | Todos registrados no diário; as 179 ordens saíram com stop e alvo |
 | `12_lote_fixo` | Lote fixo de 3 contratos | As 96 operações saíram com 3 contratos |
 | `13_lote_por_risco` | Lote por risco com R$ 100 mil | De 1 a 5 contratos, conforme o ATR e o P do modelo |
+| `14_parametros_invalidos` | Seis parâmetros inválidos | O robô recusa os seis na inicialização, com o motivo no diário |
 
 ## Decisões
 
