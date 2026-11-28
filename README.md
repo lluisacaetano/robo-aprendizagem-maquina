@@ -182,6 +182,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `07_referencia_por_horario` | Regra sem modelo, com entradas só até 12:00 | 1.820 operações, fator de lucro 1,16 (1,10 com custos), recuperação 2,40 com custos |
 | `08_conferencia_trabalho01` | Modelo desligado e parâmetros do Trabalho 01, contra o robô antigo | 383 operações e R$ 1.567,00 nos dois robôs: resultados idênticos |
 | `09_trava_de_ganho` | Limite diário de ganho em 0,5% do capital | Atingido em 58 pregões; fecha a posição e para até o dia seguinte |
+| `10_trava_de_perda` | Limite diário de perda em 0,5% do capital | Atingido em 50 pregões; fecha a posição e para até o dia seguinte |
 
 ## Decisões
 
