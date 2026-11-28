@@ -1,0 +1,76 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 183564 bytes loaded
+Tester	5779 Mb available, 72 blocks set for ticks generating
+Tester	initial deposit 100000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WINV26_LOCAL: start time changed to 2026.06.16 00:00 to provide data at beginning
+Tester	WINV26_LOCAL,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WINV26_LOCAL,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2026.04.15 00:00 to 2026.09.08 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=25
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=150
+Tester	  InpAlvoPontos=375
+Tester	  InpGatilhoPontos=150
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=0
+Tester	  InpLote=1
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=16:30
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=0.5
+Tester	  InpPerdaMaxDiaPct=0.3
+Tester	  InpMaxOperacoesDia=0
+Tester	  InpMaxStopsSeguidos=0
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=0
+Tester	  InpPregoesTreino=90
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=false
+Tester	  InpRotulo=07_conferencia_trabalho01
+2026.06.16 00:00:00   Cata-vento Seletivo iniciado | sinais em WINV26_LOCAL, ordens em WINV26_LOCAL | DMI(12), ADX >= 25 | R$ 0.20 por ponto
+2026.06.16 00:00:00   Saidas FIXAS em pontos: stop 150, alvo 375, trava apos 150
+2026.06.16 00:00:00   Lote FIXO: 1 contrato(s) por operacao
+2026.06.16 00:00:00   Modelo DESLIGADO: o robo opera todo candidato da regra.
+2026.06.16 00:00:00   Janela 09:15 as 16:30 | encerramento 17:30 | limites diarios +0.50% / -0.30% do capital | 0 operacoes | 0 stops seguidos
+2026.06.25 17:31:00   POSICAO FECHADA | ticket 118 | motivo: horario de encerramento
+2026.07.09 17:30:01   POSICAO FECHADA | ticket 274 | motivo: horario de encerramento
+2026.08.05 17:30:00   POSICAO FECHADA | ticket 542 | motivo: horario de encerramento
+2026.08.11 14:30:40   TRAVA DIARIA | ganho maximo atingido: R$ 515.00 (limite R$ 505.34, 0.50% do capital)
+2026.08.11 14:30:40   POSICAO FECHADA | ticket 606 | motivo: ganho maximo diario
+2026.08.21 18:24:59   [RESUMO] modo sem_filtro | 383 operacoes | acerto 26.4%
+2026.08.21 18:24:59   [RESUMO] sem custos: liquido R$ 1567.00 | fator de lucro 1.269
+2026.08.21 18:24:59   [RESUMO] com R$ 3.00 por contrato: liquido R$ 418.00 | fator de lucro 1.063 | rebaixamento R$ 599.00 | recuperacao 0.70
+Tester	final balance 101567.00 BRL
+Tester	OnTester result 0.6978297161936561
+2026.08.21 18:24:59   Cata-vento Seletivo finalizado (motivo 1).
+Tester	WINV26_LOCAL,M15: 73589 ticks, 1831 bars generated. Environment synchronized in 0:00:00.100. Test passed in 0:00:00.233 (including ticks preprocessing 0:00:00.006).
+Tester	WINV26_LOCAL,M15: total time from login to stop testing 0:00:00.333 (including 0:00:00.100 for history data synchronization)
+Tester	1 Mb memory used including 0.47 Mb of history data, 64 Mb of tick data
+Tester	log file "Y:\Tester\Agent-127.0.0.1-3000\logs\20261128.log" written
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WINV26_LOCAL,M15 thread finished

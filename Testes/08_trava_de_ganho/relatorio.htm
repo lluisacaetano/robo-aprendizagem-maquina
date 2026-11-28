@@ -1,0 +1,872 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+  <head>
+    <title>Relatório do Testador de Estratégia</title>
+    <meta name="generator" content="strategy tester">
+    <style type="text/css">
+    <!--
+    @media screen {
+      td { font: 8pt  Tahoma,Arial; }
+      th { font: 10pt Tahoma,Arial; }
+    }
+    @media print {
+      td { font: 7pt Tahoma,Arial; }
+      th { font: 9pt Tahoma,Arial; }
+    }
+    .msdate { mso-number-format:"General Date"; }
+    .mspt   { mso-number-format:\#\,\#\#0\.00;  }
+    body {margin:1px;}
+    //-->
+    </style>
+  </head>
+<body>
+<div align="center">
+<table cellspacing="1" cellpadding="3" border="0">
+   <tr align="center">
+      <td colspan="13"><div style="font: 14pt Tahoma"><b>Relatório do Testador de Estratégia</b><br></div></td>
+   </tr>
+   <tr align="center">
+      <td colspan="13"><div style="font: 10pt Tahoma"><b>XPMT5-DEMO (Build 6230)</b><br></div></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr>
+      <td colspan="13" align="center"><div style="font: 10pt Tahoma"><b>Configuração</b></div></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Expert Advisor (Robô):</td>
+      <td nowrap colspan="10" align="left"><b>CataVento_Seletivo</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Ativo:</td>
+      <td nowrap colspan="10" align="left"><b>WIN$</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Período:</td>
+      <td nowrap colspan="10" align="left"><b>M15 (2026.08.03 - 2026.10.31)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Parâmetros de entrada:</td>
+      <td nowrap colspan="10" align="left"><b>Regra de entrada (DMI / ADX)=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpDMIPeriodo=12</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpADXMinimo=20.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Saidas (em multiplos do ATR)=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpATRPeriodo=14</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpStopATR=1.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpAlvoATR=3.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpTravaZeroAZero=true</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpGatilhoATR=1.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Saidas fixas em pontos - SO para conferir com o Trabalho 01=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpStopPontos=0.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpAlvoPontos=0.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpGatilhoPontos=0.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Tamanho da posicao=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpModoLote=1</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpLote=1.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpRiscoBasePct=0.25</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpRiscoFortePct=0.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpPSinalForte=0.65</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpLoteMaximo=5.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Horarios (HH:MM, hora do servidor)=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpHoraInicio=09:15</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpHoraFim=17:00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpHoraFechamento=17:30</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Limites diarios=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpGanhoMaxDiaPct=0.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpPerdaMaxDiaPct=1.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMaxOperacoesDia=4</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMaxStopsSeguidos=3</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Aprendizado de maquina (Random Forest)=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpModoFiltro=0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpPregoesTreino=90</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpPregoesValidacao=30</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpPregoesExecucao=20</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpArvores=100</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpSemente=42</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpLimiarPadrao=0.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpFracaoPadrao=0.35</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpVariaveisPadrao=4</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMinOperacoesVal=20</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMinFatorLucroVal=1.05</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpCustoOperacao=3.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Execucao=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMagic=20263</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpSimboloOrdens=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpLogDetalhado=true</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpRotulo=08_trava_de_ganho</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Empresa:</td>
+      <td nowrap colspan="10" align="left"><b>XP Investimentos CCTVM S/A</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Moeda:</td>
+      <td nowrap colspan="10" align="left"><b>BRL</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Depósito Inicial:</td>
+      <td nowrap colspan="10" align="left"><b>20 000.00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Alavancagem:</td>
+      <td nowrap colspan="10" align="left"><b>1:1</b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr>
+      <td colspan="13" align="center"><div style="font: 10pt Tahoma"><b>Resultados</b></div></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Qualidade do histórico:</td>
+      <td nowrap><b>96%</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Barras:</td>
+      <td nowrap><b>2394</b></td>
+      <td nowrap colspan="3">Ticks:</td>
+      <td nowrap><b>141888</b></td>
+      <td nowrap colspan="3">Ativos:</td>
+      <td nowrap colspan="2"><b>1</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Lucro Líquido Total:</td>
+      <td nowrap><b>3 360.40</b></td>
+      <td nowrap colspan="3">Rebaixamento Absoluto do Saldo :</td>
+      <td nowrap><b>0.00</b></td>
+      <td nowrap colspan="3">Rebaixamento Absoluto do Capital Líquido:</td>
+      <td nowrap colspan="2"><b>16.00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Lucro Bruto:</td>
+      <td nowrap><b>8 785.20</b></td>
+      <td nowrap colspan="3">Rebaixamento Máximo do Saldo :</td>
+      <td nowrap><b>1 378.80 (6.32%)</b></td>
+      <td nowrap colspan="3">Rebaixamento Máximo do Capital Líquido:</td>
+      <td nowrap colspan="2"><b>1 433.60 (6.56%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Perda Bruta:</td>
+      <td nowrap><b>-5 424.80</b></td>
+      <td nowrap colspan="3">Rebaixamento Relativo do Saldo :</td>
+      <td nowrap><b>6.32% (1 378.80)</b></td>
+      <td nowrap colspan="3">Rebaixamento Relativo do Capital Líquido:</td>
+      <td nowrap colspan="2"><b>6.56% (1 433.60)</b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Fator de Lucro:</td>
+      <td nowrap><b>1.62</b></td>
+      <td nowrap colspan="3">Retorno Esperado (Payoff):</td>
+      <td nowrap><b>35.75</b></td>
+      <td nowrap colspan="3">Nível de Margem:</td>
+      <td nowrap colspan="2"><b>12880.44%</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Fator de Recuperação:</td>
+      <td nowrap><b>2.34</b></td>
+      <td nowrap colspan="3">Índice de Sharpe:</td>
+      <td nowrap><b>12.32</b></td>
+      <td nowrap colspan="3">Z-Pontuação:</td>
+      <td nowrap colspan="2"><b>-2.01 (95.45%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">AHPR:</td>
+      <td nowrap><b>1.0017 (0.17%)</b></td>
+      <td nowrap colspan="3">Correlação LR :</td>
+      <td nowrap><b>0.61</b></td>
+      <td nowrap colspan="3">Resultado OnTester:</td>
+      <td nowrap colspan="2"><b>2.126554296767061</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">GHPR:</td>
+      <td nowrap><b>1.0017 (0.17%)</b></td>
+      <td nowrap colspan="3">Erro Padrão LR :</td>
+      <td nowrap><b>546.61</b></td>
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="2"><b></b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Total de Negociações:</td>
+      <td nowrap><b>94</b></td>
+      <td nowrap colspan="3">Posições Vendidas (% e ganhos):</td>
+      <td nowrap><b>43 (55.81%)</b></td>
+      <td nowrap colspan="3">Posições Compradas (% de ganhos):</td>
+      <td nowrap colspan="2"><b>51 (58.82%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Ofertas Total:</td>
+      <td nowrap><b>188</b></td>
+      <td nowrap colspan="3">Negociações com Lucro (% of total):</td>
+      <td nowrap><b>54 (57.45%)</b></td>
+      <td nowrap colspan="3">Negociações com Perda (% of total):</td>
+      <td nowrap colspan="2"><b>40 (42.55%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Maior lucro da negociação:</td>
+      <td nowrap><b>1 670.40</b></td>
+      <td nowrap colspan="3">Maior perda na Negociação:</td>
+      <td nowrap colspan="2"><b>-371.00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Média lucro da negociação:</td>
+      <td nowrap><b>162.69</b></td>
+      <td nowrap colspan="3">Média perda na Negociação:</td>
+      <td nowrap colspan="2"><b>-135.62</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Máximo ganhos consecutivos ($):</td>
+      <td nowrap><b>7 (1 024.40)</b></td>
+      <td nowrap colspan="3">Máximo perdas consecutivas ($):</td>
+      <td nowrap colspan="2"><b>6 (-750.40)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Máxima lucro consecutivo (contagem):</td>
+      <td nowrap><b>2 065.00 (3)</b></td>
+      <td nowrap colspan="3">Máxima perda consecutiva (contagem):</td>
+      <td nowrap colspan="2"><b>-750.40 (6)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Média ganhos consecutivos:</td>
+      <td nowrap><b>3</b></td>
+      <td nowrap colspan="3">Média perdas consecutivas:</td>
+      <td nowrap colspan="2"><b>2</b></td>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="relatorio.png" title="Grafico do saldo" width=820 height=200 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="relatorio-hst.png" width=860 height=400 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Correlação (Lucros,MFE):</td>
+      <td nowrap><b>0.88</b></td>
+      <td nowrap colspan="3">Correlação (Lucros,MAE):</td>
+      <td nowrap><b>0.59</b></td>
+      <td nowrap colspan="3">Correlação(MFE,MAE):</td>
+      <td nowrap colspan="2"><b>0.2779</b></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="relatorio-mfemae.png" width=860 height=400 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Tempo mínimo de duração da posição:</td>
+      <td nowrap><b>0:00:20</b></td>
+      <td nowrap colspan="3">Tempo máximo de duração da posição:</td>
+      <td nowrap><b>6:21:20</b></td>
+      <td nowrap colspan="3">Tempo médio de duração da posição:</td>
+      <td nowrap colspan="2"><b>0:50:21</b></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="relatorio-holding.png" width=860 height=200 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+</table>
+<table cellspacing="1" cellpadding="3" border="0">
+   <tr>
+      <td style="width: 90px;height: 10px"></td>
+      <td style="width: 40px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 70px;"></td>
+      <td style="width: 70px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 100px;"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13" style="height: 25px"><div style="font: 10pt Tahoma"><b>Ordens</b></div></th>
+   </tr>
+   <tr align="center" bgcolor="#E5F0FC">
+      <td nowrap style="height: 30px"><b>Horário da Abertura</b></td>
+      <td nowrap><b>Ordem</b></td>
+      <td nowrap><b>Ativo</b></td>
+      <td nowrap><b>Tipo</b></td>
+      <td nowrap colspan="2"><b>Volume</b></td>
+      <td nowrap><b>Preço</b></td>
+      <td nowrap><b>S / L</b></td>
+      <td nowrap><b>T / P</b></td>
+      <td nowrap colspan="2"><b>Horário</b></td>
+      <td nowrap><b>Estado</b></td>
+      <td nowrap><b>Comentário</b></td>
+   </tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.03 09:45:00</td><td>2</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>186793</td><td>186233</td><td>187912</td><td colspan="2">2026.08.03 09:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.03 09:57:40</td><td>3</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187365</td><td></td><td></td><td colspan="2">2026.08.03 09:57:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.04 09:15:00</td><td>4</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>187966</td><td>187449</td><td>188999</td><td colspan="2">2026.08.04 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.04 09:34:40</td><td>5</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>188496</td><td></td><td></td><td colspan="2">2026.08.04 09:34:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.05 09:15:00</td><td>6</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>186683</td><td>186271</td><td>187507</td><td colspan="2">2026.08.05 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.05 09:30:40</td><td>7</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187297</td><td></td><td></td><td colspan="2">2026.08.05 09:30:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.06 09:15:00</td><td>8</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>184733</td><td>185176</td><td>183846</td><td colspan="2">2026.08.06 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.06 09:18:40</td><td>9</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>184176</td><td></td><td></td><td colspan="2">2026.08.06 09:18:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 10:45:00</td><td>10</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>182762</td><td>183414</td><td>181458</td><td colspan="2">2026.08.07 10:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 10:56:40</td><td>11</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>182211</td><td></td><td></td><td colspan="2">2026.08.07 10:56:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 11:00:00</td><td>12</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>179254</td><td>179856</td><td>178051</td><td colspan="2">2026.08.10 11:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 11:45:40</td><td>13</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>179856</td><td></td><td></td><td colspan="2">2026.08.10 11:45:40</td><td>filled</td><td>sl 179856</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 12:30:00</td><td>14</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>180032</td><td>179225</td><td>181646</td><td colspan="2">2026.08.10 12:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 17:30:00</td><td>15</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>179708</td><td></td><td></td><td colspan="2">2026.08.10 17:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.11 09:15:00</td><td>16</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>179379</td><td>179750</td><td>178636</td><td colspan="2">2026.08.11 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.11 10:30:40</td><td>17</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>178713</td><td></td><td></td><td colspan="2">2026.08.11 10:30:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 09:15:00</td><td>18</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>175368</td><td>174909</td><td>176286</td><td colspan="2">2026.08.12 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 09:30:40</td><td>19</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174909</td><td></td><td></td><td colspan="2">2026.08.12 09:30:40</td><td>filled</td><td>sl 174909</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 10:00:00</td><td>20</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>175573</td><td>175022</td><td>176675</td><td colspan="2">2026.08.12 10:00:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 10:07:40</td><td>21</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>175022</td><td></td><td></td><td colspan="2">2026.08.12 10:07:40</td><td>filled</td><td>sl 175022</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 11:30:00</td><td>22</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>175210</td><td>174324</td><td>176982</td><td colspan="2">2026.08.12 11:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 11:52:40</td><td>23</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174555</td><td></td><td></td><td colspan="2">2026.08.12 11:52:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 09:15:00</td><td>24</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>173431</td><td>173909</td><td>172475</td><td colspan="2">2026.08.13 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 09:36:40</td><td>25</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>173909</td><td></td><td></td><td colspan="2">2026.08.13 09:36:40</td><td>filled</td><td>sl 173909</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 12:00:00</td><td>26</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174054</td><td>174934</td><td>172295</td><td colspan="2">2026.08.13 12:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 13:59:40</td><td>27</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>174054</td><td></td><td></td><td colspan="2">2026.08.13 13:59:40</td><td>filled</td><td>sl 174054</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 16:00:00</td><td>28</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>173881</td><td>174339</td><td>172964</td><td colspan="2">2026.08.13 16:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 17:30:00</td><td>29</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>173861</td><td></td><td></td><td colspan="2">2026.08.13 17:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.14 10:45:00</td><td>30</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>172788</td><td>173590</td><td>171184</td><td colspan="2">2026.08.14 10:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.14 11:13:40</td><td>31</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>172222</td><td></td><td></td><td colspan="2">2026.08.14 11:13:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.17 09:15:00</td><td>32</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>173335</td><td>172627</td><td>174750</td><td colspan="2">2026.08.17 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.17 10:09:40</td><td>33</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174095</td><td></td><td></td><td colspan="2">2026.08.17 10:09:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.18 10:45:00</td><td>34</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>174883</td><td>174167</td><td>176315</td><td colspan="2">2026.08.18 10:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.18 11:25:40</td><td>35</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174167</td><td></td><td></td><td colspan="2">2026.08.18 11:25:40</td><td>filled</td><td>sl 174167</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.18 12:00:00</td><td>36</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>173406</td><td>174314</td><td>171591</td><td colspan="2">2026.08.18 12:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.18 17:30:00</td><td>37</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>172957</td><td></td><td></td><td colspan="2">2026.08.18 17:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.19 09:15:00</td><td>38</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>174163</td><td>173589</td><td>175312</td><td colspan="2">2026.08.19 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.19 09:34:40</td><td>39</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174821</td><td></td><td></td><td colspan="2">2026.08.19 09:34:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.20 10:30:00</td><td>40</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>174101</td><td>173458</td><td>175387</td><td colspan="2">2026.08.20 10:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.20 10:36:20</td><td>41</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>174688</td><td></td><td></td><td colspan="2">2026.08.20 10:36:20</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.21 09:15:00</td><td>42</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>174822</td><td>174331</td><td>175804</td><td colspan="2">2026.08.21 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.21 09:31:40</td><td>43</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>175347</td><td></td><td></td><td colspan="2">2026.08.21 09:31:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.24 09:15:00</td><td>44</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>176128</td><td>176697</td><td>174991</td><td colspan="2">2026.08.24 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.24 10:32:40</td><td>45</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>176697</td><td></td><td></td><td colspan="2">2026.08.24 10:32:40</td><td>filled</td><td>sl 176697</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.24 11:45:00</td><td>46</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>178622</td><td>177437</td><td>180992</td><td colspan="2">2026.08.24 11:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.24 12:25:40</td><td>47</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>179806</td><td></td><td></td><td colspan="2">2026.08.24 12:25:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.25 12:45:00</td><td>48</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>179450</td><td>178493</td><td>181365</td><td colspan="2">2026.08.25 12:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.25 12:55:40</td><td>49</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>180000</td><td></td><td></td><td colspan="2">2026.08.25 12:55:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 09:15:00</td><td>50</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>182632</td><td>181999</td><td>183899</td><td colspan="2">2026.08.26 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 09:30:40</td><td>51</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>181999</td><td></td><td></td><td colspan="2">2026.08.26 09:30:40</td><td>filled</td><td>sl 181999</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 10:30:00</td><td>52</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>182734</td><td>181835</td><td>184531</td><td colspan="2">2026.08.26 10:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 10:35:40</td><td>53</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>181835</td><td></td><td></td><td colspan="2">2026.08.26 10:35:40</td><td>filled</td><td>sl 181835</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 13:00:00</td><td>54</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>181655</td><td>182697</td><td>179572</td><td colspan="2">2026.08.26 13:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 13:09:40</td><td>55</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>181743</td><td></td><td></td><td colspan="2">2026.08.26 13:09:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.27 10:15:00</td><td>56</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>180644</td><td>181286</td><td>179359</td><td colspan="2">2026.08.27 10:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.27 11:27:40</td><td>57</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>180032</td><td></td><td></td><td colspan="2">2026.08.27 11:27:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 09:30:00</td><td>58</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>182867</td><td>182343</td><td>183916</td><td colspan="2">2026.08.28 09:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 09:39:40</td><td>59</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>182343</td><td></td><td></td><td colspan="2">2026.08.28 09:39:40</td><td>filled</td><td>sl 182343</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 09:45:00</td><td>60</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>182331</td><td>181742</td><td>183510</td><td colspan="2">2026.08.28 09:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 10:16:20</td><td>61</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>182331</td><td></td><td></td><td colspan="2">2026.08.28 10:16:20</td><td>filled</td><td>sl 182331</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 11:15:00</td><td>62</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>181374</td><td>182322</td><td>179479</td><td colspan="2">2026.08.28 11:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 13:04:40</td><td>63</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>180267</td><td></td><td></td><td colspan="2">2026.08.28 13:04:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.31 10:00:00</td><td>64</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>183740</td><td>182913</td><td>185395</td><td colspan="2">2026.08.31 10:00:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.31 10:05:40</td><td>65</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>184373</td><td></td><td></td><td colspan="2">2026.08.31 10:05:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.01 10:15:00</td><td>66</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>184451</td><td>183713</td><td>185927</td><td colspan="2">2026.09.01 10:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.01 10:21:40</td><td>67</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>183713</td><td></td><td></td><td colspan="2">2026.09.01 10:21:40</td><td>filled</td><td>sl 183713</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.01 10:45:00</td><td>68</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>185186</td><td>184257</td><td>187045</td><td colspan="2">2026.09.01 10:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.01 11:00:40</td><td>69</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>186580</td><td></td><td></td><td colspan="2">2026.09.01 11:00:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 09:45:00</td><td>70</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>186790</td><td>186160</td><td>188051</td><td colspan="2">2026.09.02 09:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 10:00:40</td><td>71</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187331</td><td></td><td></td><td colspan="2">2026.09.02 10:00:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.03 09:15:00</td><td>72</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193620</td><td>192968</td><td>194924</td><td colspan="2">2026.09.03 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.03 09:25:40</td><td>73</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>194181</td><td></td><td></td><td colspan="2">2026.09.03 09:25:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.04 09:45:00</td><td>74</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190962</td><td>191646</td><td>189594</td><td colspan="2">2026.09.04 09:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.04 10:16:40</td><td>75</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>190289</td><td></td><td></td><td colspan="2">2026.09.04 10:16:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.08 09:15:00</td><td>76</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193502</td><td>192733</td><td>195040</td><td colspan="2">2026.09.08 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.08 09:50:40</td><td>77</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>194140</td><td></td><td></td><td colspan="2">2026.09.08 09:50:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.09 09:15:00</td><td>78</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192914</td><td>193518</td><td>191707</td><td colspan="2">2026.09.09 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.09 10:36:40</td><td>79</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>192348</td><td></td><td></td><td colspan="2">2026.09.09 10:36:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.10 10:45:00</td><td>80</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191347</td><td>190426</td><td>193189</td><td colspan="2">2026.09.10 10:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.10 11:02:40</td><td>81</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192096</td><td></td><td></td><td colspan="2">2026.09.10 11:02:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 09:15:00</td><td>82</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193819</td><td>193169</td><td>195119</td><td colspan="2">2026.09.11 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 09:30:40</td><td>83</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>193169</td><td></td><td></td><td colspan="2">2026.09.11 09:30:40</td><td>filled</td><td>sl 193169</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 11:45:00</td><td>84</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192985</td><td>194155</td><td>190645</td><td colspan="2">2026.09.11 11:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 13:33:40</td><td>85</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193982</td><td></td><td></td><td colspan="2">2026.09.11 13:33:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.14 09:15:00</td><td>86</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>189425</td><td>190266</td><td>187744</td><td colspan="2">2026.09.14 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.14 10:16:40</td><td>87</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>190266</td><td></td><td></td><td colspan="2">2026.09.14 10:16:40</td><td>filled</td><td>sl 190266</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.14 11:00:00</td><td>88</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>190463</td><td>189233</td><td>192923</td><td colspan="2">2026.09.14 11:00:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.14 12:05:40</td><td>89</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>191856</td><td></td><td></td><td colspan="2">2026.09.14 12:05:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.15 12:45:00</td><td>90</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193114</td><td>192017</td><td>195308</td><td colspan="2">2026.09.15 12:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.15 14:00:40</td><td>91</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>193654</td><td></td><td></td><td colspan="2">2026.09.15 14:00:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.16 10:15:00</td><td>92</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>191892</td><td>192587</td><td>190501</td><td colspan="2">2026.09.16 10:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.16 10:25:40</td><td>93</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191321</td><td></td><td></td><td colspan="2">2026.09.16 10:25:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.17 09:15:00</td><td>94</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>192920</td><td>192165</td><td>194430</td><td colspan="2">2026.09.17 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.17 09:56:40</td><td>95</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192165</td><td></td><td></td><td colspan="2">2026.09.17 09:56:40</td><td>filled</td><td>sl 192165</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.17 10:45:00</td><td>96</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>188817</td><td>189870</td><td>186712</td><td colspan="2">2026.09.17 10:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.17 10:50:40</td><td>97</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>189702</td><td></td><td></td><td colspan="2">2026.09.17 10:50:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 10:00:00</td><td>98</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190355</td><td>191055</td><td>188956</td><td colspan="2">2026.09.18 10:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 16:21:20</td><td>99</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191055</td><td></td><td></td><td colspan="2">2026.09.18 16:21:20</td><td>filled</td><td>sl 191055</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 16:30:00</td><td>100</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191004</td><td>190486</td><td>192040</td><td colspan="2">2026.09.18 16:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 17:30:00</td><td>101</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190860</td><td></td><td></td><td colspan="2">2026.09.18 17:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 09:15:00</td><td>102</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193124</td><td>192538</td><td>194295</td><td colspan="2">2026.09.21 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 09:21:40</td><td>103</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192538</td><td></td><td></td><td colspan="2">2026.09.21 09:21:40</td><td>filled</td><td>sl 192538</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 09:30:00</td><td>104</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>192302</td><td>191620</td><td>193666</td><td colspan="2">2026.09.21 09:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 10:17:20</td><td>105</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>191620</td><td></td><td></td><td colspan="2">2026.09.21 10:17:20</td><td>filled</td><td>sl 191620</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 12:30:00</td><td>106</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191755</td><td>190658</td><td>193949</td><td colspan="2">2026.09.21 12:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 17:30:00</td><td>107</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192321</td><td></td><td></td><td colspan="2">2026.09.21 17:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.22 09:30:00</td><td>108</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190937</td><td>191522</td><td>189768</td><td colspan="2">2026.09.22 09:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.22 09:44:20</td><td>109</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>190361</td><td></td><td></td><td colspan="2">2026.09.22 09:44:20</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.23 09:30:00</td><td>110</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190784</td><td>191368</td><td>189616</td><td colspan="2">2026.09.23 09:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.23 10:06:40</td><td>111</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191368</td><td></td><td></td><td colspan="2">2026.09.23 10:06:40</td><td>filled</td><td>sl 191368</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.23 10:45:00</td><td>112</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>193063</td><td>191978</td><td>195234</td><td colspan="2">2026.09.23 10:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.23 11:54:40</td><td>113</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192035</td><td></td><td></td><td colspan="2">2026.09.23 11:54:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 09:15:00</td><td>114</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>189925</td><td>190430</td><td>188915</td><td colspan="2">2026.09.24 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 09:18:20</td><td>115</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>190430</td><td></td><td></td><td colspan="2">2026.09.24 09:18:20</td><td>filled</td><td>sl 190430</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 09:30:00</td><td>116</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>191075</td><td>191683</td><td>189858</td><td colspan="2">2026.09.24 09:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 10:18:40</td><td>117</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191075</td><td></td><td></td><td colspan="2">2026.09.24 10:18:40</td><td>filled</td><td>sl 191075</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 10:30:00</td><td>118</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>190901</td><td>191729</td><td>189246</td><td colspan="2">2026.09.24 10:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 12:11:40</td><td>119</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>189794</td><td></td><td></td><td colspan="2">2026.09.24 12:11:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 09:15:00</td><td>120</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>188362</td><td>188958</td><td>187170</td><td colspan="2">2026.09.25 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 10:09:40</td><td>121</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>188958</td><td></td><td></td><td colspan="2">2026.09.25 10:09:40</td><td>filled</td><td>sl 188958</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 10:45:00</td><td>122</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187688</td><td>188503</td><td>186059</td><td colspan="2">2026.09.25 10:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 12:19:20</td><td>123</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>188503</td><td></td><td></td><td colspan="2">2026.09.25 12:19:20</td><td>filled</td><td>sl 188503</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 12:45:00</td><td>124</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>188466</td><td>187566</td><td>190267</td><td colspan="2">2026.09.25 12:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 12:46:40</td><td>125</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>188189</td><td></td><td></td><td colspan="2">2026.09.25 12:46:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.28 10:15:00</td><td>126</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187034</td><td>187725</td><td>185653</td><td colspan="2">2026.09.28 10:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.28 11:10:40</td><td>127</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>187725</td><td></td><td></td><td colspan="2">2026.09.28 11:10:40</td><td>filled</td><td>sl 187725</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.28 11:30:00</td><td>128</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>188849</td><td>187808</td><td>190932</td><td colspan="2">2026.09.28 11:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.28 12:06:20</td><td>129</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187954</td><td></td><td></td><td colspan="2">2026.09.28 12:06:20</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.29 09:45:00</td><td>130</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>187535</td><td>188066</td><td>186472</td><td colspan="2">2026.09.29 09:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.29 09:58:40</td><td>131</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>186994</td><td></td><td></td><td colspan="2">2026.09.29 09:58:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.30 09:30:00</td><td>132</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191597</td><td>190820</td><td>193150</td><td colspan="2">2026.09.30 09:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.30 09:30:40</td><td>133</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192944</td><td></td><td></td><td colspan="2">2026.09.30 09:30:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.01 09:15:00</td><td>134</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>191924</td><td>191189</td><td>193394</td><td colspan="2">2026.10.01 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.01 09:30:40</td><td>135</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>192837</td><td></td><td></td><td colspan="2">2026.10.01 09:30:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.02 09:30:00</td><td>136</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>194136</td><td>193372</td><td>195663</td><td colspan="2">2026.10.02 09:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.02 09:30:40</td><td>137</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>195663</td><td></td><td></td><td colspan="2">2026.10.02 09:30:40</td><td>filled</td><td>tp 195663</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.05 10:45:00</td><td>138</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>214057</td><td>210093</td><td>221985</td><td colspan="2">2026.10.05 10:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.05 10:47:40</td><td>139</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>212202</td><td></td><td></td><td colspan="2">2026.10.05 10:47:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.06 10:00:00</td><td>140</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>213117</td><td>211808</td><td>215734</td><td colspan="2">2026.10.06 10:00:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.06 10:11:40</td><td>141</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>213683</td><td></td><td></td><td colspan="2">2026.10.06 10:11:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 09:15:00</td><td>142</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>209776</td><td>210468</td><td>208391</td><td colspan="2">2026.10.07 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 09:31:20</td><td>143</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>210468</td><td></td><td></td><td colspan="2">2026.10.07 09:31:20</td><td>filled</td><td>sl 210468</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 10:30:00</td><td>144</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>210952</td><td>209984</td><td>212888</td><td colspan="2">2026.10.07 10:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 11:09:40</td><td>145</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>209984</td><td></td><td></td><td colspan="2">2026.10.07 11:09:40</td><td>filled</td><td>sl 209984</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.08 09:15:00</td><td>146</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>208780</td><td>209429</td><td>207483</td><td colspan="2">2026.10.08 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.08 10:10:40</td><td>147</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>209429</td><td></td><td></td><td colspan="2">2026.10.08 10:10:40</td><td>filled</td><td>sl 209429</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.08 11:30:00</td><td>148</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>211023</td><td>209860</td><td>213350</td><td colspan="2">2026.10.08 11:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.08 11:38:40</td><td>149</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>212268</td><td></td><td></td><td colspan="2">2026.10.08 11:38:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.09 11:30:00</td><td>150</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>213649</td><td>212192</td><td>216563</td><td colspan="2">2026.10.09 11:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.09 11:34:40</td><td>151</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>214317</td><td></td><td></td><td colspan="2">2026.10.09 11:34:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.13 09:30:00</td><td>152</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>212003</td><td>212741</td><td>210526</td><td colspan="2">2026.10.13 09:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.13 09:38:40</td><td>153</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>211427</td><td></td><td></td><td colspan="2">2026.10.13 09:38:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.14 09:15:00</td><td>154</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>209940</td><td>210571</td><td>208678</td><td colspan="2">2026.10.14 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.14 09:30:40</td><td>155</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>209201</td><td></td><td></td><td colspan="2">2026.10.14 09:30:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 09:15:00</td><td>156</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>207740</td><td>208667</td><td>205885</td><td colspan="2">2026.10.15 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 09:35:40</td><td>157</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>208667</td><td></td><td></td><td colspan="2">2026.10.15 09:35:40</td><td>filled</td><td>sl 208667</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 09:45:00</td><td>158</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>208510</td><td>209549</td><td>206433</td><td colspan="2">2026.10.15 09:45:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 10:47:40</td><td>159</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>208510</td><td></td><td></td><td colspan="2">2026.10.15 10:47:40</td><td>filled</td><td>sl 208510</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 11:45:00</td><td>160</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>210296</td><td>208800</td><td>213287</td><td colspan="2">2026.10.15 11:45:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 14:03:40</td><td>161</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>209495</td><td></td><td></td><td colspan="2">2026.10.15 14:03:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.16 09:15:00</td><td>162</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>208861</td><td>207844</td><td>210895</td><td colspan="2">2026.10.16 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.16 09:47:40</td><td>163</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>209435</td><td></td><td></td><td colspan="2">2026.10.16 09:47:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.19 09:15:00</td><td>164</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>210526</td><td>209810</td><td>211957</td><td colspan="2">2026.10.19 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.19 09:44:40</td><td>165</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>211080</td><td></td><td></td><td colspan="2">2026.10.19 09:44:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 13:15:00</td><td>166</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>212671</td><td>211517</td><td>214980</td><td colspan="2">2026.10.20 13:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 16:17:40</td><td>167</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>211517</td><td></td><td></td><td colspan="2">2026.10.20 16:17:40</td><td>filled</td><td>sl 211517</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 16:30:00</td><td>168</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>211950</td><td>212626</td><td>210598</td><td colspan="2">2026.10.20 16:30:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 17:19:40</td><td>169</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>212426</td><td></td><td></td><td colspan="2">2026.10.20 17:19:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.21 09:15:00</td><td>170</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>212276</td><td>211508</td><td>213811</td><td colspan="2">2026.10.21 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.21 09:51:40</td><td>171</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>212800</td><td></td><td></td><td colspan="2">2026.10.21 09:51:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 09:15:00</td><td>172</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>208485</td><td>209219</td><td>207017</td><td colspan="2">2026.10.22 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 10:08:40</td><td>173</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>209219</td><td></td><td></td><td colspan="2">2026.10.22 10:08:40</td><td>filled</td><td>sl 209219</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 11:00:00</td><td>174</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>208695</td><td>209756</td><td>206574</td><td colspan="2">2026.10.22 11:00:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 11:21:40</td><td>175</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>207311</td><td></td><td></td><td colspan="2">2026.10.22 11:21:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.23 12:30:00</td><td>176</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>208091</td><td>206980</td><td>210312</td><td colspan="2">2026.10.23 12:30:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.23 15:02:40</td><td>177</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>208680</td><td></td><td></td><td colspan="2">2026.10.23 15:02:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.26 09:15:01</td><td>178</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>177215</td><td>181391</td><td>168863</td><td colspan="2">2026.10.26 09:15:01</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.26 09:39:00</td><td>179</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>168863</td><td></td><td></td><td colspan="2">2026.10.26 09:39:00</td><td>filled</td><td>tp 168863</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.26 09:39:00</td><td>180</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>166790</td><td>170900</td><td>158570</td><td colspan="2">2026.10.26 09:39:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.26 09:39:20</td><td>181</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>166791</td><td></td><td></td><td colspan="2">2026.10.26 09:39:20</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.27 09:15:00</td><td>182</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>178681</td><td>176888</td><td>182267</td><td colspan="2">2026.10.27 09:15:00</td><td>filled</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.27 09:34:40</td><td>183</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>179320</td><td></td><td></td><td colspan="2">2026.10.27 09:34:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.28 09:15:00</td><td>184</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>177170</td><td>177928</td><td>175654</td><td colspan="2">2026.10.28 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.28 10:15:40</td><td>185</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>176416</td><td></td><td></td><td colspan="2">2026.10.28 10:15:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.29 09:15:00</td><td>186</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>173350</td><td>174326</td><td>171399</td><td colspan="2">2026.10.29 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.29 10:18:40</td><td>187</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>172541</td><td></td><td></td><td colspan="2">2026.10.29 10:18:40</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.30 09:15:00</td><td>188</td><td>WIN$</td><td>sell</td><td colspan="2">1 / 1</td><td>170140</td><td>171010</td><td>168400</td><td colspan="2">2026.10.30 09:15:00</td><td>filled</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.30 09:44:40</td><td>189</td><td>WIN$</td><td>buy</td><td colspan="2">1 / 1</td><td>169531</td><td></td><td></td><td colspan="2">2026.10.30 09:44:40</td><td>filled</td><td></td></tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13" style="height: 25px"><div style="font: 10pt Tahoma"><b>Transações</b></div></th>
+   </tr>
+   <tr align="center" bgcolor="#E5F0FC">
+      <td nowrap style="height: 30px"><b>Horário</b></td>
+      <td nowrap><b>Oferta</b></td>
+      <td nowrap><b>Ativo</b></td>
+      <td nowrap><b>Tipo</b></td>
+      <td nowrap><b>Direção</b></td>
+      <td nowrap><b>Volume</b></td>
+      <td nowrap><b>Preço</b></td>
+      <td nowrap><b>Ordem</b></td>
+      <td nowrap><b>Comissão</b></td>
+      <td nowrap><b>Swap</b></td>
+      <td nowrap><b>Lucro</b></td>
+      <td nowrap><b>Saldo</b></td>
+      <td nowrap><b>Comentário</b></td>
+   </tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.03 00:00:00</td><td>1</td><td></td><td>balance</td><td></td><td></td><td></td><td></td><td>0.00</td><td>0.00</td><td>20 000.00</td><td>20 000.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.03 09:45:00</td><td>2</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>186793</td><td>2</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 000.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.03 09:57:40</td><td>3</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>187365</td><td>3</td><td>0.00</td><td>0.00</td><td>114.40</td><td>20 114.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.04 09:15:00</td><td>4</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>187966</td><td>4</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 114.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.04 09:34:40</td><td>5</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>188496</td><td>5</td><td>0.00</td><td>0.00</td><td>106.00</td><td>20 220.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.05 09:15:00</td><td>6</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>186683</td><td>6</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 220.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.05 09:30:40</td><td>7</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>187297</td><td>7</td><td>0.00</td><td>0.00</td><td>122.80</td><td>20 343.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.06 09:15:00</td><td>8</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>184733</td><td>8</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 343.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.06 09:18:40</td><td>9</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>184176</td><td>9</td><td>0.00</td><td>0.00</td><td>111.40</td><td>20 454.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 10:45:00</td><td>10</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>182762</td><td>10</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 454.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 10:56:40</td><td>11</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>182211</td><td>11</td><td>0.00</td><td>0.00</td><td>110.20</td><td>20 564.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 11:00:00</td><td>12</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>179254</td><td>12</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 564.80</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 11:45:40</td><td>13</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>179856</td><td>13</td><td>0.00</td><td>0.00</td><td>-120.40</td><td>20 444.40</td><td>sl 179856</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 12:30:00</td><td>14</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>180032</td><td>14</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 444.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 17:30:00</td><td>15</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>179708</td><td>15</td><td>0.00</td><td>0.00</td><td>-64.80</td><td>20 379.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.11 09:15:00</td><td>16</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>179379</td><td>16</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 379.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.11 10:30:40</td><td>17</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>178713</td><td>17</td><td>0.00</td><td>0.00</td><td>133.20</td><td>20 512.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 09:15:00</td><td>18</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>175368</td><td>18</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 512.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 09:30:40</td><td>19</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174909</td><td>19</td><td>0.00</td><td>0.00</td><td>-91.80</td><td>20 421.00</td><td>sl 174909</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 10:00:00</td><td>20</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>175573</td><td>20</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 421.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 10:07:40</td><td>21</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>175022</td><td>21</td><td>0.00</td><td>0.00</td><td>-110.20</td><td>20 310.80</td><td>sl 175022</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.12 11:30:00</td><td>22</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>175210</td><td>22</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 310.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.12 11:52:40</td><td>23</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174555</td><td>23</td><td>0.00</td><td>0.00</td><td>-131.00</td><td>20 179.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 09:15:00</td><td>24</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>173431</td><td>24</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 179.80</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 09:36:40</td><td>25</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>173909</td><td>25</td><td>0.00</td><td>0.00</td><td>-95.60</td><td>20 084.20</td><td>sl 173909</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 12:00:00</td><td>26</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>174054</td><td>26</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 084.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 13:59:40</td><td>27</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>174054</td><td>27</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 084.20</td><td>sl 174054</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.13 16:00:00</td><td>28</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>173881</td><td>28</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 084.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.13 17:30:00</td><td>29</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>173861</td><td>29</td><td>0.00</td><td>0.00</td><td>4.00</td><td>20 088.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.14 10:45:00</td><td>30</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>172788</td><td>30</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 088.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.14 11:13:40</td><td>31</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>172222</td><td>31</td><td>0.00</td><td>0.00</td><td>113.20</td><td>20 201.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.17 09:15:00</td><td>32</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>173335</td><td>32</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 201.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.17 10:09:40</td><td>33</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174095</td><td>33</td><td>0.00</td><td>0.00</td><td>152.00</td><td>20 353.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.18 10:45:00</td><td>34</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>174883</td><td>34</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 353.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.18 11:25:40</td><td>35</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174167</td><td>35</td><td>0.00</td><td>0.00</td><td>-143.20</td><td>20 210.20</td><td>sl 174167</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.18 12:00:00</td><td>36</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>173406</td><td>36</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 210.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.18 17:30:00</td><td>37</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>172957</td><td>37</td><td>0.00</td><td>0.00</td><td>89.80</td><td>20 300.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.19 09:15:00</td><td>38</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>174163</td><td>38</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 300.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.19 09:34:40</td><td>39</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174821</td><td>39</td><td>0.00</td><td>0.00</td><td>131.60</td><td>20 431.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.20 10:30:00</td><td>40</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>174101</td><td>40</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 431.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.20 10:36:20</td><td>41</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>174688</td><td>41</td><td>0.00</td><td>0.00</td><td>117.40</td><td>20 549.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.21 09:15:00</td><td>42</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>174822</td><td>42</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 549.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.21 09:31:40</td><td>43</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>175347</td><td>43</td><td>0.00</td><td>0.00</td><td>105.00</td><td>20 654.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.24 09:15:00</td><td>44</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>176128</td><td>44</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 654.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.24 10:32:40</td><td>45</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>176697</td><td>45</td><td>0.00</td><td>0.00</td><td>-113.80</td><td>20 540.20</td><td>sl 176697</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.24 11:45:00</td><td>46</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>178622</td><td>46</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 540.20</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.24 12:25:40</td><td>47</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>179806</td><td>47</td><td>0.00</td><td>0.00</td><td>236.80</td><td>20 777.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.25 12:45:00</td><td>48</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>179450</td><td>48</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 777.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.25 12:55:40</td><td>49</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>180000</td><td>49</td><td>0.00</td><td>0.00</td><td>110.00</td><td>20 887.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 09:15:00</td><td>50</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>182632</td><td>50</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 887.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 09:30:40</td><td>51</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>181999</td><td>51</td><td>0.00</td><td>0.00</td><td>-126.60</td><td>20 760.40</td><td>sl 181999</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 10:30:00</td><td>52</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>182734</td><td>52</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 760.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 10:35:40</td><td>53</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>181835</td><td>53</td><td>0.00</td><td>0.00</td><td>-179.80</td><td>20 580.60</td><td>sl 181835</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 13:00:00</td><td>54</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>181655</td><td>54</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 580.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 13:09:40</td><td>55</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>181743</td><td>55</td><td>0.00</td><td>0.00</td><td>-17.60</td><td>20 563.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.27 10:15:00</td><td>56</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>180644</td><td>56</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 563.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.27 11:27:40</td><td>57</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>180032</td><td>57</td><td>0.00</td><td>0.00</td><td>122.40</td><td>20 685.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 09:30:00</td><td>58</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>182867</td><td>58</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 685.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 09:39:40</td><td>59</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>182343</td><td>59</td><td>0.00</td><td>0.00</td><td>-104.80</td><td>20 580.60</td><td>sl 182343</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 09:45:00</td><td>60</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>182331</td><td>60</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 580.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 10:16:20</td><td>61</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>182331</td><td>61</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 580.60</td><td>sl 182331</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 11:15:00</td><td>62</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>181374</td><td>62</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 580.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 13:04:40</td><td>63</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>180267</td><td>63</td><td>0.00</td><td>0.00</td><td>221.40</td><td>20 802.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.31 10:00:00</td><td>64</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>183740</td><td>64</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 802.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.31 10:05:40</td><td>65</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>184373</td><td>65</td><td>0.00</td><td>0.00</td><td>126.60</td><td>20 928.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.01 10:15:00</td><td>66</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>184451</td><td>66</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 928.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.01 10:21:40</td><td>67</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>183713</td><td>67</td><td>0.00</td><td>0.00</td><td>-147.60</td><td>20 781.00</td><td>sl 183713</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.01 10:45:00</td><td>68</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>185186</td><td>68</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 781.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.01 11:00:40</td><td>69</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>186580</td><td>69</td><td>0.00</td><td>0.00</td><td>278.80</td><td>21 059.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 09:45:00</td><td>70</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>186790</td><td>70</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 059.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 10:00:40</td><td>71</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>187331</td><td>71</td><td>0.00</td><td>0.00</td><td>108.20</td><td>21 168.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.03 09:15:00</td><td>72</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193620</td><td>72</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 168.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.03 09:25:40</td><td>73</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>194181</td><td>73</td><td>0.00</td><td>0.00</td><td>112.20</td><td>21 280.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.04 09:45:00</td><td>74</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>190962</td><td>74</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 280.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.04 10:16:40</td><td>75</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>190289</td><td>75</td><td>0.00</td><td>0.00</td><td>134.60</td><td>21 414.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.08 09:15:00</td><td>76</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193502</td><td>76</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 414.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.08 09:50:40</td><td>77</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>194140</td><td>77</td><td>0.00</td><td>0.00</td><td>127.60</td><td>21 542.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.09 09:15:00</td><td>78</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>192914</td><td>78</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 542.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.09 10:36:40</td><td>79</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>192348</td><td>79</td><td>0.00</td><td>0.00</td><td>113.20</td><td>21 655.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.10 10:45:00</td><td>80</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>191347</td><td>80</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 655.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.10 11:02:40</td><td>81</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192096</td><td>81</td><td>0.00</td><td>0.00</td><td>149.80</td><td>21 805.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 09:15:00</td><td>82</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193819</td><td>82</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 805.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 09:30:40</td><td>83</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>193169</td><td>83</td><td>0.00</td><td>0.00</td><td>-130.00</td><td>21 675.40</td><td>sl 193169</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 11:45:00</td><td>84</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>192985</td><td>84</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 675.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 13:33:40</td><td>85</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>193982</td><td>85</td><td>0.00</td><td>0.00</td><td>-199.40</td><td>21 476.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.14 09:15:00</td><td>86</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>189425</td><td>86</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 476.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.14 10:16:40</td><td>87</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>190266</td><td>87</td><td>0.00</td><td>0.00</td><td>-168.20</td><td>21 307.80</td><td>sl 190266</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.14 11:00:00</td><td>88</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>190463</td><td>88</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 307.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.14 12:05:40</td><td>89</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>191856</td><td>89</td><td>0.00</td><td>0.00</td><td>278.60</td><td>21 586.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.15 12:45:00</td><td>90</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193114</td><td>90</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 586.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.15 14:00:40</td><td>91</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>193654</td><td>91</td><td>0.00</td><td>0.00</td><td>108.00</td><td>21 694.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.16 10:15:00</td><td>92</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>191892</td><td>92</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 694.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.16 10:25:40</td><td>93</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>191321</td><td>93</td><td>0.00</td><td>0.00</td><td>114.20</td><td>21 808.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.17 09:15:00</td><td>94</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>192920</td><td>94</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 808.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.17 09:56:40</td><td>95</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192165</td><td>95</td><td>0.00</td><td>0.00</td><td>-151.00</td><td>21 657.60</td><td>sl 192165</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.17 10:45:00</td><td>96</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>188817</td><td>96</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 657.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.17 10:50:40</td><td>97</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>189702</td><td>97</td><td>0.00</td><td>0.00</td><td>-177.00</td><td>21 480.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 10:00:00</td><td>98</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>190355</td><td>98</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 480.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 16:21:20</td><td>99</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>191055</td><td>99</td><td>0.00</td><td>0.00</td><td>-140.00</td><td>21 340.60</td><td>sl 191055</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 16:30:00</td><td>100</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>191004</td><td>100</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 340.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 17:30:00</td><td>101</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>190860</td><td>101</td><td>0.00</td><td>0.00</td><td>-28.80</td><td>21 311.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 09:15:00</td><td>102</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193124</td><td>102</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 311.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 09:21:40</td><td>103</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192538</td><td>103</td><td>0.00</td><td>0.00</td><td>-117.20</td><td>21 194.60</td><td>sl 192538</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 09:30:00</td><td>104</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>192302</td><td>104</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 194.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 10:17:20</td><td>105</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>191620</td><td>105</td><td>0.00</td><td>0.00</td><td>-136.40</td><td>21 058.20</td><td>sl 191620</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 12:30:00</td><td>106</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>191755</td><td>106</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 058.20</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 17:30:00</td><td>107</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192321</td><td>107</td><td>0.00</td><td>0.00</td><td>113.20</td><td>21 171.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.22 09:30:00</td><td>108</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>190937</td><td>108</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 171.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.22 09:44:20</td><td>109</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>190361</td><td>109</td><td>0.00</td><td>0.00</td><td>115.20</td><td>21 286.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.23 09:30:00</td><td>110</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>190784</td><td>110</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 286.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.23 10:06:40</td><td>111</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>191368</td><td>111</td><td>0.00</td><td>0.00</td><td>-116.80</td><td>21 169.80</td><td>sl 191368</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.23 10:45:00</td><td>112</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>193063</td><td>112</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 169.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.23 11:54:40</td><td>113</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192035</td><td>113</td><td>0.00</td><td>0.00</td><td>-205.60</td><td>20 964.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 09:15:00</td><td>114</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>189925</td><td>114</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 964.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 09:18:20</td><td>115</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>190430</td><td>115</td><td>0.00</td><td>0.00</td><td>-101.00</td><td>20 863.20</td><td>sl 190430</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 09:30:00</td><td>116</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>191075</td><td>116</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 863.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 10:18:40</td><td>117</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>191075</td><td>117</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 863.20</td><td>sl 191075</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 10:30:00</td><td>118</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>190901</td><td>118</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 863.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 12:11:40</td><td>119</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>189794</td><td>119</td><td>0.00</td><td>0.00</td><td>221.40</td><td>21 084.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 09:15:00</td><td>120</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>188362</td><td>120</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 084.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 10:09:40</td><td>121</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>188958</td><td>121</td><td>0.00</td><td>0.00</td><td>-119.20</td><td>20 965.40</td><td>sl 188958</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 10:45:00</td><td>122</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>187688</td><td>122</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 965.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 12:19:20</td><td>123</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>188503</td><td>123</td><td>0.00</td><td>0.00</td><td>-163.00</td><td>20 802.40</td><td>sl 188503</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 12:45:00</td><td>124</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>188466</td><td>124</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 802.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 12:46:40</td><td>125</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>188189</td><td>125</td><td>0.00</td><td>0.00</td><td>-55.40</td><td>20 747.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.28 10:15:00</td><td>126</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>187034</td><td>126</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 747.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.28 11:10:40</td><td>127</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>187725</td><td>127</td><td>0.00</td><td>0.00</td><td>-138.20</td><td>20 608.80</td><td>sl 187725</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.28 11:30:00</td><td>128</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>188849</td><td>128</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 608.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.28 12:06:20</td><td>129</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>187954</td><td>129</td><td>0.00</td><td>0.00</td><td>-179.00</td><td>20 429.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.29 09:45:00</td><td>130</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>187535</td><td>130</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 429.80</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.29 09:58:40</td><td>131</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>186994</td><td>131</td><td>0.00</td><td>0.00</td><td>108.20</td><td>20 538.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.30 09:30:00</td><td>132</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>191597</td><td>132</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 538.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.30 09:30:40</td><td>133</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192944</td><td>133</td><td>0.00</td><td>0.00</td><td>269.40</td><td>20 807.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.01 09:15:00</td><td>134</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>191924</td><td>134</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 807.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.01 09:30:40</td><td>135</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>192837</td><td>135</td><td>0.00</td><td>0.00</td><td>182.60</td><td>20 990.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.02 09:30:00</td><td>136</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>194136</td><td>136</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 990.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.02 09:30:40</td><td>137</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>195663</td><td>137</td><td>0.00</td><td>0.00</td><td>305.40</td><td>21 295.40</td><td>tp 195663</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.05 10:45:00</td><td>138</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>214057</td><td>138</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 295.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.05 10:47:40</td><td>139</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>212202</td><td>139</td><td>0.00</td><td>0.00</td><td>-371.00</td><td>20 924.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.06 10:00:00</td><td>140</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>213117</td><td>140</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 924.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.06 10:11:40</td><td>141</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>213683</td><td>141</td><td>0.00</td><td>0.00</td><td>113.20</td><td>21 037.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 09:15:00</td><td>142</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>209776</td><td>142</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 037.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 09:31:20</td><td>143</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>210468</td><td>143</td><td>0.00</td><td>0.00</td><td>-138.40</td><td>20 899.20</td><td>sl 210468</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 10:30:00</td><td>144</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>210952</td><td>144</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 899.20</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 11:09:40</td><td>145</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>209984</td><td>145</td><td>0.00</td><td>0.00</td><td>-193.60</td><td>20 705.60</td><td>sl 209984</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.08 09:15:00</td><td>146</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>208780</td><td>146</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 705.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.08 10:10:40</td><td>147</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>209429</td><td>147</td><td>0.00</td><td>0.00</td><td>-129.80</td><td>20 575.80</td><td>sl 209429</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.08 11:30:00</td><td>148</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>211023</td><td>148</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 575.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.08 11:38:40</td><td>149</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>212268</td><td>149</td><td>0.00</td><td>0.00</td><td>249.00</td><td>20 824.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.09 11:30:00</td><td>150</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>213649</td><td>150</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 824.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.09 11:34:40</td><td>151</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>214317</td><td>151</td><td>0.00</td><td>0.00</td><td>133.60</td><td>20 958.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.13 09:30:00</td><td>152</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>212003</td><td>152</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 958.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.13 09:38:40</td><td>153</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>211427</td><td>153</td><td>0.00</td><td>0.00</td><td>115.20</td><td>21 073.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.14 09:15:00</td><td>154</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>209940</td><td>154</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 073.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.14 09:30:40</td><td>155</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>209201</td><td>155</td><td>0.00</td><td>0.00</td><td>147.80</td><td>21 221.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 09:15:00</td><td>156</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>207740</td><td>156</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 221.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 09:35:40</td><td>157</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>208667</td><td>157</td><td>0.00</td><td>0.00</td><td>-185.40</td><td>21 036.00</td><td>sl 208667</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 09:45:00</td><td>158</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>208510</td><td>158</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 036.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 10:47:40</td><td>159</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>208510</td><td>159</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 036.00</td><td>sl 208510</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.15 11:45:00</td><td>160</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>210296</td><td>160</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 036.00</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.15 14:03:40</td><td>161</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>209495</td><td>161</td><td>0.00</td><td>0.00</td><td>-160.20</td><td>20 875.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.16 09:15:00</td><td>162</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>208861</td><td>162</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 875.80</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.16 09:47:40</td><td>163</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>209435</td><td>163</td><td>0.00</td><td>0.00</td><td>114.80</td><td>20 990.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.19 09:15:00</td><td>164</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>210526</td><td>164</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 990.60</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.19 09:44:40</td><td>165</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>211080</td><td>165</td><td>0.00</td><td>0.00</td><td>110.80</td><td>21 101.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 13:15:00</td><td>166</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>212671</td><td>166</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 101.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 16:17:40</td><td>167</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>211517</td><td>167</td><td>0.00</td><td>0.00</td><td>-230.80</td><td>20 870.60</td><td>sl 211517</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 16:30:00</td><td>168</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>211950</td><td>168</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 870.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 17:19:40</td><td>169</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>212426</td><td>169</td><td>0.00</td><td>0.00</td><td>-95.20</td><td>20 775.40</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.21 09:15:00</td><td>170</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>212276</td><td>170</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 775.40</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.21 09:51:40</td><td>171</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>212800</td><td>171</td><td>0.00</td><td>0.00</td><td>104.80</td><td>20 880.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 09:15:00</td><td>172</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>208485</td><td>172</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 880.20</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 10:08:40</td><td>173</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>209219</td><td>173</td><td>0.00</td><td>0.00</td><td>-146.80</td><td>20 733.40</td><td>sl 209219</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 11:00:00</td><td>174</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>208695</td><td>174</td><td>0.00</td><td>0.00</td><td>0.00</td><td>20 733.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 11:21:40</td><td>175</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>207311</td><td>175</td><td>0.00</td><td>0.00</td><td>276.80</td><td>21 010.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.23 12:30:00</td><td>176</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>208091</td><td>176</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 010.20</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.23 15:02:40</td><td>177</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>208680</td><td>177</td><td>0.00</td><td>0.00</td><td>117.80</td><td>21 128.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.26 09:15:01</td><td>178</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>177215</td><td>178</td><td>0.00</td><td>0.00</td><td>0.00</td><td>21 128.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.26 09:39:00</td><td>179</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>168863</td><td>179</td><td>0.00</td><td>0.00</td><td>1 670.40</td><td>22 798.40</td><td>tp 168863</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.26 09:39:00</td><td>180</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>166790</td><td>180</td><td>0.00</td><td>0.00</td><td>0.00</td><td>22 798.40</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.26 09:39:20</td><td>181</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>166791</td><td>181</td><td>0.00</td><td>0.00</td><td>-0.20</td><td>22 798.20</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.27 09:15:00</td><td>182</td><td>WIN$</td><td>buy</td><td>in</td><td>1</td><td>178681</td><td>182</td><td>0.00</td><td>0.00</td><td>0.00</td><td>22 798.20</td><td>CVS C P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.27 09:34:40</td><td>183</td><td>WIN$</td><td>sell</td><td>out</td><td>1</td><td>179320</td><td>183</td><td>0.00</td><td>0.00</td><td>127.80</td><td>22 926.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.28 09:15:00</td><td>184</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>177170</td><td>184</td><td>0.00</td><td>0.00</td><td>0.00</td><td>22 926.00</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.28 10:15:40</td><td>185</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>176416</td><td>185</td><td>0.00</td><td>0.00</td><td>150.80</td><td>23 076.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.29 09:15:00</td><td>186</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>173350</td><td>186</td><td>0.00</td><td>0.00</td><td>0.00</td><td>23 076.80</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.29 10:18:40</td><td>187</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>172541</td><td>187</td><td>0.00</td><td>0.00</td><td>161.80</td><td>23 238.60</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.30 09:15:00</td><td>188</td><td>WIN$</td><td>sell</td><td>in</td><td>1</td><td>170140</td><td>188</td><td>0.00</td><td>0.00</td><td>0.00</td><td>23 238.60</td><td>CVS V P=1.00</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.30 09:44:40</td><td>189</td><td>WIN$</td><td>buy</td><td>out</td><td>1</td><td>169531</td><td>189</td><td>0.00</td><td>0.00</td><td>121.80</td><td>23 360.40</td><td></td></tr>
+   <tr align="right">
+      <td nowrap colspan="8" style="height: 30px"></td>
+      <td nowrap><b>0.00</b></td>
+      <td nowrap><b>0.00</b></td>
+      <td nowrap><b>3 360.40</b></td>
+      <td nowrap><b>23 360.40</b></td>
+      <td nowrap></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+   </tr>
+</table>
+</div>
+</body>
+</html>

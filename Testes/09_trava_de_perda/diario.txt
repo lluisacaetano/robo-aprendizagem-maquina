@@ -1,0 +1,849 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 183564 bytes loaded
+Tester	5839 Mb available, 72 blocks set for ticks generating
+Tester	initial deposit 20000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WIN$,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WIN$,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2026.08.03 00:00 to 2026.10.31 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=20.0
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=0.0
+Tester	  InpAlvoPontos=0.0
+Tester	  InpGatilhoPontos=0.0
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=1
+Tester	  InpLote=1.0
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=17:00
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=3.0
+Tester	  InpPerdaMaxDiaPct=0.5
+Tester	  InpMaxOperacoesDia=4
+Tester	  InpMaxStopsSeguidos=3
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=0
+Tester	  InpPregoesTreino=90
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=true
+Tester	  InpRotulo=09_trava_de_perda
+2026.08.03 00:00:00   Cata-vento Seletivo iniciado | sinais em WIN$, ordens em WIN$ | DMI(12), ADX >= 20 | R$ 0.20 por ponto
+2026.08.03 00:00:00   Saidas em ATR(14): stop 1.5, alvo 3.0, trava no zero a zero apos 1.5
+2026.08.03 00:00:00   Lote POR RISCO: 0.25% do capital por operacao, 0.50% com P >= 0.65, de 1 a 5 contratos
+2026.08.03 00:00:00   Modelo DESLIGADO: o robo opera todo candidato da regra.
+2026.08.03 00:00:00   Janela 09:15 as 17:00 | encerramento 17:30 | limites diarios +3.00% / -0.50% do capital | 4 operacoes | 3 stops seguidos
+2026.08.03 09:03:00   === Novo pregao: 2026.08.03 | limites do dia liberados ===
+2026.08.03 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.03 09:15:00   [RECUSA] ADX 22.8 nao esta subindo (anterior 26.0)
+2026.08.03 09:30:00   [RECUSA] ADX 20.0 < 20.0: tendencia sem forca
+2026.08.03 09:45:00   [SINAL] COMPRA | DI+ 23.41 DI- 12.24 | ADX 21.73 subindo (anterior 19.98) | ATR 373
+2026.08.03 09:45:00   COMPRA EXECUTADA | preco 186793 | lote 1.00 | ATR 373 | SL 186233 (560 pts) | TP 187912 (1119 pts)
+2026.08.03 09:57:40   ZERO A ZERO | ticket 2 | stop movido para a entrada 186793 (572 pts a favor)
+2026.08.03 10:15:00   [SINAL] COMPRA | DI+ 26.20 DI- 14.28 | ADX 26.58 subindo (anterior 26.06) | ATR 444
+2026.08.03 10:15:00   COMPRA EXECUTADA | preco 186485 | lote 1.00 | ATR 444 | SL 185819 (666 pts) | TP 187816 (1331 pts)
+2026.08.03 10:18:40   TRAVA DIARIA | perda maxima atingida: R$ -105.40 (limite R$ -100.00, 0.50% do capital)
+2026.08.03 10:18:40   POSICAO FECHADA | ticket 4 | motivo: perda maxima diaria
+2026.08.04 09:02:00   === Novo pregao: 2026.08.04 | limites do dia liberados ===
+2026.08.04 09:02:00   [RECUSA] fora da janela de entradas
+2026.08.04 09:15:00   [SINAL] COMPRA | DI+ 29.56 DI- 5.11 | ADX 52.68 subindo (anterior 49.44) | ATR 344
+2026.08.04 09:15:00   COMPRA EXECUTADA | preco 187966 | lote 1.00 | ATR 344 | SL 187449 (517 pts) | TP 188999 (1033 pts)
+2026.08.04 09:34:40   ZERO A ZERO | ticket 6 | stop movido para a entrada 187966 (530 pts a favor)
+2026.08.04 10:15:00   [SINAL] COMPRA | DI+ 39.78 DI- 2.62 | ADX 67.62 subindo (anterior 63.98) | ATR 492
+2026.08.04 10:15:00   COMPRA EXECUTADA | preco 188899 | lote 1.00 | ATR 492 | SL 188162 (737 pts) | TP 190374 (1475 pts)
+2026.08.04 10:30:00   [RECUSA] ADX 65.9 nao esta subindo (anterior 67.6)
+2026.08.04 10:45:00   [RECUSA] ADX 59.3 nao esta subindo (anterior 65.9)
+2026.08.04 11:00:00   [RECUSA] ADX 50.9 nao esta subindo (anterior 59.3)
+2026.08.04 11:15:00   [RECUSA] ADX 43.8 nao esta subindo (anterior 50.9)
+2026.08.04 11:30:00   [RECUSA] ADX 37.8 nao esta subindo (anterior 43.8)
+2026.08.04 11:45:00   [RECUSA] ADX 34.7 nao esta subindo (anterior 37.8)
+2026.08.04 12:00:00   [RECUSA] ADX 33.5 nao esta subindo (anterior 34.7)
+2026.08.04 12:15:00   [SINAL] COMPRA | DI+ 25.06 DI- 11.50 | ADX 34.01 subindo (anterior 33.45) | ATR 710
+2026.08.04 12:15:00   COMPRA EXECUTADA | preco 186762 | lote 1.00 | ATR 710 | SL 185698 (1064 pts) | TP 188891 (2129 pts)
+2026.08.04 13:31:40   TRAVA DIARIA | perda maxima atingida: R$ -112.00 (limite R$ -99.47, 0.50% do capital)
+2026.08.04 13:31:40   POSICAO FECHADA | ticket 10 | motivo: perda maxima diaria
+2026.08.05 09:03:00   === Novo pregao: 2026.08.05 | limites do dia liberados ===
+2026.08.05 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.05 09:15:00   [SINAL] COMPRA | DI+ 22.09 DI- 9.26 | ADX 21.48 subindo (anterior 17.94) | ATR 275
+2026.08.05 09:15:00   COMPRA EXECUTADA | preco 186683 | lote 1.00 | ATR 275 | SL 186271 (412 pts) | TP 187507 (824 pts)
+2026.08.05 09:23:40   ZERO A ZERO | ticket 12 | stop movido para a entrada 186683 (437 pts a favor)
+2026.08.05 10:15:00   [RECUSA] ADX 32.7 nao esta subindo (anterior 35.5)
+2026.08.05 10:30:00   [SINAL] COMPRA | DI+ 29.92 DI- 13.63 | ADX 33.42 subindo (anterior 32.70) | ATR 380
+2026.08.05 10:30:00   COMPRA EXECUTADA | preco 187298 | lote 1.00 | ATR 380 | SL 186728 (570 pts) | TP 188438 (1140 pts)
+2026.08.05 11:05:40   ZERO A ZERO | ticket 14 | stop movido para a entrada 187298 (594 pts a favor)
+2026.08.05 11:30:00   [RECUSA] ADX 32.0 nao esta subindo (anterior 33.4)
+2026.08.05 11:45:00   [RECUSA] ADX 30.2 nao esta subindo (anterior 32.0)
+2026.08.05 12:00:00   [RECUSA] ADX 28.5 nao esta subindo (anterior 30.2)
+2026.08.05 12:15:00   [RECUSA] ADX 27.0 nao esta subindo (anterior 28.5)
+2026.08.05 12:30:00   [RECUSA] ADX 23.8 nao esta subindo (anterior 27.0)
+2026.08.05 12:45:00   [SINAL] VENDA | DI+ 10.32 DI- 19.08 | ADX 24.77 subindo (anterior 23.85) | ATR 631
+2026.08.05 12:45:00   VENDA EXECUTADA | preco 186448 | lote 1.00 | ATR 631 | SL 187395 (947 pts) | TP 184554 (1894 pts)
+2026.08.05 17:30:00   POSICAO FECHADA | ticket 16 | motivo: horario de encerramento
+2026.08.06 09:02:00   === Novo pregao: 2026.08.06 | limites do dia liberados ===
+2026.08.06 09:02:00   [RECUSA] fora da janela de entradas
+2026.08.06 09:15:00   [SINAL] VENDA | DI+ 8.22 DI- 30.93 | ADX 57.43 subindo (anterior 57.32) | ATR 296
+2026.08.06 09:15:00   VENDA EXECUTADA | preco 184733 | lote 1.00 | ATR 296 | SL 185176 (443 pts) | TP 183846 (887 pts)
+2026.08.06 09:16:20   ZERO A ZERO | ticket 18 | stop movido para a entrada 184733 (505 pts a favor)
+2026.08.06 10:15:00   [RECUSA] ADX 52.9 nao esta subindo (anterior 58.6)
+2026.08.06 10:30:00   [RECUSA] ADX 46.1 nao esta subindo (anterior 52.9)
+2026.08.06 10:45:00   [RECUSA] ADX 40.1 nao esta subindo (anterior 46.1)
+2026.08.06 11:00:00   [RECUSA] ADX 36.7 nao esta subindo (anterior 40.1)
+2026.08.06 11:15:00   [RECUSA] ADX 34.9 nao esta subindo (anterior 36.7)
+2026.08.06 11:30:00   [RECUSA] ADX 34.1 nao esta subindo (anterior 34.9)
+2026.08.06 11:45:00   [RECUSA] ADX 30.4 nao esta subindo (anterior 34.1)
+2026.08.06 12:00:00   [RECUSA] ADX 28.4 nao esta subindo (anterior 30.4)
+2026.08.06 12:15:00   [RECUSA] ADX 24.6 nao esta subindo (anterior 28.4)
+2026.08.06 12:30:00   [SINAL] VENDA | DI+ 15.17 DI- 25.40 | ADX 24.73 subindo (anterior 24.64) | ATR 606
+2026.08.06 12:30:00   VENDA EXECUTADA | preco 184509 | lote 1.00 | ATR 606 | SL 185418 (909 pts) | TP 182692 (1817 pts)
+2026.08.06 16:25:20   ZERO A ZERO | ticket 20 | stop movido para a entrada 184509 (995 pts a favor)
+2026.08.06 17:30:00   POSICAO FECHADA | ticket 20 | motivo: horario de encerramento
+2026.08.07 09:03:00   === Novo pregao: 2026.08.07 | limites do dia liberados ===
+2026.08.07 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.07 09:15:00   [RECUSA] ADX 42.6 nao esta subindo (anterior 46.4)
+2026.08.07 09:30:00   [RECUSA] ADX 37.6 nao esta subindo (anterior 42.6)
+2026.08.07 09:45:00   [RECUSA] ADX 32.3 nao esta subindo (anterior 37.6)
+2026.08.07 10:00:00   [RECUSA] ADX 30.4 nao esta subindo (anterior 32.3)
+2026.08.07 10:15:00   [RECUSA] ADX 26.1 nao esta subindo (anterior 30.4)
+2026.08.07 10:30:00   [RECUSA] ADX 22.5 nao esta subindo (anterior 26.1)
+2026.08.07 10:45:00   [SINAL] VENDA | DI+ 17.94 DI- 30.80 | ADX 23.11 subindo (anterior 22.51) | ATR 435
+2026.08.07 10:45:00   VENDA EXECUTADA | preco 182762 | lote 1.00 | ATR 435 | SL 183414 (652 pts) | TP 181458 (1304 pts)
+2026.08.07 11:01:40   ZERO A ZERO | ticket 22 | stop movido para a entrada 182762 (728 pts a favor)
+2026.08.07 11:15:00   [SINAL] VENDA | DI+ 12.84 DI- 43.11 | ADX 30.15 subindo (anterior 25.79) | ATR 512
+2026.08.07 11:15:00   VENDA EXECUTADA | preco 181589 | lote 1.00 | ATR 512 | SL 182357 (768 pts) | TP 180053 (1536 pts)
+2026.08.07 11:46:40   ZERO A ZERO | ticket 24 | stop movido para a entrada 181589 (827 pts a favor)
+2026.08.07 13:45:00   [SINAL] VENDA | DI+ 3.16 DI- 43.30 | ADX 69.51 subindo (anterior 66.43) | ATR 492
+2026.08.07 13:45:00   VENDA EXECUTADA | preco 180104 | lote 1.00 | ATR 492 | SL 180842 (738 pts) | TP 178628 (1476 pts)
+2026.08.07 15:47:40   TRAVA DIARIA | ganho maximo atingido: R$ 607.60 (limite R$ 606.11, 3.00% do capital)
+2026.08.07 15:47:40   POSICAO FECHADA | ticket 26 | motivo: ganho maximo diario
+2026.08.10 09:02:00   === Novo pregao: 2026.08.10 | limites do dia liberados ===
+2026.08.10 09:02:00   [RECUSA] fora da janela de entradas
+2026.08.10 09:15:00   [RECUSA] ADX 42.1 nao esta subindo (anterior 42.4)
+2026.08.10 09:30:00   [RECUSA] ADX 38.2 nao esta subindo (anterior 42.1)
+2026.08.10 09:45:00   [RECUSA] ADX 36.4 nao esta subindo (anterior 38.2)
+2026.08.10 10:00:00   [RECUSA] ADX 33.3 nao esta subindo (anterior 36.4)
+2026.08.10 10:15:00   [RECUSA] ADX 30.2 nao esta subindo (anterior 33.3)
+2026.08.10 10:30:00   [RECUSA] ADX 26.2 nao esta subindo (anterior 30.2)
+2026.08.10 10:45:00   [RECUSA] ADX 24.2 nao esta subindo (anterior 26.2)
+2026.08.10 11:00:00   [SINAL] VENDA | DI+ 15.54 DI- 31.51 | ADX 25.70 subindo (anterior 24.19) | ATR 401
+2026.08.10 11:00:00   VENDA EXECUTADA | preco 179254 | lote 1.00 | ATR 401 | SL 179856 (602 pts) | TP 178051 (1203 pts)
+2026.08.10 11:44:40   TRAVA DIARIA | perda maxima atingida: R$ -115.80 (limite R$ -104.06, 0.50% do capital)
+2026.08.10 11:44:40   POSICAO FECHADA | ticket 28 | motivo: perda maxima diaria
+2026.08.11 09:03:00   === Novo pregao: 2026.08.11 | limites do dia liberados ===
+2026.08.11 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.11 09:15:00   [SINAL] VENDA | DI+ 8.45 DI- 25.69 | ADX 27.81 subindo (anterior 23.68) | ATR 248
+2026.08.11 09:15:00   VENDA EXECUTADA | preco 179379 | lote 1.00 | ATR 248 | SL 179750 (371 pts) | TP 178636 (743 pts)
+2026.08.11 10:27:40   ZERO A ZERO | ticket 30 | stop movido para a entrada 179379 (473 pts a favor)
+2026.08.11 10:45:00   [SINAL] VENDA | DI+ 10.95 DI- 22.54 | ADX 27.43 subindo (anterior 26.12) | ATR 356
+2026.08.11 10:45:00   VENDA EXECUTADA | preco 179197 | lote 1.00 | ATR 356 | SL 179731 (534 pts) | TP 178129 (1068 pts)
+2026.08.11 10:54:40   ZERO A ZERO | ticket 32 | stop movido para a entrada 179197 (614 pts a favor)
+2026.08.11 11:30:00   [SINAL] VENDA | DI+ 6.63 DI- 36.48 | ADX 38.54 subindo (anterior 32.95) | ATR 441
+2026.08.11 11:30:00   VENDA EXECUTADA | preco 177977 | lote 1.00 | ATR 441 | SL 178639 (662 pts) | TP 176653 (1324 pts)
+2026.08.11 12:03:40   ZERO A ZERO | ticket 34 | stop movido para a entrada 177977 (718 pts a favor)
+2026.08.11 12:30:00   [SINAL] VENDA | DI+ 3.40 DI- 47.91 | ADX 59.93 subindo (anterior 55.05) | ATR 548
+2026.08.11 12:30:00   VENDA EXECUTADA | preco 176611 | lote 1.00 | ATR 548 | SL 177433 (822 pts) | TP 174967 (1644 pts)
+2026.08.11 13:27:40   TRAVA DIARIA | ganho maximo atingido: R$ 622.20 (limite R$ 620.85, 3.00% do capital)
+2026.08.11 13:27:40   POSICAO FECHADA | ticket 36 | motivo: ganho maximo diario
+2026.08.12 09:00:00   === Novo pregao: 2026.08.12 | limites do dia liberados ===
+2026.08.12 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.12 09:15:00   [SINAL] COMPRA | DI+ 25.56 DI- 7.52 | ADX 31.14 subindo (anterior 26.89) | ATR 306
+2026.08.12 09:15:00   COMPRA EXECUTADA | preco 175368 | lote 1.00 | ATR 306 | SL 174909 (459 pts) | TP 176286 (918 pts)
+2026.08.12 09:45:00   [RECUSA] ADX 32.5 nao esta subindo (anterior 34.7)
+2026.08.12 10:00:00   [SINAL] COMPRA | DI+ 23.58 DI- 10.34 | ADX 33.47 subindo (anterior 32.46) | ATR 367
+2026.08.12 10:00:00   COMPRA EXECUTADA | preco 175573 | lote 1.00 | ATR 367 | SL 175022 (551 pts) | TP 176675 (1102 pts)
+2026.08.12 10:00:40   TRAVA DIARIA | perda maxima atingida: R$ -154.40 (limite R$ -106.58, 0.50% do capital)
+2026.08.12 10:00:40   POSICAO FECHADA | ticket 40 | motivo: perda maxima diaria
+2026.08.13 09:03:00   === Novo pregao: 2026.08.13 | limites do dia liberados ===
+2026.08.13 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.13 09:15:00   [SINAL] VENDA | DI+ 5.36 DI- 38.37 | ADX 55.03 subindo (anterior 51.31) | ATR 319
+2026.08.13 09:15:00   VENDA EXECUTADA | preco 173431 | lote 1.00 | ATR 319 | SL 173909 (478 pts) | TP 172475 (956 pts)
+2026.08.13 09:45:00   [RECUSA] ADX 55.8 nao esta subindo (anterior 58.7)
+2026.08.13 10:00:00   [RECUSA] ADX 52.4 nao esta subindo (anterior 55.8)
+2026.08.13 10:15:00   [RECUSA] ADX 44.5 nao esta subindo (anterior 52.4)
+2026.08.13 10:30:00   [RECUSA] ADX 39.9 nao esta subindo (anterior 44.5)
+2026.08.13 10:45:00   [RECUSA] ADX 38.9 nao esta subindo (anterior 39.9)
+2026.08.13 11:00:00   [RECUSA] ADX 36.8 nao esta subindo (anterior 38.9)
+2026.08.13 11:15:00   [RECUSA] ADX 33.7 nao esta subindo (anterior 36.8)
+2026.08.13 11:30:00   [RECUSA] ADX 28.9 nao esta subindo (anterior 33.7)
+2026.08.13 11:45:00   [RECUSA] ADX 25.2 nao esta subindo (anterior 28.9)
+2026.08.13 12:00:00   [SINAL] VENDA | DI+ 14.58 DI- 26.23 | ADX 25.70 subindo (anterior 25.18) | ATR 587
+2026.08.13 12:00:00   VENDA EXECUTADA | preco 174054 | lote 1.00 | ATR 587 | SL 174934 (880 pts) | TP 172295 (1759 pts)
+2026.08.13 13:01:40   ZERO A ZERO | ticket 44 | stop movido para a entrada 174054 (913 pts a favor)
+2026.08.13 14:00:00   [RECUSA] ADX 35.2 nao esta subindo (anterior 40.8)
+2026.08.13 14:15:00   [RECUSA] ADX 32.2 nao esta subindo (anterior 35.2)
+2026.08.13 14:30:00   [RECUSA] ADX 30.9 nao esta subindo (anterior 32.2)
+2026.08.13 14:45:00   [RECUSA] ADX 30.2 nao esta subindo (anterior 30.9)
+2026.08.13 15:00:00   [RECUSA] ADX 26.9 nao esta subindo (anterior 30.2)
+2026.08.13 15:15:00   [RECUSA] ADX 24.2 nao esta subindo (anterior 26.9)
+2026.08.13 15:30:00   [RECUSA] ADX 21.9 nao esta subindo (anterior 24.2)
+2026.08.13 15:45:00   [RECUSA] ADX 21.8 nao esta subindo (anterior 21.9)
+2026.08.13 16:00:00   [SINAL] VENDA | DI+ 10.07 DI- 22.31 | ADX 24.31 subindo (anterior 21.85) | ATR 306
+2026.08.13 16:00:00   VENDA EXECUTADA | preco 173881 | lote 1.00 | ATR 306 | SL 174339 (458 pts) | TP 172964 (917 pts)
+2026.08.13 16:20:40   TRAVA DIARIA | perda maxima atingida: R$ -117.00 (limite R$ -105.81, 0.50% do capital)
+2026.08.13 16:20:40   POSICAO FECHADA | ticket 46 | motivo: perda maxima diaria
+2026.08.14 09:00:00   === Novo pregao: 2026.08.14 | limites do dia liberados ===
+2026.08.14 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.14 09:15:00   [RECUSA] ADX 29.2 nao esta subindo (anterior 31.7)
+2026.08.14 09:30:00   [RECUSA] ADX 25.4 nao esta subindo (anterior 29.2)
+2026.08.14 09:45:00   [RECUSA] ADX 25.0 nao esta subindo (anterior 25.4)
+2026.08.14 10:00:00   [RECUSA] ADX 24.8 nao esta subindo (anterior 25.0)
+2026.08.14 10:15:00   [RECUSA] ADX 21.5 nao esta subindo (anterior 24.8)
+2026.08.14 10:30:00   [RECUSA] ADX 18.8 < 20.0: tendencia sem forca
+2026.08.14 10:45:00   [SINAL] VENDA | DI+ 15.03 DI- 27.66 | ADX 20.47 subindo (anterior 18.81) | ATR 535
+2026.08.14 10:45:00   VENDA EXECUTADA | preco 172788 | lote 1.00 | ATR 535 | SL 173590 (802 pts) | TP 171184 (1604 pts)
+2026.08.14 11:17:20   ZERO A ZERO | ticket 48 | stop movido para a entrada 172788 (817 pts a favor)
+2026.08.14 16:30:00   [SINAL] COMPRA | DI+ 35.96 DI- 10.78 | ADX 40.11 subindo (anterior 37.61) | ATR 316
+2026.08.14 16:30:00   COMPRA EXECUTADA | preco 173070 | lote 1.00 | ATR 316 | SL 172596 (474 pts) | TP 174017 (947 pts)
+2026.08.14 16:49:40   ZERO A ZERO | ticket 50 | stop movido para a entrada 173070 (489 pts a favor)
+2026.08.14 17:30:00   POSICAO FECHADA | ticket 50 | motivo: horario de encerramento
+2026.08.17 09:03:00   === Novo pregao: 2026.08.17 | limites do dia liberados ===
+2026.08.17 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.17 09:15:00   [SINAL] COMPRA | DI+ 31.14 DI- 2.40 | ADX 68.71 subindo (anterior 65.62) | ATR 472
+2026.08.17 09:15:00   COMPRA EXECUTADA | preco 173335 | lote 1.00 | ATR 472 | SL 172627 (708 pts) | TP 174750 (1415 pts)
+2026.08.17 10:09:40   ZERO A ZERO | ticket 52 | stop movido para a entrada 173335 (760 pts a favor)
+2026.08.17 10:30:00   [SINAL] COMPRA | DI+ 38.93 DI- 7.03 | ADX 60.94 subindo (anterior 59.40) | ATR 532
+2026.08.17 10:30:00   COMPRA EXECUTADA | preco 174515 | lote 1.00 | ATR 532 | SL 173716 (799 pts) | TP 176112 (1597 pts)
+2026.08.17 10:45:00   [RECUSA] ADX 57.9 nao esta subindo (anterior 60.9)
+2026.08.17 11:00:00   [RECUSA] ADX 55.2 nao esta subindo (anterior 57.9)
+2026.08.17 11:15:00   [RECUSA] ADX 55.1 nao esta subindo (anterior 55.2)
+2026.08.17 11:30:00   [SINAL] COMPRA | DI+ 29.93 DI- 8.37 | ADX 55.27 subindo (anterior 55.08) | ATR 625
+2026.08.17 11:30:00   COMPRA EXECUTADA | preco 173999 | lote 1.00 | ATR 625 | SL 173062 (937 pts) | TP 175873 (1874 pts)
+2026.08.17 17:30:00   POSICAO FECHADA | ticket 56 | motivo: horario de encerramento
+2026.08.18 09:02:00   === Novo pregao: 2026.08.18 | limites do dia liberados ===
+2026.08.18 09:02:00   [RECUSA] fora da janela de entradas
+2026.08.18 09:15:00   [RECUSA] ADX 19.4 < 20.0: tendencia sem forca
+2026.08.18 09:30:00   [RECUSA] ADX 16.5 < 20.0: tendencia sem forca
+2026.08.18 09:45:00   [RECUSA] ADX 14.1 < 20.0: tendencia sem forca
+2026.08.18 10:00:00   [RECUSA] ADX 15.8 < 20.0: tendencia sem forca
+2026.08.18 10:15:00   [RECUSA] ADX 15.2 < 20.0: tendencia sem forca
+2026.08.18 10:30:00   [RECUSA] ADX 15.8 < 20.0: tendencia sem forca
+2026.08.18 10:45:00   [SINAL] COMPRA | DI+ 27.87 DI- 10.94 | ADX 20.07 subindo (anterior 15.79) | ATR 477
+2026.08.18 10:45:00   COMPRA EXECUTADA | preco 174883 | lote 1.00 | ATR 477 | SL 174167 (716 pts) | TP 176315 (1432 pts)
+2026.08.18 11:16:40   TRAVA DIARIA | perda maxima atingida: R$ -116.60 (limite R$ -105.75, 0.50% do capital)
+2026.08.18 11:16:40   POSICAO FECHADA | ticket 58 | motivo: perda maxima diaria
+2026.08.19 09:00:00   === Novo pregao: 2026.08.19 | limites do dia liberados ===
+2026.08.19 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.19 09:15:00   [SINAL] COMPRA | DI+ 25.93 DI- 8.04 | ADX 31.68 subindo (anterior 27.87) | ATR 383
+2026.08.19 09:15:00   COMPRA EXECUTADA | preco 174163 | lote 1.00 | ATR 383 | SL 173589 (574 pts) | TP 175312 (1149 pts)
+2026.08.19 09:34:40   ZERO A ZERO | ticket 60 | stop movido para a entrada 174163 (658 pts a favor)
+2026.08.19 09:45:00   [SINAL] COMPRA | DI+ 32.14 DI- 5.76 | ADX 40.67 subindo (anterior 35.40) | ATR 477
+2026.08.19 09:45:00   COMPRA EXECUTADA | preco 175169 | lote 1.00 | ATR 477 | SL 174453 (716 pts) | TP 176601 (1432 pts)
+2026.08.19 10:07:40   ZERO A ZERO | ticket 62 | stop movido para a entrada 175169 (735 pts a favor)
+2026.08.19 10:45:00   [SINAL] COMPRA | DI+ 33.01 DI- 2.95 | ADX 59.20 subindo (anterior 54.76) | ATR 654
+2026.08.19 10:45:00   COMPRA EXECUTADA | preco 176635 | lote 1.00 | ATR 654 | SL 175655 (980 pts) | TP 178596 (1961 pts)
+2026.08.19 10:57:40   TRAVA DIARIA | ganho maximo atingido: R$ 645.80 (limite R$ 631.03, 3.00% do capital)
+2026.08.19 10:57:40   POSICAO FECHADA | ticket 64 | motivo: ganho maximo diario
+2026.08.20 09:00:00   === Novo pregao: 2026.08.20 | limites do dia liberados ===
+2026.08.20 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.20 09:15:00   [RECUSA] ADX 24.9 nao esta subindo (anterior 27.6)
+2026.08.20 09:30:00   [RECUSA] ADX 22.6 nao esta subindo (anterior 24.9)
+2026.08.20 09:45:00   [RECUSA] ADX 22.5 nao esta subindo (anterior 22.6)
+2026.08.20 10:00:00   [RECUSA] ADX 19.5 < 20.0: tendencia sem forca
+2026.08.20 10:30:00   [SINAL] COMPRA | DI+ 20.05 DI- 11.86 | ADX 20.41 subindo (anterior 19.45) | ATR 429
+2026.08.20 10:30:00   COMPRA EXECUTADA | preco 174101 | lote 1.00 | ATR 429 | SL 173458 (643 pts) | TP 175387 (1286 pts)
+2026.08.20 10:38:40   ZERO A ZERO | ticket 66 | stop movido para a entrada 174101 (842 pts a favor)
+2026.08.20 11:45:00   [SINAL] COMPRA | DI+ 26.85 DI- 5.14 | ADX 40.69 subindo (anterior 35.76) | ATR 635
+2026.08.20 11:45:00   COMPRA EXECUTADA | preco 175583 | lote 1.00 | ATR 635 | SL 174630 (953 pts) | TP 177489 (1906 pts)
+2026.08.20 13:45:00   [SINAL] VENDA | DI+ 13.26 DI- 29.57 | ADX 33.56 subindo (anterior 32.73) | ATR 618
+2026.08.20 13:45:00   VENDA EXECUTADA | preco 174754 | lote 1.00 | ATR 618 | SL 175680 (926 pts) | TP 172902 (1852 pts)
+2026.08.20 17:30:00   POSICAO FECHADA | ticket 70 | motivo: horario de encerramento
+2026.08.21 09:00:00   === Novo pregao: 2026.08.21 | limites do dia liberados ===
+2026.08.21 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.21 09:15:00   [SINAL] COMPRA | DI+ 37.77 DI- 9.96 | ADX 23.40 subindo (anterior 17.06) | ATR 327
+2026.08.21 09:15:00   COMPRA EXECUTADA | preco 174822 | lote 1.00 | ATR 327 | SL 174331 (491 pts) | TP 175804 (982 pts)
+2026.08.21 09:31:40   ZERO A ZERO | ticket 72 | stop movido para a entrada 174822 (525 pts a favor)
+2026.08.21 10:45:00   [SINAL] COMPRA | DI+ 37.35 DI- 9.47 | ADX 42.18 subindo (anterior 39.02) | ATR 550
+2026.08.21 10:45:00   COMPRA EXECUTADA | preco 177335 | lote 1.00 | ATR 550 | SL 176510 (825 pts) | TP 178985 (1650 pts)
+2026.08.21 11:31:40   ZERO A ZERO | ticket 74 | stop movido para a entrada 177335 (877 pts a favor)
+2026.08.21 17:30:00   POSICAO FECHADA | ticket 74 | motivo: horario de encerramento
+2026.08.24 09:00:00   === Novo pregao: 2026.08.24 | limites do dia liberados ===
+2026.08.24 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.24 09:15:00   [SINAL] VENDA | DI+ 13.35 DI- 25.69 | ADX 22.51 subindo (anterior 20.85) | ATR 379
+2026.08.24 09:15:00   VENDA EXECUTADA | preco 176128 | lote 1.00 | ATR 379 | SL 176697 (569 pts) | TP 174991 (1137 pts)
+2026.08.24 10:32:59   TRAVA DIARIA | perda maxima atingida: R$ -113.80 (limite R$ -110.70, 0.50% do capital)
+2026.08.25 09:00:00   === Novo pregao: 2026.08.25 | limites do dia liberados ===
+2026.08.25 09:00:00   [RECUSA] fora da janela de entradas
+2026.08.25 09:15:00   [RECUSA] ADX 15.6 < 20.0: tendencia sem forca
+2026.08.25 09:30:00   [RECUSA] ADX 13.7 < 20.0: tendencia sem forca
+2026.08.25 09:45:00   [RECUSA] ADX 11.9 < 20.0: tendencia sem forca
+2026.08.25 10:00:00   [RECUSA] ADX 13.0 < 20.0: tendencia sem forca
+2026.08.25 10:15:00   [RECUSA] ADX 11.3 < 20.0: tendencia sem forca
+2026.08.25 10:30:00   [RECUSA] ADX 12.7 < 20.0: tendencia sem forca
+2026.08.25 10:45:00   [RECUSA] ADX 11.0 < 20.0: tendencia sem forca
+2026.08.25 11:00:00   [RECUSA] ADX 9.6 < 20.0: tendencia sem forca
+2026.08.25 11:15:00   [RECUSA] ADX 12.6 < 20.0: tendencia sem forca
+2026.08.25 11:30:00   [RECUSA] ADX 15.2 < 20.0: tendencia sem forca
+2026.08.25 11:45:00   [RECUSA] ADX 13.4 < 20.0: tendencia sem forca
+2026.08.25 12:00:00   [RECUSA] ADX 12.1 < 20.0: tendencia sem forca
+2026.08.25 12:15:00   [RECUSA] ADX 14.3 < 20.0: tendencia sem forca
+2026.08.25 12:30:00   [RECUSA] ADX 19.7 < 20.0: tendencia sem forca
+2026.08.25 12:45:00   [SINAL] COMPRA | DI+ 31.03 DI- 7.31 | ADX 26.18 subindo (anterior 19.69) | ATR 638
+2026.08.25 12:45:00   COMPRA EXECUTADA | preco 179450 | lote 1.00 | ATR 638 | SL 178493 (957 pts) | TP 181365 (1915 pts)
+2026.08.25 14:47:40   ZERO A ZERO | ticket 78 | stop movido para a entrada 179450 (990 pts a favor)
+2026.08.25 17:00:00   [SINAL] COMPRA | DI+ 39.96 DI- 9.07 | ADX 46.10 subindo (anterior 43.03) | ATR 351
+2026.08.25 17:00:00   COMPRA EXECUTADA | preco 181478 | lote 1.00 | ATR 351 | SL 180952 (526 pts) | TP 182531 (1053 pts)
+2026.08.25 17:30:00   POSICAO FECHADA | ticket 80 | motivo: horario de encerramento
+2026.08.26 09:03:00   === Novo pregao: 2026.08.26 | limites do dia liberados ===
+2026.08.26 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.26 09:15:00   [SINAL] COMPRA | DI+ 35.95 DI- 8.19 | ADX 59.13 subindo (anterior 58.44) | ATR 422
+2026.08.26 09:15:00   COMPRA EXECUTADA | preco 182632 | lote 1.00 | ATR 422 | SL 181999 (633 pts) | TP 183899 (1267 pts)
+2026.08.26 09:30:59   TRAVA DIARIA | perda maxima atingida: R$ -126.60 (limite R$ -111.79, 0.50% do capital)
+2026.08.27 09:03:00   === Novo pregao: 2026.08.27 | limites do dia liberados ===
+2026.08.27 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.27 09:15:00   [RECUSA] ADX 19.5 < 20.0: tendencia sem forca
+2026.08.27 09:30:00   [RECUSA] ADX 18.3 < 20.0: tendencia sem forca
+2026.08.27 09:45:00   [RECUSA] ADX 17.2 < 20.0: tendencia sem forca
+2026.08.27 10:00:00   [RECUSA] ADX 19.4 < 20.0: tendencia sem forca
+2026.08.27 10:15:00   [SINAL] VENDA | DI+ 10.02 DI- 28.34 | ADX 23.80 subindo (anterior 19.45) | ATR 428
+2026.08.27 10:15:00   VENDA EXECUTADA | preco 180644 | lote 1.00 | ATR 428 | SL 181286 (642 pts) | TP 179359 (1285 pts)
+2026.08.27 11:46:40   TRAVA DIARIA | perda maxima atingida: R$ -119.60 (limite R$ -111.16, 0.50% do capital)
+2026.08.27 11:46:40   POSICAO FECHADA | ticket 84 | motivo: perda maxima diaria
+2026.08.28 09:02:00   === Novo pregao: 2026.08.28 | limites do dia liberados ===
+2026.08.28 09:02:00   [RECUSA] fora da janela de entradas
+2026.08.28 09:15:00   [RECUSA] ADX 19.5 < 20.0: tendencia sem forca
+2026.08.28 09:30:00   [SINAL] COMPRA | DI+ 23.23 DI- 10.36 | ADX 22.37 subindo (anterior 19.46) | ATR 350
+2026.08.28 09:30:00   COMPRA EXECUTADA | preco 182867 | lote 1.00 | ATR 350 | SL 182343 (524 pts) | TP 183916 (1049 pts)
+2026.08.28 09:45:00   [SINAL] COMPRA | DI+ 19.66 DI- 12.46 | ADX 22.37 subindo (anterior 22.37) | ATR 393
+2026.08.28 09:45:00   COMPRA EXECUTADA | preco 182331 | lote 1.00 | ATR 393 | SL 181742 (589 pts) | TP 183510 (1179 pts)
+2026.08.28 09:45:40   TRAVA DIARIA | perda maxima atingida: R$ -130.60 (limite R$ -110.56, 0.50% do capital)
+2026.08.28 09:45:40   POSICAO FECHADA | ticket 88 | motivo: perda maxima diaria
+2026.08.31 09:03:00   === Novo pregao: 2026.08.31 | limites do dia liberados ===
+2026.08.31 09:03:00   [RECUSA] fora da janela de entradas
+2026.08.31 09:15:00   [RECUSA] ADX 34.3 nao esta subindo (anterior 35.1)
+2026.08.31 09:30:00   [RECUSA] ADX 33.6 nao esta subindo (anterior 34.3)
+2026.08.31 09:45:00   [RECUSA] ADX 33.0 nao esta subindo (anterior 33.6)
+2026.08.31 10:00:00   [SINAL] COMPRA | DI+ 18.77 DI- 8.14 | ADX 34.03 subindo (anterior 33.04) | ATR 552
+2026.08.31 10:00:00   COMPRA EXECUTADA | preco 183740 | lote 1.00 | ATR 552 | SL 182913 (827 pts) | TP 185395 (1655 pts)
+2026.08.31 10:08:40   ZERO A ZERO | ticket 90 | stop movido para a entrada 183740 (970 pts a favor)
+2026.08.31 11:15:00   [RECUSA] ADX 35.5 nao esta subindo (anterior 39.4)
+2026.08.31 11:30:00   [RECUSA] ADX 34.9 nao esta subindo (anterior 35.5)
+2026.08.31 11:45:00   [SINAL] VENDA | DI+ 11.57 DI- 29.40 | ADX 36.23 subindo (anterior 34.91) | ATR 743
+2026.08.31 11:45:00   VENDA EXECUTADA | preco 183688 | lote 1.00 | ATR 743 | SL 184802 (1114 pts) | TP 181460 (2228 pts)
+2026.08.31 13:51:40   TRAVA DIARIA | perda maxima atingida: R$ -118.60 (limite R$ -109.91, 0.50% do capital)
+2026.08.31 13:51:40   POSICAO FECHADA | ticket 92 | motivo: perda maxima diaria
+2026.09.01 09:02:00   === Novo pregao: 2026.09.01 | limites do dia liberados ===
+2026.09.01 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.01 09:15:00   [RECUSA] ADX 18.5 < 20.0: tendencia sem forca
+2026.09.01 09:30:00   [RECUSA] ADX 16.9 < 20.0: tendencia sem forca
+2026.09.01 09:45:00   [RECUSA] ADX 15.5 < 20.0: tendencia sem forca
+2026.09.01 10:00:00   [RECUSA] ADX 19.5 < 20.0: tendencia sem forca
+2026.09.01 10:15:00   [SINAL] COMPRA | DI+ 27.38 DI- 9.75 | ADX 23.81 subindo (anterior 19.51) | ATR 492
+2026.09.01 10:15:00   COMPRA EXECUTADA | preco 184451 | lote 1.00 | ATR 492 | SL 183713 (738 pts) | TP 185927 (1476 pts)
+2026.09.01 10:20:40   TRAVA DIARIA | perda maxima atingida: R$ -129.00 (limite R$ -109.31, 0.50% do capital)
+2026.09.01 10:20:40   POSICAO FECHADA | ticket 94 | motivo: perda maxima diaria
+2026.09.02 09:03:00   === Novo pregao: 2026.09.02 | limites do dia liberados ===
+2026.09.02 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.02 09:15:00   [RECUSA] ADX 29.1 nao esta subindo (anterior 31.2)
+2026.09.02 09:30:00   [RECUSA] ADX 27.2 nao esta subindo (anterior 29.1)
+2026.09.02 09:45:00   [SINAL] COMPRA | DI+ 22.73 DI- 10.90 | ADX 28.44 subindo (anterior 27.22) | ATR 420
+2026.09.02 09:45:00   COMPRA EXECUTADA | preco 186790 | lote 1.00 | ATR 420 | SL 186160 (630 pts) | TP 188051 (1261 pts)
+2026.09.02 10:02:40   ZERO A ZERO | ticket 96 | stop movido para a entrada 186790 (811 pts a favor)
+2026.09.02 10:15:00   [SINAL] COMPRA | DI+ 21.87 DI- 8.51 | ADX 31.21 subindo (anterior 28.89) | ATR 482
+2026.09.02 10:15:00   COMPRA EXECUTADA | preco 186719 | lote 1.00 | ATR 482 | SL 185996 (723 pts) | TP 188166 (1447 pts)
+2026.09.02 10:23:40   ZERO A ZERO | ticket 98 | stop movido para a entrada 186719 (974 pts a favor)
+2026.09.02 10:30:00   [SINAL] COMPRA | DI+ 26.63 DI- 7.20 | ADX 35.24 subindo (anterior 31.21) | ATR 606
+2026.09.02 10:30:00   COMPRA EXECUTADA | preco 188552 | lote 1.00 | ATR 606 | SL 187643 (909 pts) | TP 190370 (1818 pts)
+2026.09.02 10:42:40   ZERO A ZERO | ticket 100 | stop movido para a entrada 188552 (970 pts a favor)
+2026.09.02 10:57:59   TRAVA DIARIA | ganho maximo atingido: R$ 653.00 (limite R$ 652.01, 3.00% do capital)
+2026.09.03 09:02:00   === Novo pregao: 2026.09.03 | limites do dia liberados ===
+2026.09.03 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.03 09:15:00   [SINAL] COMPRA | DI+ 27.43 DI- 6.07 | ADX 42.19 subindo (anterior 38.26) | ATR 435
+2026.09.03 09:15:00   COMPRA EXECUTADA | preco 193620 | lote 1.00 | ATR 435 | SL 192968 (652 pts) | TP 194924 (1304 pts)
+2026.09.03 09:26:40   ZERO A ZERO | ticket 102 | stop movido para a entrada 193620 (658 pts a favor)
+2026.09.03 10:00:00   [SINAL] COMPRA | DI+ 27.56 DI- 3.68 | ADX 54.07 subindo (anterior 49.99) | ATR 520
+2026.09.03 10:00:00   COMPRA EXECUTADA | preco 194682 | lote 1.00 | ATR 520 | SL 193902 (780 pts) | TP 196241 (1559 pts)
+2026.09.03 10:28:40   ZERO A ZERO | ticket 104 | stop movido para a entrada 194682 (939 pts a favor)
+2026.09.03 10:45:00   [SINAL] COMPRA | DI+ 22.72 DI- 2.23 | ADX 64.89 subindo (anterior 61.76) | ATR 726
+2026.09.03 10:45:00   COMPRA EXECUTADA | preco 194708 | lote 1.00 | ATR 726 | SL 193619 (1089 pts) | TP 196886 (2178 pts)
+2026.09.03 11:15:00   [RECUSA] ADX 54.0 nao esta subindo (anterior 62.4)
+2026.09.03 11:30:00   [RECUSA] ADX 46.8 nao esta subindo (anterior 54.0)
+2026.09.03 11:45:00   [RECUSA] ADX 45.0 nao esta subindo (anterior 46.8)
+2026.09.03 12:00:00   [RECUSA] ADX 44.8 nao esta subindo (anterior 45.0)
+2026.09.03 12:15:00   [SINAL] VENDA | DI+ 8.34 DI- 24.64 | ADX 45.52 subindo (anterior 44.80) | ATR 952
+2026.09.03 12:15:00   VENDA EXECUTADA | preco 192577 | lote 1.00 | ATR 952 | SL 194005 (1428 pts) | TP 189722 (2855 pts)
+2026.09.03 17:30:00   POSICAO FECHADA | ticket 108 | motivo: horario de encerramento
+2026.09.04 09:02:00   === Novo pregao: 2026.09.04 | limites do dia liberados ===
+2026.09.04 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.04 09:15:00   [RECUSA] ADX 26.7 nao esta subindo (anterior 29.9)
+2026.09.04 09:30:00   [RECUSA] ADX 24.1 nao esta subindo (anterior 26.7)
+2026.09.04 09:45:00   [SINAL] VENDA | DI+ 9.43 DI- 23.71 | ADX 26.99 subindo (anterior 24.06) | ATR 456
+2026.09.04 09:45:00   VENDA EXECUTADA | preco 190962 | lote 1.00 | ATR 456 | SL 191646 (684 pts) | TP 189594 (1368 pts)
+2026.09.04 10:17:40   ZERO A ZERO | ticket 110 | stop movido para a entrada 190962 (739 pts a favor)
+2026.09.04 10:30:00   [SINAL] VENDA | DI+ 5.71 DI- 29.37 | ADX 38.43 subindo (anterior 33.15) | ATR 587
+2026.09.04 10:30:00   VENDA EXECUTADA | preco 189726 | lote 1.00 | ATR 587 | SL 190606 (880 pts) | TP 187967 (1759 pts)
+2026.09.04 10:45:00   [SINAL] VENDA | DI+ 4.83 DI- 24.85 | ADX 42.89 subindo (anterior 38.43) | ATR 651
+2026.09.04 10:45:00   VENDA EXECUTADA | preco 190661 | lote 1.00 | ATR 651 | SL 191638 (977 pts) | TP 188708 (1953 pts)
+2026.09.04 11:30:00   [RECUSA] ADX 36.8 nao esta subindo (anterior 39.9)
+2026.09.04 11:45:00   [RECUSA] ADX 35.8 nao esta subindo (anterior 36.8)
+2026.09.04 12:00:00   [SINAL] COMPRA | DI+ 25.43 DI- 10.78 | ADX 36.52 subindo (anterior 35.80) | ATR 807
+2026.09.04 12:00:00   COMPRA EXECUTADA | preco 192128 | lote 1.00 | ATR 807 | SL 190917 (1211 pts) | TP 194550 (2422 pts)
+2026.09.04 14:26:40   TRAVA DIARIA | perda maxima atingida: R$ -131.80 (limite R$ -112.70, 0.50% do capital)
+2026.09.04 14:26:40   POSICAO FECHADA | ticket 116 | motivo: perda maxima diaria
+2026.09.08 09:02:00   === Novo pregao: 2026.09.08 | limites do dia liberados ===
+2026.09.08 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.08 09:15:00   [SINAL] COMPRA | DI+ 28.14 DI- 10.33 | ADX 34.42 subindo (anterior 32.27) | ATR 513
+2026.09.08 09:15:00   COMPRA EXECUTADA | preco 193502 | lote 1.00 | ATR 513 | SL 192733 (769 pts) | TP 195040 (1538 pts)
+2026.09.08 09:19:40   TRAVA DIARIA | perda maxima atingida: R$ -118.60 (limite R$ -112.05, 0.50% do capital)
+2026.09.08 09:19:40   POSICAO FECHADA | ticket 118 | motivo: perda maxima diaria
+2026.09.09 09:03:00   === Novo pregao: 2026.09.09 | limites do dia liberados ===
+2026.09.09 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.09 09:15:00   [SINAL] VENDA | DI+ 13.92 DI- 27.83 | ADX 21.54 subindo (anterior 19.40) | ATR 403
+2026.09.09 09:15:00   VENDA EXECUTADA | preco 192914 | lote 1.00 | ATR 403 | SL 193518 (604 pts) | TP 191707 (1207 pts)
+2026.09.09 10:37:40   ZERO A ZERO | ticket 120 | stop movido para a entrada 192914 (638 pts a favor)
+2026.09.09 11:00:00   [RECUSA] ADX 31.9 nao esta subindo (anterior 34.3)
+2026.09.09 11:15:00   [RECUSA] ADX 31.8 nao esta subindo (anterior 31.9)
+2026.09.09 11:30:00   [SINAL] VENDA | DI+ 9.36 DI- 22.72 | ADX 33.29 subindo (anterior 31.77) | ATR 565
+2026.09.09 11:30:00   VENDA EXECUTADA | preco 192326 | lote 1.00 | ATR 565 | SL 193173 (847 pts) | TP 190633 (1693 pts)
+2026.09.09 12:03:40   ZERO A ZERO | ticket 122 | stop movido para a entrada 192326 (867 pts a favor)
+2026.09.10 09:03:00   === Novo pregao: 2026.09.10 | limites do dia liberados ===
+2026.09.10 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.10 09:15:00   [RECUSA] ADX 42.3 nao esta subindo (anterior 47.1)
+2026.09.10 09:30:00   [RECUSA] ADX 38.2 nao esta subindo (anterior 42.3)
+2026.09.10 09:45:00   [RECUSA] ADX 35.9 nao esta subindo (anterior 38.2)
+2026.09.10 10:00:00   [RECUSA] ADX 33.9 nao esta subindo (anterior 35.9)
+2026.09.10 10:15:00   [RECUSA] ADX 29.3 nao esta subindo (anterior 33.9)
+2026.09.10 10:30:00   [RECUSA] ADX 25.5 nao esta subindo (anterior 29.3)
+2026.09.10 10:45:00   [SINAL] COMPRA | DI+ 23.96 DI- 14.07 | ADX 25.56 subindo (anterior 25.47) | ATR 614
+2026.09.10 10:45:00   COMPRA EXECUTADA | preco 191347 | lote 1.00 | ATR 614 | SL 190426 (921 pts) | TP 193189 (1842 pts)
+2026.09.10 11:15:40   ZERO A ZERO | ticket 124 | stop movido para a entrada 191347 (949 pts a favor)
+2026.09.10 11:45:00   [SINAL] COMPRA | DI+ 39.06 DI- 7.21 | ADX 39.35 subindo (anterior 33.99) | ATR 778
+2026.09.10 11:45:00   COMPRA EXECUTADA | preco 193441 | lote 1.00 | ATR 778 | SL 192275 (1166 pts) | TP 195774 (2333 pts)
+2026.09.10 12:00:40   ZERO A ZERO | ticket 126 | stop movido para a entrada 193441 (1301 pts a favor)
+2026.09.10 13:00:00   [RECUSA] ADX 43.4 nao esta subindo (anterior 50.7)
+2026.09.10 13:15:00   [RECUSA] ADX 36.8 nao esta subindo (anterior 43.4)
+2026.09.10 13:30:00   [RECUSA] ADX 32.5 nao esta subindo (anterior 36.8)
+2026.09.10 13:45:00   [RECUSA] ADX 31.4 nao esta subindo (anterior 32.5)
+2026.09.10 14:00:00   [SINAL] COMPRA | DI+ 32.03 DI- 15.86 | ADX 31.73 subindo (anterior 31.36) | ATR 670
+2026.09.10 14:00:00   COMPRA EXECUTADA | preco 194238 | lote 1.00 | ATR 670 | SL 193234 (1004 pts) | TP 196247 (2009 pts)
+2026.09.10 17:30:00   POSICAO FECHADA | ticket 128 | motivo: horario de encerramento
+2026.09.11 09:03:00   === Novo pregao: 2026.09.11 | limites do dia liberados ===
+2026.09.11 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.11 09:15:00   [SINAL] COMPRA | DI+ 22.13 DI- 11.17 | ADX 24.28 subindo (anterior 22.70) | ATR 433
+2026.09.11 09:15:00   COMPRA EXECUTADA | preco 193819 | lote 1.00 | ATR 433 | SL 193169 (650 pts) | TP 195119 (1300 pts)
+2026.09.11 09:30:59   TRAVA DIARIA | perda maxima atingida: R$ -130.00 (limite R$ -113.34, 0.50% do capital)
+2026.09.14 09:03:00   === Novo pregao: 2026.09.14 | limites do dia liberados ===
+2026.09.14 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.14 09:15:00   [SINAL] VENDA | DI+ 12.43 DI- 30.95 | ADX 23.12 subindo (anterior 19.56) | ATR 561
+2026.09.14 09:15:00   VENDA EXECUTADA | preco 189425 | lote 1.00 | ATR 561 | SL 190266 (841 pts) | TP 187744 (1681 pts)
+2026.09.14 09:56:40   TRAVA DIARIA | perda maxima atingida: R$ -131.80 (limite R$ -112.69, 0.50% do capital)
+2026.09.14 09:56:40   POSICAO FECHADA | ticket 132 | motivo: perda maxima diaria
+2026.09.15 09:03:00   === Novo pregao: 2026.09.15 | limites do dia liberados ===
+2026.09.15 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.15 09:15:00   [RECUSA] ADX 16.3 < 20.0: tendencia sem forca
+2026.09.15 09:30:00   [RECUSA] ADX 15.7 < 20.0: tendencia sem forca
+2026.09.15 09:45:00   [RECUSA] ADX 16.7 < 20.0: tendencia sem forca
+2026.09.15 10:00:00   [RECUSA] ADX 19.9 < 20.0: tendencia sem forca
+2026.09.15 10:15:00   [RECUSA] ADX 19.1 < 20.0: tendencia sem forca
+2026.09.15 10:30:00   [RECUSA] ADX 18.9 < 20.0: tendencia sem forca
+2026.09.15 10:45:00   [RECUSA] ADX 17.1 < 20.0: tendencia sem forca
+2026.09.15 11:00:00   [RECUSA] ADX 15.4 < 20.0: tendencia sem forca
+2026.09.15 11:15:00   [RECUSA] ADX 13.9 < 20.0: tendencia sem forca
+2026.09.15 11:30:00   [RECUSA] ADX 15.2 < 20.0: tendencia sem forca
+2026.09.15 11:45:00   [RECUSA] ADX 13.5 < 20.0: tendencia sem forca
+2026.09.15 12:00:00   [RECUSA] ADX 13.1 < 20.0: tendencia sem forca
+2026.09.15 12:15:00   [RECUSA] ADX 13.3 < 20.0: tendencia sem forca
+2026.09.15 12:30:00   [RECUSA] ADX 18.7 < 20.0: tendencia sem forca
+2026.09.15 12:45:00   [SINAL] COMPRA | DI+ 29.62 DI- 7.93 | ADX 24.75 subindo (anterior 18.74) | ATR 731
+2026.09.15 12:45:00   COMPRA EXECUTADA | preco 193114 | lote 1.00 | ATR 731 | SL 192017 (1097 pts) | TP 195308 (2194 pts)
+2026.09.15 12:59:40   TRAVA DIARIA | perda maxima atingida: R$ -125.80 (limite R$ -112.03, 0.50% do capital)
+2026.09.15 12:59:40   POSICAO FECHADA | ticket 134 | motivo: perda maxima diaria
+2026.09.16 09:02:00   === Novo pregao: 2026.09.16 | limites do dia liberados ===
+2026.09.16 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.16 09:15:00   [RECUSA] ADX 16.8 < 20.0: tendencia sem forca
+2026.09.16 09:30:00   [RECUSA] ADX 17.0 < 20.0: tendencia sem forca
+2026.09.16 09:45:00   [RECUSA] ADX 17.2 < 20.0: tendencia sem forca
+2026.09.16 10:00:00   [RECUSA] ADX 17.1 < 20.0: tendencia sem forca
+2026.09.16 10:15:00   [SINAL] VENDA | DI+ 11.82 DI- 26.40 | ADX 20.37 subindo (anterior 17.14) | ATR 464
+2026.09.16 10:15:00   VENDA EXECUTADA | preco 191892 | lote 1.00 | ATR 464 | SL 192587 (695 pts) | TP 190501 (1391 pts)
+2026.09.16 10:28:40   ZERO A ZERO | ticket 136 | stop movido para a entrada 191892 (745 pts a favor)
+2026.09.16 11:15:00   [SINAL] VENDA | DI+ 9.85 DI- 31.75 | ADX 35.87 subindo (anterior 32.82) | ATR 594
+2026.09.16 11:15:00   VENDA EXECUTADA | preco 191305 | lote 1.00 | ATR 594 | SL 192196 (891 pts) | TP 189523 (1782 pts)
+2026.09.16 12:45:00   [SINAL] COMPRA | DI+ 25.25 DI- 14.66 | ADX 21.63 subindo (anterior 20.74) | ATR 634
+2026.09.16 12:45:00   COMPRA EXECUTADA | preco 192414 | lote 1.00 | ATR 634 | SL 191463 (951 pts) | TP 194316 (1902 pts)
+2026.09.16 15:45:00   [RECUSA] ADX 18.3 < 20.0: tendencia sem forca
+2026.09.16 16:00:00   [SINAL] VENDA | DI+ 13.81 DI- 26.34 | ADX 20.32 subindo (anterior 18.34) | ATR 527
+2026.09.16 16:00:00   VENDA EXECUTADA | preco 190860 | lote 1.00 | ATR 527 | SL 191650 (790 pts) | TP 189281 (1579 pts)
+2026.09.16 16:00:40   TRAVA DIARIA | perda maxima atingida: R$ -153.60 (limite R$ -111.41, 0.50% do capital)
+2026.09.16 16:00:40   POSICAO FECHADA | ticket 142 | motivo: perda maxima diaria
+2026.09.17 09:02:00   === Novo pregao: 2026.09.17 | limites do dia liberados ===
+2026.09.17 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.17 09:15:00   [SINAL] COMPRA | DI+ 36.65 DI- 9.31 | ADX 25.29 subindo (anterior 19.07) | ATR 503
+2026.09.17 09:15:00   COMPRA EXECUTADA | preco 192920 | lote 1.00 | ATR 503 | SL 192165 (755 pts) | TP 194430 (1510 pts)
+2026.09.17 09:39:40   TRAVA DIARIA | perda maxima atingida: R$ -112.60 (limite R$ -110.64, 0.50% do capital)
+2026.09.17 09:39:40   POSICAO FECHADA | ticket 144 | motivo: perda maxima diaria
+2026.09.18 09:03:00   === Novo pregao: 2026.09.18 | limites do dia liberados ===
+2026.09.18 09:03:00   [RECUSA] fora da janela de entradas
+2026.09.18 09:15:00   [RECUSA] ADX 26.9 nao esta subindo (anterior 27.6)
+2026.09.18 09:30:00   [RECUSA] ADX 24.9 nao esta subindo (anterior 26.9)
+2026.09.18 09:45:00   [RECUSA] ADX 23.1 nao esta subindo (anterior 24.9)
+2026.09.18 10:00:00   [SINAL] VENDA | DI+ 16.98 DI- 29.89 | ADX 23.74 subindo (anterior 23.05) | ATR 466
+2026.09.18 10:00:00   VENDA EXECUTADA | preco 190355 | lote 1.00 | ATR 466 | SL 191055 (700 pts) | TP 188956 (1399 pts)
+2026.09.18 10:06:40   TRAVA DIARIA | perda maxima atingida: R$ -115.40 (limite R$ -110.07, 0.50% do capital)
+2026.09.18 10:06:40   POSICAO FECHADA | ticket 146 | motivo: perda maxima diaria
+2026.09.21 09:02:00   === Novo pregao: 2026.09.21 | limites do dia liberados ===
+2026.09.21 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.21 09:15:00   [SINAL] COMPRA | DI+ 32.77 DI- 8.66 | ADX 25.76 subindo (anterior 19.87) | ATR 390
+2026.09.21 09:15:00   COMPRA EXECUTADA | preco 193124 | lote 1.00 | ATR 390 | SL 192538 (586 pts) | TP 194295 (1171 pts)
+2026.09.21 09:21:59   TRAVA DIARIA | perda maxima atingida: R$ -117.20 (limite R$ -109.50, 0.50% do capital)
+2026.09.22 09:02:00   === Novo pregao: 2026.09.22 | limites do dia liberados ===
+2026.09.22 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.22 09:15:00   [RECUSA] ADX 19.1 < 20.0: tendencia sem forca
+2026.09.22 09:30:00   [SINAL] VENDA | DI+ 11.56 DI- 28.98 | ADX 22.79 subindo (anterior 19.12) | ATR 390
+2026.09.22 09:30:00   VENDA EXECUTADA | preco 190937 | lote 1.00 | ATR 390 | SL 191522 (585 pts) | TP 189768 (1169 pts)
+2026.09.22 10:00:40   ZERO A ZERO | ticket 150 | stop movido para a entrada 190937 (643 pts a favor)
+2026.09.22 10:45:00   [RECUSA] ADX 36.8 nao esta subindo (anterior 39.3)
+2026.09.22 11:00:00   [RECUSA] ADX 31.3 nao esta subindo (anterior 36.8)
+2026.09.22 11:15:00   [RECUSA] ADX 28.0 nao esta subindo (anterior 31.3)
+2026.09.22 11:30:00   [RECUSA] ADX 24.2 nao esta subindo (anterior 28.0)
+2026.09.22 11:45:00   [RECUSA] ADX 23.8 nao esta subindo (anterior 24.2)
+2026.09.22 12:00:00   [RECUSA] ADX 22.1 nao esta subindo (anterior 23.8)
+2026.09.22 12:15:00   [SINAL] COMPRA | DI+ 25.54 DI- 14.22 | ADX 23.05 subindo (anterior 22.06) | ATR 649
+2026.09.22 12:15:00   COMPRA EXECUTADA | preco 191316 | lote 1.00 | ATR 649 | SL 190343 (973 pts) | TP 193262 (1946 pts)
+2026.09.22 14:52:40   ZERO A ZERO | ticket 152 | stop movido para a entrada 191316 (1061 pts a favor)
+2026.09.22 17:30:00   POSICAO FECHADA | ticket 152 | motivo: horario de encerramento
+2026.09.23 09:02:00   === Novo pregao: 2026.09.23 | limites do dia liberados ===
+2026.09.23 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.23 09:15:00   [RECUSA] ADX 39.9 nao esta subindo (anterior 41.2)
+2026.09.23 09:30:00   [SINAL] VENDA | DI+ 13.48 DI- 34.06 | ADX 40.46 subindo (anterior 39.94) | ATR 389
+2026.09.23 09:30:00   VENDA EXECUTADA | preco 190784 | lote 1.00 | ATR 389 | SL 191368 (584 pts) | TP 189616 (1168 pts)
+2026.09.23 10:06:59   TRAVA DIARIA | perda maxima atingida: R$ -116.80 (limite R$ -110.44, 0.50% do capital)
+2026.09.24 09:02:00   === Novo pregao: 2026.09.24 | limites do dia liberados ===
+2026.09.24 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.24 09:15:00   [SINAL] VENDA | DI+ 5.48 DI- 36.46 | ADX 52.82 subindo (anterior 49.00) | ATR 337
+2026.09.24 09:15:00   VENDA EXECUTADA | preco 189925 | lote 1.00 | ATR 337 | SL 190430 (505 pts) | TP 188915 (1010 pts)
+2026.09.24 09:30:00   [SINAL] VENDA | DI+ 5.53 DI- 30.85 | ADX 55.41 subindo (anterior 52.82) | ATR 406
+2026.09.24 09:30:00   VENDA EXECUTADA | preco 191075 | lote 1.00 | ATR 406 | SL 191683 (608 pts) | TP 189858 (1217 pts)
+2026.09.24 09:30:40   TRAVA DIARIA | perda maxima atingida: R$ -128.60 (limite R$ -109.86, 0.50% do capital)
+2026.09.24 09:30:40   POSICAO FECHADA | ticket 158 | motivo: perda maxima diaria
+2026.09.25 09:02:00   === Novo pregao: 2026.09.25 | limites do dia liberados ===
+2026.09.25 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.25 09:15:00   [SINAL] VENDA | DI+ 10.45 DI- 27.79 | ADX 40.51 subindo (anterior 39.63) | ATR 397
+2026.09.25 09:15:00   VENDA EXECUTADA | preco 188362 | lote 1.00 | ATR 397 | SL 188958 (596 pts) | TP 187170 (1192 pts)
+2026.09.25 10:08:20   TRAVA DIARIA | perda maxima atingida: R$ -114.40 (limite R$ -109.21, 0.50% do capital)
+2026.09.25 10:08:20   POSICAO FECHADA | ticket 160 | motivo: perda maxima diaria
+2026.09.28 09:02:01   === Novo pregao: 2026.09.28 | limites do dia liberados ===
+2026.09.28 09:02:01   [RECUSA] fora da janela de entradas
+2026.09.28 09:15:00   [RECUSA] ADX 25.0 nao esta subindo (anterior 26.2)
+2026.09.28 09:30:00   [RECUSA] ADX 23.9 nao esta subindo (anterior 25.0)
+2026.09.28 09:45:00   [RECUSA] ADX 23.0 nao esta subindo (anterior 23.9)
+2026.09.28 10:00:00   [RECUSA] ADX 22.2 nao esta subindo (anterior 23.0)
+2026.09.28 10:15:00   [SINAL] VENDA | DI+ 14.66 DI- 27.95 | ADX 23.60 subindo (anterior 22.23) | ATR 460
+2026.09.28 10:15:00   VENDA EXECUTADA | preco 187034 | lote 1.00 | ATR 460 | SL 187725 (691 pts) | TP 185653 (1381 pts)
+2026.09.28 10:34:40   TRAVA DIARIA | perda maxima atingida: R$ -129.80 (limite R$ -108.64, 0.50% do capital)
+2026.09.28 10:34:40   POSICAO FECHADA | ticket 162 | motivo: perda maxima diaria
+2026.09.29 09:02:00   === Novo pregao: 2026.09.29 | limites do dia liberados ===
+2026.09.29 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.29 09:15:00   [RECUSA] ADX 22.2 nao esta subindo (anterior 25.1)
+2026.09.29 09:30:00   [RECUSA] ADX 19.8 < 20.0: tendencia sem forca
+2026.09.29 09:45:00   [SINAL] VENDA | DI+ 12.20 DI- 19.29 | ADX 20.22 subindo (anterior 19.80) | ATR 354
+2026.09.29 09:45:00   VENDA EXECUTADA | preco 187535 | lote 1.00 | ATR 354 | SL 188066 (531 pts) | TP 186472 (1063 pts)
+2026.09.29 09:58:40   ZERO A ZERO | ticket 164 | stop movido para a entrada 187535 (541 pts a favor)
+2026.09.29 10:45:00   [SINAL] VENDA | DI+ 6.25 DI- 31.17 | ADX 38.00 subindo (anterior 32.80) | ATR 464
+2026.09.29 10:45:00   VENDA EXECUTADA | preco 186779 | lote 1.00 | ATR 464 | SL 187475 (696 pts) | TP 185387 (1392 pts)
+2026.09.29 11:15:00   [RECUSA] ADX 30.9 nao esta subindo (anterior 35.7)
+2026.09.29 11:30:00   [RECUSA] ADX 28.7 nao esta subindo (anterior 30.9)
+2026.09.29 11:45:00   [SINAL] VENDA | DI+ 14.56 DI- 28.69 | ADX 29.31 subindo (anterior 28.70) | ATR 592
+2026.09.29 11:45:00   VENDA EXECUTADA | preco 187096 | lote 1.00 | ATR 592 | SL 187984 (888 pts) | TP 185321 (1775 pts)
+2026.09.29 14:45:00   [SINAL] COMPRA | DI+ 27.32 DI- 3.86 | ADX 43.00 subindo (anterior 37.15) | ATR 389
+2026.09.29 14:45:00   COMPRA EXECUTADA | preco 188113 | lote 1.00 | ATR 389 | SL 187530 (583 pts) | TP 189279 (1166 pts)
+2026.09.29 14:49:20   TRAVA DIARIA | perda maxima atingida: R$ -108.40 (limite R$ -107.99, 0.50% do capital)
+2026.09.29 14:49:20   POSICAO FECHADA | ticket 170 | motivo: perda maxima diaria
+2026.09.30 09:02:00   === Novo pregao: 2026.09.30 | limites do dia liberados ===
+2026.09.30 09:02:00   [RECUSA] fora da janela de entradas
+2026.09.30 09:15:00   [RECUSA] ADX 54.9 nao esta subindo (anterior 55.1)
+2026.09.30 09:30:00   [SINAL] COMPRA | DI+ 37.37 DI- 8.02 | ADX 56.37 subindo (anterior 54.86) | ATR 518
+2026.09.30 09:30:00   COMPRA EXECUTADA | preco 191597 | lote 1.00 | ATR 518 | SL 190820 (777 pts) | TP 193150 (1553 pts)
+2026.09.30 09:30:40   ZERO A ZERO | ticket 172 | stop movido para a entrada 191597 (1347 pts a favor)
+2026.09.30 09:45:00   [SINAL] COMPRA | DI+ 44.28 DI- 6.78 | ADX 58.99 subindo (anterior 56.37) | ATR 587
+2026.09.30 09:45:00   COMPRA EXECUTADA | preco 192429 | lote 1.00 | ATR 587 | SL 191549 (880 pts) | TP 194190 (1761 pts)
+2026.09.30 09:50:40   TRAVA DIARIA | perda maxima atingida: R$ -143.20 (limite R$ -107.45, 0.50% do capital)
+2026.09.30 09:50:40   POSICAO FECHADA | ticket 174 | motivo: perda maxima diaria
+2026.10.01 09:00:00   === Novo pregao: 2026.10.01 | limites do dia liberados ===
+2026.10.01 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.01 09:15:00   [SINAL] COMPRA | DI+ 27.13 DI- 16.60 | ADX 22.71 subindo (anterior 22.46) | ATR 490
+2026.10.01 09:15:00   COMPRA EXECUTADA | preco 191924 | lote 1.00 | ATR 490 | SL 191189 (735 pts) | TP 193394 (1470 pts)
+2026.10.01 09:30:40   ZERO A ZERO | ticket 176 | stop movido para a entrada 191924 (913 pts a favor)
+2026.10.01 10:15:00   [RECUSA] ADX 24.2 nao esta subindo (anterior 28.2)
+2026.10.01 10:30:00   [RECUSA] ADX 20.5 nao esta subindo (anterior 24.2)
+2026.10.01 10:45:00   [RECUSA] ADX 18.2 < 20.0: tendencia sem forca
+2026.10.01 11:00:00   [RECUSA] ADX 16.2 < 20.0: tendencia sem forca
+2026.10.01 11:15:00   [RECUSA] ADX 17.9 < 20.0: tendencia sem forca
+2026.10.01 11:30:00   [RECUSA] ADX 18.9 < 20.0: tendencia sem forca
+2026.10.01 11:45:00   [SINAL] VENDA | DI+ 11.95 DI- 23.14 | ADX 20.90 subindo (anterior 18.90) | ATR 824
+2026.10.01 11:45:00   VENDA EXECUTADA | preco 190753 | lote 1.00 | ATR 824 | SL 191988 (1235 pts) | TP 188283 (2470 pts)
+2026.10.01 12:09:40   ZERO A ZERO | ticket 178 | stop movido para a entrada 190753 (1235 pts a favor)
+2026.10.01 13:30:00   [SINAL] COMPRA | DI+ 32.24 DI- 15.34 | ADX 31.35 subindo (anterior 30.60) | ATR 835
+2026.10.01 13:30:00   COMPRA EXECUTADA | preco 191536 | lote 1.00 | ATR 835 | SL 190284 (1252 pts) | TP 194041 (2505 pts)
+2026.10.01 13:42:20   TRAVA DIARIA | perda maxima atingida: R$ -110.60 (limite R$ -106.73, 0.50% do capital)
+2026.10.01 13:42:20   POSICAO FECHADA | ticket 180 | motivo: perda maxima diaria
+2026.10.02 09:02:00   === Novo pregao: 2026.10.02 | limites do dia liberados ===
+2026.10.02 09:02:00   [RECUSA] fora da janela de entradas
+2026.10.02 09:15:00   [RECUSA] ADX 43.4 nao esta subindo (anterior 43.8)
+2026.10.02 09:30:00   [SINAL] COMPRA | DI+ 29.79 DI- 10.28 | ADX 44.22 subindo (anterior 43.40) | ATR 509
+2026.10.02 09:30:00   COMPRA EXECUTADA | preco 194136 | lote 1.00 | ATR 509 | SL 193372 (764 pts) | TP 195663 (1527 pts)
+2026.10.02 09:45:00   [SINAL] COMPRA | DI+ 35.85 DI- 8.70 | ADX 46.79 subindo (anterior 44.22) | ATR 593
+2026.10.02 09:45:00   COMPRA EXECUTADA | preco 194973 | lote 1.00 | ATR 593 | SL 194083 (890 pts) | TP 196753 (1780 pts)
+2026.10.02 10:30:00   [RECUSA] ADX 40.0 nao esta subindo (anterior 46.5)
+2026.10.02 10:45:00   [RECUSA] ADX 36.8 nao esta subindo (anterior 40.0)
+2026.10.02 11:00:00   [RECUSA] ADX 36.7 nao esta subindo (anterior 36.8)
+2026.10.02 11:15:00   [RECUSA] ADX 36.6 nao esta subindo (anterior 36.7)
+2026.10.02 11:30:00   [SINAL] VENDA | DI+ 11.13 DI- 31.09 | ADX 38.23 subindo (anterior 36.59) | ATR 987
+2026.10.02 11:30:00   VENDA EXECUTADA | preco 191591 | lote 1.00 | ATR 987 | SL 193072 (1481 pts) | TP 188630 (2961 pts)
+2026.10.02 13:35:40   TRAVA DIARIA | perda maxima atingida: R$ -113.60 (limite R$ -106.18, 0.50% do capital)
+2026.10.02 13:35:40   POSICAO FECHADA | ticket 186 | motivo: perda maxima diaria
+2026.10.05 09:04:00   === Novo pregao: 2026.10.05 | limites do dia liberados ===
+2026.10.05 09:04:00   [RECUSA] fora da janela de entradas
+2026.10.05 09:15:00   [RECUSA] ADX 56.1 nao esta subindo (anterior 57.4)
+2026.10.05 09:30:00   [RECUSA] ADX 54.7 nao esta subindo (anterior 56.1)
+2026.10.05 09:45:00   [RECUSA] ADX 52.5 nao esta subindo (anterior 54.7)
+2026.10.05 10:00:00   [RECUSA] ADX 50.2 nao esta subindo (anterior 52.5)
+2026.10.05 10:15:00   [RECUSA] ADX 45.0 nao esta subindo (anterior 50.2)
+2026.10.05 10:30:00   [RECUSA] ADX 40.6 nao esta subindo (anterior 45.0)
+2026.10.05 10:45:00   [SINAL] COMPRA | DI+ 23.17 DI- 8.64 | ADX 41.40 subindo (anterior 40.62) | ATR 2643
+2026.10.05 10:45:00   COMPRA EXECUTADA | preco 214057 | lote 1.00 | ATR 2643 | SL 210093 (3964 pts) | TP 221985 (7928 pts)
+2026.10.05 10:45:40   TRAVA DIARIA | perda maxima atingida: R$ -255.60 (limite R$ -105.61, 0.50% do capital)
+2026.10.05 10:45:40   POSICAO FECHADA | ticket 188 | motivo: perda maxima diaria
+2026.10.06 09:00:00   === Novo pregao: 2026.10.06 | limites do dia liberados ===
+2026.10.06 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.06 09:15:00   [RECUSA] ADX 36.0 nao esta subindo (anterior 38.9)
+2026.10.06 09:30:00   [RECUSA] ADX 32.7 nao esta subindo (anterior 36.0)
+2026.10.06 09:45:00   [RECUSA] ADX 30.3 nao esta subindo (anterior 32.7)
+2026.10.06 10:00:00   [SINAL] COMPRA | DI+ 20.91 DI- 8.64 | ADX 32.05 subindo (anterior 30.32) | ATR 872
+2026.10.06 10:00:00   COMPRA EXECUTADA | preco 213117 | lote 1.00 | ATR 872 | SL 211808 (1309 pts) | TP 215734 (2617 pts)
+2026.10.06 10:16:40   ZERO A ZERO | ticket 190 | stop movido para a entrada 213117 (1557 pts a favor)
+2026.10.06 10:45:00   [RECUSA] ADX 37.3 nao esta subindo (anterior 39.8)
+2026.10.06 11:00:00   [RECUSA] ADX 33.5 nao esta subindo (anterior 37.3)
+2026.10.06 11:15:00   [RECUSA] ADX 30.3 nao esta subindo (anterior 33.5)
+2026.10.06 11:30:00   [SINAL] VENDA | DI+ 14.61 DI- 32.57 | ADX 31.50 subindo (anterior 30.31) | ATR 1086
+2026.10.06 11:30:00   VENDA EXECUTADA | preco 210440 | lote 1.00 | ATR 1086 | SL 212068 (1628 pts) | TP 207183 (3257 pts)
+2026.10.06 11:34:40   TRAVA DIARIA | perda maxima atingida: R$ -136.80 (limite R$ -104.33, 0.50% do capital)
+2026.10.06 11:34:40   POSICAO FECHADA | ticket 192 | motivo: perda maxima diaria
+2026.10.07 09:00:00   === Novo pregao: 2026.10.07 | limites do dia liberados ===
+2026.10.07 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.07 09:15:00   [SINAL] VENDA | DI+ 6.80 DI- 27.39 | ADX 34.58 subindo (anterior 29.92) | ATR 462
+2026.10.07 09:15:00   VENDA EXECUTADA | preco 209776 | lote 1.00 | ATR 462 | SL 210468 (692 pts) | TP 208391 (1385 pts)
+2026.10.07 09:27:20   TRAVA DIARIA | perda maxima atingida: R$ -105.20 (limite R$ -103.65, 0.50% do capital)
+2026.10.07 09:27:20   POSICAO FECHADA | ticket 194 | motivo: perda maxima diaria
+2026.10.08 09:00:00   === Novo pregao: 2026.10.08 | limites do dia liberados ===
+2026.10.08 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.08 09:15:00   [SINAL] VENDA | DI+ 2.14 DI- 35.83 | ADX 66.43 subindo (anterior 62.38) | ATR 433
+2026.10.08 09:15:00   VENDA EXECUTADA | preco 208780 | lote 1.00 | ATR 433 | SL 209429 (649 pts) | TP 207483 (1297 pts)
+2026.10.08 10:08:40   TRAVA DIARIA | perda maxima atingida: R$ -104.20 (limite R$ -103.12, 0.50% do capital)
+2026.10.08 10:08:40   POSICAO FECHADA | ticket 196 | motivo: perda maxima diaria
+2026.10.09 09:02:00   === Novo pregao: 2026.10.09 | limites do dia liberados ===
+2026.10.09 09:02:00   [RECUSA] fora da janela de entradas
+2026.10.09 09:15:00   [RECUSA] ADX 34.3 nao esta subindo (anterior 35.2)
+2026.10.09 09:30:00   [RECUSA] ADX 33.5 nao esta subindo (anterior 34.3)
+2026.10.09 09:45:00   [RECUSA] ADX 32.9 nao esta subindo (anterior 33.5)
+2026.10.09 10:00:00   [RECUSA] ADX 28.5 nao esta subindo (anterior 32.9)
+2026.10.09 10:15:00   [RECUSA] ADX 27.4 nao esta subindo (anterior 28.5)
+2026.10.09 10:30:00   [RECUSA] ADX 26.4 nao esta subindo (anterior 27.4)
+2026.10.09 10:45:00   [RECUSA] ADX 23.9 nao esta subindo (anterior 26.4)
+2026.10.09 11:00:00   [RECUSA] ADX 23.6 nao esta subindo (anterior 23.9)
+2026.10.09 11:15:00   [RECUSA] ADX 23.4 nao esta subindo (anterior 23.6)
+2026.10.09 11:30:00   [SINAL] COMPRA | DI+ 16.29 DI- 7.49 | ADX 25.49 subindo (anterior 23.40) | ATR 971
+2026.10.09 11:30:00   COMPRA EXECUTADA | preco 213649 | lote 1.00 | ATR 971 | SL 212192 (1457 pts) | TP 216563 (2914 pts)
+2026.10.09 13:00:40   TRAVA DIARIA | perda maxima atingida: R$ -111.60 (limite R$ -102.60, 0.50% do capital)
+2026.10.09 13:00:40   POSICAO FECHADA | ticket 198 | motivo: perda maxima diaria
+2026.10.13 09:00:00   === Novo pregao: 2026.10.13 | limites do dia liberados ===
+2026.10.13 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.13 09:15:00   [RECUSA] ADX 18.1 < 20.0: tendencia sem forca
+2026.10.13 09:30:00   [SINAL] VENDA | DI+ 9.74 DI- 26.54 | ADX 22.44 subindo (anterior 18.10) | ATR 492
+2026.10.13 09:30:00   VENDA EXECUTADA | preco 212003 | lote 1.00 | ATR 492 | SL 212741 (738 pts) | TP 210526 (1477 pts)
+2026.10.13 09:46:40   ZERO A ZERO | ticket 200 | stop movido para a entrada 212003 (745 pts a favor)
+2026.10.13 10:15:00   [SINAL] VENDA | DI+ 5.90 DI- 26.48 | ADX 36.68 subindo (anterior 31.79) | ATR 593
+2026.10.13 10:15:00   VENDA EXECUTADA | preco 210879 | lote 1.00 | ATR 593 | SL 211768 (889 pts) | TP 209101 (1778 pts)
+2026.10.13 10:30:40   TRAVA DIARIA | perda maxima atingida: R$ -147.20 (limite R$ -102.04, 0.50% do capital)
+2026.10.13 10:30:40   POSICAO FECHADA | ticket 202 | motivo: perda maxima diaria
+2026.10.14 09:00:00   === Novo pregao: 2026.10.14 | limites do dia liberados ===
+2026.10.14 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.14 09:15:00   [SINAL] VENDA | DI+ 1.67 DI- 33.89 | ADX 60.29 subindo (anterior 54.78) | ATR 421
+2026.10.14 09:15:00   VENDA EXECUTADA | preco 209940 | lote 1.00 | ATR 421 | SL 210571 (631 pts) | TP 208678 (1262 pts)
+2026.10.14 09:30:40   ZERO A ZERO | ticket 204 | stop movido para a entrada 209940 (739 pts a favor)
+2026.10.14 10:15:00   [SINAL] VENDA | DI+ 0.85 DI- 35.87 | ADX 76.49 subindo (anterior 73.07) | ATR 537
+2026.10.14 10:15:00   VENDA EXECUTADA | preco 208535 | lote 1.00 | ATR 537 | SL 209340 (805 pts) | TP 206925 (1610 pts)
+2026.10.14 11:01:40   ZERO A ZERO | ticket 206 | stop movido para a entrada 208535 (854 pts a favor)
+2026.10.14 11:30:00   [RECUSA] ADX 70.1 nao esta subindo (anterior 73.4)
+2026.10.14 11:45:00   [RECUSA] ADX 60.8 nao esta subindo (anterior 70.1)
+2026.10.14 12:00:00   [RECUSA] ADX 51.8 nao esta subindo (anterior 60.8)
+2026.10.14 12:15:00   [RECUSA] ADX 46.1 nao esta subindo (anterior 51.8)
+2026.10.14 12:30:00   [RECUSA] ADX 39.2 nao esta subindo (anterior 46.1)
+2026.10.14 12:45:00   [RECUSA] ADX 34.5 nao esta subindo (anterior 39.2)
+2026.10.14 13:00:00   [RECUSA] ADX 32.2 nao esta subindo (anterior 34.5)
+2026.10.14 13:15:00   [RECUSA] ADX 31.2 nao esta subindo (anterior 32.2)
+2026.10.14 13:30:00   [RECUSA] ADX 27.3 nao esta subindo (anterior 31.2)
+2026.10.14 13:45:00   [RECUSA] ADX 24.6 nao esta subindo (anterior 27.3)
+2026.10.14 14:00:00   [SINAL] COMPRA | DI+ 31.71 DI- 14.26 | ADX 26.61 subindo (anterior 24.55) | ATR 660
+2026.10.14 14:00:00   COMPRA EXECUTADA | preco 210851 | lote 1.00 | ATR 660 | SL 209860 (991 pts) | TP 212832 (1981 pts)
+2026.10.14 17:30:00   POSICAO FECHADA | ticket 208 | motivo: horario de encerramento
+2026.10.15 09:05:00   === Novo pregao: 2026.10.15 | limites do dia liberados ===
+2026.10.15 09:05:00   [RECUSA] fora da janela de entradas
+2026.10.15 09:15:00   [SINAL] VENDA | DI+ 10.21 DI- 35.07 | ADX 30.35 subindo (anterior 25.88) | ATR 618
+2026.10.15 09:15:00   VENDA EXECUTADA | preco 207740 | lote 1.00 | ATR 618 | SL 208667 (927 pts) | TP 205885 (1855 pts)
+2026.10.15 09:18:40   TRAVA DIARIA | perda maxima atingida: R$ -117.00 (limite R$ -102.62, 0.50% do capital)
+2026.10.15 09:18:40   POSICAO FECHADA | ticket 210 | motivo: perda maxima diaria
+2026.10.16 09:00:00   === Novo pregao: 2026.10.16 | limites do dia liberados ===
+2026.10.16 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.16 09:15:00   [SINAL] COMPRA | DI+ 22.89 DI- 12.89 | ADX 20.31 subindo (anterior 18.92) | ATR 678
+2026.10.16 09:15:00   COMPRA EXECUTADA | preco 208861 | lote 1.00 | ATR 678 | SL 207844 (1017 pts) | TP 210895 (2034 pts)
+2026.10.16 10:22:40   ZERO A ZERO | ticket 212 | stop movido para a entrada 208861 (1049 pts a favor)
+2026.10.16 11:45:00   [RECUSA] ADX 24.5 nao esta subindo (anterior 28.7)
+2026.10.16 12:00:00   [RECUSA] ADX 21.4 nao esta subindo (anterior 24.5)
+2026.10.16 12:15:00   [RECUSA] ADX 18.7 < 20.0: tendencia sem forca
+2026.10.16 12:45:00   [RECUSA] ADX 16.5 < 20.0: tendencia sem forca
+2026.10.16 13:00:00   [RECUSA] ADX 19.0 < 20.0: tendencia sem forca
+2026.10.16 13:15:00   [SINAL] VENDA | DI+ 9.06 DI- 25.64 | ADX 23.40 subindo (anterior 18.97) | ATR 799
+2026.10.16 13:15:00   VENDA EXECUTADA | preco 208675 | lote 1.00 | ATR 799 | SL 209873 (1198 pts) | TP 206278 (2397 pts)
+2026.10.16 15:20:40   TRAVA DIARIA | perda maxima atingida: R$ -103.00 (limite R$ -102.03, 0.50% do capital)
+2026.10.16 15:20:40   POSICAO FECHADA | ticket 214 | motivo: perda maxima diaria
+2026.10.19 09:00:00   === Novo pregao: 2026.10.19 | limites do dia liberados ===
+2026.10.19 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.19 09:15:00   [SINAL] COMPRA | DI+ 31.60 DI- 8.22 | ADX 50.30 subindo (anterior 48.77) | ATR 477
+2026.10.19 09:15:00   COMPRA EXECUTADA | preco 210526 | lote 1.00 | ATR 477 | SL 209810 (716 pts) | TP 211957 (1431 pts)
+2026.10.19 09:25:40   TRAVA DIARIA | perda maxima atingida: R$ -103.20 (limite R$ -101.52, 0.50% do capital)
+2026.10.19 09:25:40   POSICAO FECHADA | ticket 216 | motivo: perda maxima diaria
+2026.10.20 09:00:00   === Novo pregao: 2026.10.20 | limites do dia liberados ===
+2026.10.20 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.20 09:15:00   [RECUSA] ADX 20.9 nao esta subindo (anterior 24.0)
+2026.10.20 09:30:00   [RECUSA] ADX 18.3 < 20.0: tendencia sem forca
+2026.10.20 09:45:00   [RECUSA] ADX 16.1 < 20.0: tendencia sem forca
+2026.10.20 10:00:00   [RECUSA] ADX 17.0 < 20.0: tendencia sem forca
+2026.10.20 10:15:00   [RECUSA] ADX 19.0 < 20.0: tendencia sem forca
+2026.10.20 10:30:00   [RECUSA] ADX 16.3 < 20.0: tendencia sem forca
+2026.10.20 10:45:00   [RECUSA] ADX 15.4 < 20.0: tendencia sem forca
+2026.10.20 11:00:00   [RECUSA] ADX 14.0 < 20.0: tendencia sem forca
+2026.10.20 11:15:00   [RECUSA] ADX 13.4 < 20.0: tendencia sem forca
+2026.10.20 11:30:00   [RECUSA] ADX 13.9 < 20.0: tendencia sem forca
+2026.10.20 12:00:00   [RECUSA] ADX 13.6 < 20.0: tendencia sem forca
+2026.10.20 12:15:00   [RECUSA] ADX 12.5 < 20.0: tendencia sem forca
+2026.10.20 12:30:00   [RECUSA] ADX 14.9 < 20.0: tendencia sem forca
+2026.10.20 12:45:00   [RECUSA] ADX 14.1 < 20.0: tendencia sem forca
+2026.10.20 13:00:00   [RECUSA] ADX 17.4 < 20.0: tendencia sem forca
+2026.10.20 13:15:00   [SINAL] COMPRA | DI+ 25.77 DI- 10.75 | ADX 21.04 subindo (anterior 17.39) | ATR 770
+2026.10.20 13:15:00   COMPRA EXECUTADA | preco 212671 | lote 1.00 | ATR 770 | SL 211517 (1154 pts) | TP 214980 (2309 pts)
+2026.10.20 14:56:40   TRAVA DIARIA | perda maxima atingida: R$ -112.20 (limite R$ -101.00, 0.50% do capital)
+2026.10.20 14:56:40   POSICAO FECHADA | ticket 218 | motivo: perda maxima diaria
+2026.10.21 09:00:00   === Novo pregao: 2026.10.21 | limites do dia liberados ===
+2026.10.21 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.21 09:15:00   [SINAL] COMPRA | DI+ 22.72 DI- 13.46 | ADX 24.95 subindo (anterior 24.83) | ATR 512
+2026.10.21 09:15:00   COMPRA EXECUTADA | preco 212276 | lote 1.00 | ATR 512 | SL 211508 (768 pts) | TP 213811 (1535 pts)
+2026.10.21 10:08:40   ZERO A ZERO | ticket 220 | stop movido para a entrada 212276 (814 pts a favor)
+2026.10.21 10:30:00   [RECUSA] ADX 36.4 nao esta subindo (anterior 36.4)
+2026.10.21 11:00:00   [RECUSA] ADX 30.9 nao esta subindo (anterior 36.4)
+2026.10.21 11:15:00   [RECUSA] ADX 26.4 nao esta subindo (anterior 30.9)
+2026.10.21 11:30:00   [RECUSA] ADX 22.5 nao esta subindo (anterior 26.4)
+2026.10.21 11:45:00   [SINAL] VENDA | DI+ 11.83 DI- 20.13 | ADX 23.01 subindo (anterior 22.47) | ATR 685
+2026.10.21 11:45:00   VENDA EXECUTADA | preco 211600 | lote 1.00 | ATR 685 | SL 212628 (1028 pts) | TP 209544 (2056 pts)
+2026.10.21 12:39:20   TRAVA DIARIA | perda maxima atingida: R$ -106.00 (limite R$ -100.44, 0.50% do capital)
+2026.10.21 12:39:20   POSICAO FECHADA | ticket 222 | motivo: perda maxima diaria
+2026.10.22 09:00:00   === Novo pregao: 2026.10.22 | limites do dia liberados ===
+2026.10.22 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.22 09:15:00   [SINAL] VENDA | DI+ 9.33 DI- 43.49 | ADX 37.43 subindo (anterior 32.48) | ATR 489
+2026.10.22 09:15:00   VENDA EXECUTADA | preco 208485 | lote 1.00 | ATR 489 | SL 209219 (734 pts) | TP 207017 (1468 pts)
+2026.10.22 09:32:40   TRAVA DIARIA | perda maxima atingida: R$ -128.00 (limite R$ -99.91, 0.50% do capital)
+2026.10.22 09:32:40   POSICAO FECHADA | ticket 224 | motivo: perda maxima diaria
+2026.10.23 09:00:00   === Novo pregao: 2026.10.23 | limites do dia liberados ===
+2026.10.23 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.23 09:15:00   [RECUSA] ADX 21.4 nao esta subindo (anterior 24.7)
+2026.10.23 09:30:00   [RECUSA] ADX 18.6 < 20.0: tendencia sem forca
+2026.10.23 09:45:00   [RECUSA] ADX 17.6 < 20.0: tendencia sem forca
+2026.10.23 10:00:00   [RECUSA] ADX 15.2 < 20.0: tendencia sem forca
+2026.10.23 10:15:00   [RECUSA] ADX 14.1 < 20.0: tendencia sem forca
+2026.10.23 10:30:00   [RECUSA] ADX 17.4 < 20.0: tendencia sem forca
+2026.10.23 10:45:00   [RECUSA] ADX 17.1 < 20.0: tendencia sem forca
+2026.10.23 11:00:00   [RECUSA] ADX 16.6 < 20.0: tendencia sem forca
+2026.10.23 11:15:00   [RECUSA] ADX 15.3 < 20.0: tendencia sem forca
+2026.10.23 11:30:00   [RECUSA] ADX 14.9 < 20.0: tendencia sem forca
+2026.10.23 11:45:00   [RECUSA] ADX 16.0 < 20.0: tendencia sem forca
+2026.10.23 12:00:00   [RECUSA] ADX 16.6 < 20.0: tendencia sem forca
+2026.10.23 12:15:00   [RECUSA] ADX 20.0 < 20.0: tendencia sem forca
+2026.10.23 12:30:00   [SINAL] COMPRA | DI+ 22.44 DI- 9.08 | ADX 23.43 subindo (anterior 19.98) | ATR 740
+2026.10.23 12:30:00   COMPRA EXECUTADA | preco 208091 | lote 1.00 | ATR 740 | SL 206980 (1111 pts) | TP 210312 (2221 pts)
+2026.10.23 12:50:40   TRAVA DIARIA | perda maxima atingida: R$ -102.20 (limite R$ -99.27, 0.50% do capital)
+2026.10.23 12:50:40   POSICAO FECHADA | ticket 226 | motivo: perda maxima diaria
+2026.10.26 09:03:01   === Novo pregao: 2026.10.26 | limites do dia liberados ===
+2026.10.26 09:03:01   [RECUSA] fora da janela de entradas
+2026.10.26 09:15:01   [SINAL] VENDA | DI+ 6.06 DI- 40.61 | ADX 42.45 subindo (anterior 36.70) | ATR 2784
+2026.10.26 09:15:01   VENDA EXECUTADA | preco 177215 | lote 1.00 | ATR 2784 | SL 181391 (4176 pts) | TP 168863 (8352 pts)
+2026.10.26 09:39:00   [SINAL] VENDA | DI+ 5.12 DI- 34.36 | ADX 47.31 subindo (anterior 42.45) | ATR 2740
+2026.10.26 09:39:00   VENDA EXECUTADA | preco 166790 | lote 1.00 | ATR 2740 | SL 170900 (4110 pts) | TP 158570 (8220 pts)
+2026.10.26 09:39:20   TRAVA DIARIA | ganho maximo atingido: R$ 1670.40 (limite R$ 592.54, 3.00% do capital)
+2026.10.26 09:39:20   POSICAO FECHADA | ticket 230 | motivo: ganho maximo diario
+2026.10.27 09:00:00   === Novo pregao: 2026.10.27 | limites do dia liberados ===
+2026.10.27 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.27 09:15:00   [SINAL] COMPRA | DI+ 23.02 DI- 10.86 | ADX 20.36 subindo (anterior 17.54) | ATR 1195
+2026.10.27 09:15:00   COMPRA EXECUTADA | preco 178681 | lote 1.00 | ATR 1195 | SL 176888 (1793 pts) | TP 182267 (3586 pts)
+2026.10.27 10:17:40   ZERO A ZERO | ticket 232 | stop movido para a entrada 178681 (2029 pts a favor)
+2026.10.27 11:15:00   [RECUSA] ADX 45.5 nao esta subindo (anterior 49.4)
+2026.10.27 11:30:00   [RECUSA] ADX 41.5 nao esta subindo (anterior 45.5)
+2026.10.27 11:45:00   [RECUSA] ADX 36.5 nao esta subindo (anterior 41.5)
+2026.10.27 12:00:00   [RECUSA] ADX 32.6 nao esta subindo (anterior 36.5)
+2026.10.27 12:15:00   [RECUSA] ADX 28.4 nao esta subindo (anterior 32.6)
+2026.10.27 12:30:00   [RECUSA] ADX 24.1 nao esta subindo (anterior 28.4)
+2026.10.27 12:45:00   [SINAL] COMPRA | DI+ 24.48 DI- 12.01 | ADX 25.69 subindo (anterior 24.15) | ATR 1079
+2026.10.27 12:45:00   COMPRA EXECUTADA | preco 179371 | lote 1.00 | ATR 1079 | SL 177752 (1619 pts) | TP 182609 (3238 pts)
+2026.10.27 13:09:40   TRAVA DIARIA | perda maxima atingida: R$ -109.20 (limite R$ -107.11, 0.50% do capital)
+2026.10.27 13:09:40   POSICAO FECHADA | ticket 234 | motivo: perda maxima diaria
+2026.10.28 09:00:00   === Novo pregao: 2026.10.28 | limites do dia liberados ===
+2026.10.28 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.28 09:15:00   [SINAL] VENDA | DI+ 6.14 DI- 21.60 | ADX 29.48 subindo (anterior 24.70) | ATR 505
+2026.10.28 09:15:00   VENDA EXECUTADA | preco 177170 | lote 1.00 | ATR 505 | SL 177928 (758 pts) | TP 175654 (1516 pts)
+2026.10.28 09:30:40   TRAVA DIARIA | perda maxima atingida: R$ -108.00 (limite R$ -106.56, 0.50% do capital)
+2026.10.28 09:30:40   POSICAO FECHADA | ticket 236 | motivo: perda maxima diaria
+2026.10.29 09:00:00   === Novo pregao: 2026.10.29 | limites do dia liberados ===
+2026.10.29 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.29 09:15:00   [SINAL] VENDA | DI+ 6.85 DI- 25.92 | ADX 29.02 subindo (anterior 23.72) | ATR 650
+2026.10.29 09:15:00   VENDA EXECUTADA | preco 173350 | lote 1.00 | ATR 650 | SL 174326 (976 pts) | TP 171399 (1951 pts)
+2026.10.29 11:10:40   ZERO A ZERO | ticket 238 | stop movido para a entrada 173350 (1074 pts a favor)
+2026.10.29 12:15:00   [SINAL] VENDA | DI+ 5.42 DI- 21.05 | ADX 37.67 subindo (anterior 33.79) | ATR 845
+2026.10.29 12:15:00   VENDA EXECUTADA | preco 172185 | lote 1.00 | ATR 845 | SL 173453 (1268 pts) | TP 169650 (2535 pts)
+2026.10.29 17:30:00   POSICAO FECHADA | ticket 240 | motivo: horario de encerramento
+2026.10.30 09:00:00   === Novo pregao: 2026.10.30 | limites do dia liberados ===
+2026.10.30 09:00:00   [RECUSA] fora da janela de entradas
+2026.10.30 09:15:00   [SINAL] VENDA | DI+ 6.28 DI- 30.70 | ADX 36.92 subindo (anterior 31.63) | ATR 580
+2026.10.30 09:15:00   VENDA EXECUTADA | preco 170140 | lote 1.00 | ATR 580 | SL 171010 (870 pts) | TP 168400 (1740 pts)
+2026.10.30 09:48:40   ZERO A ZERO | ticket 242 | stop movido para a entrada 170140 (1024 pts a favor)
+2026.10.30 10:45:00   [RECUSA] ADX 49.3 nao esta subindo (anterior 54.4)
+2026.10.30 11:00:00   [RECUSA] ADX 42.6 nao esta subindo (anterior 49.3)
+2026.10.30 11:15:00   [RECUSA] ADX 37.2 nao esta subindo (anterior 42.6)
+2026.10.30 11:30:00   [RECUSA] ADX 34.0 nao esta subindo (anterior 37.2)
+2026.10.30 11:45:00   [RECUSA] ADX 29.5 nao esta subindo (anterior 34.0)
+2026.10.30 12:00:00   [RECUSA] ADX 26.1 nao esta subindo (anterior 29.5)
+2026.10.30 12:15:00   [SINAL] VENDA | DI+ 14.86 DI- 31.88 | ADX 27.67 subindo (anterior 26.08) | ATR 785
+2026.10.30 12:15:00   VENDA EXECUTADA | preco 169370 | lote 1.00 | ATR 785 | SL 170548 (1178 pts) | TP 167014 (2356 pts)
+2026.10.30 12:26:40   TRAVA DIARIA | perda maxima atingida: R$ -121.00 (limite R$ -108.59, 0.50% do capital)
+2026.10.30 12:26:40   POSICAO FECHADA | ticket 244 | motivo: perda maxima diaria
+2026.10.30 18:24:59   [RESUMO] modo sem_filtro | 122 operacoes | acerto 28.7%
+2026.10.30 18:24:59   [RESUMO] sem custos: liquido R$ 1596.00 | fator de lucro 1.212
+2026.10.30 18:24:59   [RESUMO] com R$ 3.00 por contrato: liquido R$ 1230.00 | fator de lucro 1.158 | rebaixamento R$ 3237.20 | recuperacao 0.38
+Tester	final balance 21596.00 BRL
+Tester	OnTester result 0.3799579883850244
+2026.10.30 18:24:59   Cata-vento Seletivo finalizado (motivo 1).
+Tester	WIN$,M15: 141888 ticks, 2394 bars generated. Environment synchronized in 0:00:00.087. Test passed in 0:00:00.205 (including ticks preprocessing 0:00:00.009).
+Tester	WIN$,M15: total time from login to stop testing 0:00:00.292 (including 0:00:00.087 for history data synchronization)
+Tester	1 Mb memory used including 1.41 Mb of history data, 64 Mb of tick data
+Tester	log file "Y:\Tester\Agent-127.0.0.1-3000\logs\20261128.log" written
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WIN$,M15 thread finished
