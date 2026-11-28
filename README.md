@@ -238,6 +238,7 @@ Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15
 | `16_rotulo_lucro_padrao` | Segunda tentativa: filtro padrão com rótulo por lucro | 1.347 operações, fator de lucro 1,01 (0,95 com custos): pior que o original |
 | `17_rotulo_lucro_otimizado` | Segunda tentativa: filtro otimizado com rótulo por lucro | 914 operações, fator de lucro 1,00 (0,95 com custos): pior que o original |
 | `18_manha_filtro_padrao` | Terceira tentativa: entradas até 12:00 com filtro padrão | 520 operações, fator de lucro 1,21 (1,14 com custos), recuperação 1,81 com custos |
+| `19_manha_filtro_otimizado` | Terceira tentativa: entradas até 12:00 com filtro otimizado | 743 operações, fator de lucro 1,12 (1,06 com custos), recuperação 0,97 com custos |
 
 ## Decisões
 
