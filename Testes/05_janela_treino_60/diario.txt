@@ -1,0 +1,406 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 184604 bytes loaded
+Tester	5765 Mb available, 72 blocks set for ticks generating
+Tester	initial deposit 20000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WIN$,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WIN$,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2023.01.02 00:00 to 2026.10.31 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=20.0
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=0.0
+Tester	  InpAlvoPontos=0.0
+Tester	  InpGatilhoPontos=0.0
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=1
+Tester	  InpLote=1.0
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=17:00
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=3.0
+Tester	  InpPerdaMaxDiaPct=1.5
+Tester	  InpMaxOperacoesDia=4
+Tester	  InpMaxStopsSeguidos=3
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=2
+Tester	  InpPregoesTreino=60
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=false
+Tester	  InpRotulo=05_janela_treino_60
+2023.01.02 00:00:00   Cata-vento Seletivo iniciado | sinais em WIN$, ordens em WIN$ | DMI(12), ADX >= 20 | R$ 0.20 por ponto
+2023.01.02 00:00:00   Saidas em ATR(14): stop 1.5, alvo 3.0, trava no zero a zero apos 1.5
+2023.01.02 00:00:00   Lote POR RISCO: 0.25% do capital por operacao, 0.50% com P >= 0.65, de 1 a 5 contratos
+2023.01.02 00:00:00   Modelo OTIMIZADO | Random Forest de 100 arvores | treino 60 + validacao 30 pregoes, retreina a cada 20
+2023.01.02 00:00:00   Janela 09:15 as 17:00 | encerramento 17:30 | limites diarios +3.00% / -1.50% do capital | 4 operacoes | 3 stops seguidos
+2023.01.02 09:00:00   [CICLO 1] 2023.01.02 | 1306 candidatos em 90 pregoes (0 descartados) | y=1 em 15.0% | treino em 2727 ms
+2023.01.02 09:00:00   [CICLO 1] validacao sem filtro: 73 operacoes, fator de lucro 0.72, liquido R$ -1737
+2023.01.02 09:00:00   [CICLO 1] ESCOLHIDO p* 0.500, fracao 0.35, 4 variaveis | validacao: 21 operacoes, fator de lucro 1.76, liquido R$ 904, rebaixamento R$ 312, recuperacao 2.89, AUC 0.713
+2023.01.02 09:00:00   [CICLO 1] variaveis que mais pesaram na validacao: minutos_abertura (0.087), candidatos_no_dia (0.060), inclinacao_adx (0.045)
+2023.01.02 10:47:40   TRAVA DIARIA | ganho maximo atingido: R$ 616.80 (limite R$ 600.00, 3.00% do capital)
+2023.01.02 10:47:40   POSICAO FECHADA | ticket 4 | motivo: ganho maximo diario
+2023.01.10 17:30:00   POSICAO FECHADA | ticket 16 | motivo: horario de encerramento
+2023.01.30 09:00:00   [CICLO 2] 2023.01.30 | 1283 candidatos em 90 pregoes (0 descartados) | y=1 em 14.4% | treino em 3647 ms
+2023.01.30 09:00:00   [CICLO 2] validacao sem filtro: 79 operacoes, fator de lucro 1.03, liquido R$ 173
+2023.01.30 09:00:00   [CICLO 2] ESCOLHIDO p* 0.425, fracao 0.50, 8 variaveis | validacao: 22 operacoes, fator de lucro 2.71, liquido R$ 1953, rebaixamento R$ 367, recuperacao 5.32, AUC 0.675
+2023.01.30 09:00:00   [CICLO 2] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.723
+2023.01.30 09:00:00   [CICLO 2] variaveis que mais pesaram na validacao: amplitude_dia (0.053), gap_abertura (0.046), retorno_16 (0.035)
+2023.01.31 17:30:00   POSICAO FECHADA | ticket 46 | motivo: horario de encerramento
+2023.02.06 11:50:40   TRAVA DIARIA | perda maxima atingida: R$ -313.80 (limite R$ -301.49, 1.50% do capital)
+2023.02.06 11:50:40   POSICAO FECHADA | ticket 54 | motivo: perda maxima diaria
+2023.02.14 17:30:00   POSICAO FECHADA | ticket 62 | motivo: horario de encerramento
+2023.03.01 09:00:00   [CICLO 3] 2023.03.01 | 1283 candidatos em 90 pregoes (0 descartados) | y=1 em 14.3% | treino em 3623 ms
+2023.03.01 09:00:00   [CICLO 3] validacao sem filtro: 83 operacoes, fator de lucro 0.88, liquido R$ -707
+2023.03.01 09:00:00   [CICLO 3] ESCOLHIDO p* 0.425, fracao 0.50, 8 variaveis | validacao: 21 operacoes, fator de lucro 2.40, liquido R$ 1298, rebaixamento R$ 351, recuperacao 3.70, AUC 0.537
+2023.03.01 09:00:00   [CICLO 3] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.571
+2023.03.01 09:00:00   [CICLO 3] variaveis que mais pesaram na validacao: minutos_abertura (0.038), volume_relativo (0.023), amplitude_dia (0.011)
+2023.03.14 17:30:00   POSICAO FECHADA | ticket 92 | motivo: horario de encerramento
+2023.03.16 17:30:00   POSICAO FECHADA | ticket 94 | motivo: horario de encerramento
+2023.03.29 09:00:00   [CICLO 4] 2023.03.29 | 1247 candidatos em 90 pregoes (0 descartados) | y=1 em 14.0% | treino em 2777 ms
+2023.03.29 09:00:00   [CICLO 4] validacao sem filtro: 82 operacoes, fator de lucro 0.87, liquido R$ -715
+2023.03.29 09:00:00   [CICLO 4] ESCOLHIDO p* 0.500, fracao 0.35, 8 variaveis | validacao: 21 operacoes, fator de lucro 2.21, liquido R$ 824, rebaixamento R$ 315, recuperacao 2.62, AUC 0.564
+2023.03.29 09:00:00   [CICLO 4] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.507
+2023.03.29 09:00:00   [CICLO 4] variaveis que mais pesaram na validacao: minutos_abertura (0.069), percentil_atr (0.025), inclinacao_adx (0.018)
+2023.04.28 09:00:00   [CICLO 5] 2023.04.28 | 1226 candidatos em 90 pregoes (0 descartados) | y=1 em 14.6% | treino em 2663 ms
+2023.04.28 09:00:00   [CICLO 5] validacao sem filtro: 84 operacoes, fator de lucro 1.18, liquido R$ 918
+2023.04.28 09:00:00   [CICLO 5] ESCOLHIDO p* 0.400, fracao 0.35, 8 variaveis | validacao: 34 operacoes, fator de lucro 1.90, liquido R$ 1237, rebaixamento R$ 487, recuperacao 2.54, AUC 0.582
+2023.04.28 09:00:00   [CICLO 5] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.637
+2023.04.28 09:00:00   [CICLO 5] variaveis que mais pesaram na validacao: minutos_abertura (0.076), inclinacao_adx (0.011), dia_semana (0.006)
+2023.05.04 17:30:00   POSICAO FECHADA | ticket 152 | motivo: horario de encerramento
+2023.05.10 17:30:00   POSICAO FECHADA | ticket 162 | motivo: horario de encerramento
+2023.05.24 17:30:00   POSICAO FECHADA | ticket 186 | motivo: horario de encerramento
+2023.05.29 09:00:00   [CICLO 6] 2023.05.29 | 1239 candidatos em 90 pregoes (0 descartados) | y=1 em 14.4% | treino em 1651 ms
+2023.05.29 09:00:00   [CICLO 6] validacao sem filtro: 87 operacoes, fator de lucro 0.74, liquido R$ -1559
+2023.05.29 09:00:00   [CICLO 6] NENHUMA das combinacoes cumpriu 20 operacoes e fator de lucro 1.05: o robo nao opera ate o proximo treino
+2023.05.29 09:00:00   [CICLO 6] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.530
+2023.06.27 09:00:00   [CICLO 7] 2023.06.27 | 1264 candidatos em 90 pregoes (0 descartados) | y=1 em 12.5% | treino em 2686 ms
+2023.06.27 09:00:00   [CICLO 7] validacao sem filtro: 94 operacoes, fator de lucro 0.84, liquido R$ -845
+2023.06.27 09:00:00   [CICLO 7] ESCOLHIDO p* 0.475, fracao 0.20, 8 variaveis | validacao: 37 operacoes, fator de lucro 1.54, liquido R$ 707, rebaixamento R$ 373, recuperacao 1.90, AUC 0.616
+2023.06.27 09:00:00   [CICLO 7] variaveis que mais pesaram na validacao: minutos_abertura (0.040), percentil_atr (0.024), retorno_4 (0.022)
+2023.06.30 17:30:00   POSICAO FECHADA | ticket 198 | motivo: horario de encerramento
+2023.07.21 17:30:00   POSICAO FECHADA | ticket 224 | motivo: horario de encerramento
+2023.07.25 09:00:00   [CICLO 8] 2023.07.25 | 1282 candidatos em 90 pregoes (0 descartados) | y=1 em 12.7% | treino em 2679 ms
+2023.07.25 09:00:00   [CICLO 8] validacao sem filtro: 87 operacoes, fator de lucro 2.01, liquido R$ 3485
+2023.07.25 09:00:00   [CICLO 8] ESCOLHIDO p* 0.400, fracao 0.35, 4 variaveis | validacao: 34 operacoes, fator de lucro 2.75, liquido R$ 2143, rebaixamento R$ 356, recuperacao 6.01, AUC 0.734
+2023.07.25 09:00:00   [CICLO 8] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.734
+2023.07.25 09:00:00   [CICLO 8] variaveis que mais pesaram na validacao: candidatos_no_dia (0.100), amplitude_dia (0.071), dia_semana (0.044)
+2023.08.01 17:30:00   POSICAO FECHADA | ticket 236 | motivo: horario de encerramento
+2023.08.10 17:30:00   POSICAO FECHADA | ticket 254 | motivo: horario de encerramento
+2023.08.11 17:30:00   POSICAO FECHADA | ticket 256 | motivo: horario de encerramento
+2023.08.15 10:35:40   TRAVA DIARIA | perda maxima atingida: R$ -338.40 (limite R$ -329.57, 1.50% do capital)
+2023.08.15 10:35:40   POSICAO FECHADA | ticket 262 | motivo: perda maxima diaria
+2023.08.17 17:30:00   POSICAO FECHADA | ticket 266 | motivo: horario de encerramento
+2023.08.22 09:00:00   [CICLO 9] 2023.08.22 | 1294 candidatos em 90 pregoes (0 descartados) | y=1 em 11.1% | treino em 2294 ms
+2023.08.22 09:00:00   [CICLO 9] validacao sem filtro: 76 operacoes, fator de lucro 1.50, liquido R$ 1927
+2023.08.22 09:00:00   [CICLO 9] ESCOLHIDO p* 0.400, fracao 0.20, 4 variaveis | validacao: 39 operacoes, fator de lucro 1.72, liquido R$ 1295, rebaixamento R$ 738, recuperacao 1.75, AUC 0.639
+2023.08.22 09:00:00   [CICLO 9] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.633
+2023.08.22 09:00:00   [CICLO 9] variaveis que mais pesaram na validacao: percentil_atr (0.029), retorno_16 (0.022), volume_relativo (0.016)
+2023.08.30 17:30:00   POSICAO FECHADA | ticket 296 | motivo: horario de encerramento
+2023.09.08 17:30:00   POSICAO FECHADA | ticket 312 | motivo: horario de encerramento
+2023.09.15 17:30:00   POSICAO FECHADA | ticket 328 | motivo: horario de encerramento
+2023.09.20 09:00:00   [CICLO 10] 2023.09.20 | 1304 candidatos em 90 pregoes (0 descartados) | y=1 em 10.5% | treino em 2387 ms
+2023.09.20 09:00:00   [CICLO 10] validacao sem filtro: 76 operacoes, fator de lucro 1.18, liquido R$ 711
+2023.09.20 09:00:00   [CICLO 10] ESCOLHIDO p* 0.500, fracao 0.20, 4 variaveis | validacao: 32 operacoes, fator de lucro 2.23, liquido R$ 1374, rebaixamento R$ 287, recuperacao 4.78, AUC 0.664
+2023.09.20 09:00:00   [CICLO 10] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.614
+2023.09.20 09:00:00   [CICLO 10] variaveis que mais pesaram na validacao: candidatos_no_dia (0.112), minutos_abertura (0.026), posicao_no_dia (0.017)
+2023.09.22 17:30:00   POSICAO FECHADA | ticket 338 | motivo: horario de encerramento
+2023.10.19 09:00:00   [CICLO 11] 2023.10.19 | 1302 candidatos em 90 pregoes (0 descartados) | y=1 em 12.4% | treino em 3016 ms
+2023.10.19 09:00:00   [CICLO 11] validacao sem filtro: 76 operacoes, fator de lucro 1.30, liquido R$ 1017
+2023.10.19 09:00:00   [CICLO 11] ESCOLHIDO p* 0.600, fracao 0.35, 8 variaveis | validacao: 20 operacoes, fator de lucro 1.88, liquido R$ 594, rebaixamento R$ 235, recuperacao 2.53, AUC 0.698
+2023.10.19 09:00:00   [CICLO 11] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.761
+2023.10.19 09:00:00   [CICLO 11] variaveis que mais pesaram na validacao: candidatos_no_dia (0.084), minutos_abertura (0.021), distancia_vwap (0.015)
+2023.11.20 09:00:00   [CICLO 12] 2023.11.20 | 1325 candidatos em 90 pregoes (0 descartados) | y=1 em 13.7% | treino em 2602 ms
+2023.11.20 09:00:00   [CICLO 12] validacao sem filtro: 97 operacoes, fator de lucro 1.13, liquido R$ 634
+2023.11.20 09:00:00   [CICLO 12] ESCOLHIDO p* 0.625, fracao 0.20, 8 variaveis | validacao: 24 operacoes, fator de lucro 2.15, liquido R$ 1031, rebaixamento R$ 372, recuperacao 2.77, AUC 0.737
+2023.11.20 09:00:00   [CICLO 12] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.648
+2023.11.20 09:00:00   [CICLO 12] variaveis que mais pesaram na validacao: candidatos_no_dia (0.066), minutos_abertura (0.027), posicao_no_dia (0.015)
+2023.12.18 09:02:00   [CICLO 13] 2023.12.18 | 1324 candidatos em 90 pregoes (0 descartados) | y=1 em 12.0% | treino em 2331 ms
+2023.12.18 09:02:00   [CICLO 13] validacao sem filtro: 95 operacoes, fator de lucro 1.23, liquido R$ 809
+2023.12.18 09:02:00   [CICLO 13] ESCOLHIDO p* 0.450, fracao 0.20, 4 variaveis | validacao: 62 operacoes, fator de lucro 1.37, liquido R$ 765, rebaixamento R$ 526, recuperacao 1.45, AUC 0.596
+2023.12.18 09:02:00   [CICLO 13] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.589
+2023.12.18 09:02:00   [CICLO 13] variaveis que mais pesaram na validacao: candidatos_no_dia (0.045), minutos_abertura (0.016), retorno_1 (0.016)
+2023.12.21 17:30:00   POSICAO FECHADA | ticket 436 | motivo: horario de encerramento
+2024.01.16 17:30:00   POSICAO FECHADA | ticket 472 | motivo: horario de encerramento
+2024.01.17 17:30:00   POSICAO FECHADA | ticket 476 | motivo: horario de encerramento
+2024.01.18 09:00:00   [CICLO 14] 2024.01.18 | 1321 candidatos em 90 pregoes (0 descartados) | y=1 em 11.2% | treino em 3259 ms
+2024.01.18 09:00:00   [CICLO 14] validacao sem filtro: 90 operacoes, fator de lucro 1.01, liquido R$ 43
+2024.01.18 09:00:00   [CICLO 14] ESCOLHIDO p* 0.400, fracao 0.35, 8 variaveis | validacao: 31 operacoes, fator de lucro 1.77, liquido R$ 805, rebaixamento R$ 322, recuperacao 2.50, AUC 0.708
+2024.01.18 09:00:00   [CICLO 14] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.745
+2024.01.18 09:00:00   [CICLO 14] variaveis que mais pesaram na validacao: candidatos_no_dia (0.065), gap_abertura (0.050), distancia_vwap (0.039)
+2024.02.05 17:30:00   POSICAO FECHADA | ticket 510 | motivo: horario de encerramento
+2024.02.09 17:30:00   POSICAO FECHADA | ticket 520 | motivo: horario de encerramento
+2024.02.19 09:00:00   [CICLO 15] 2024.02.19 | 1346 candidatos em 90 pregoes (0 descartados) | y=1 em 11.1% | treino em 2747 ms
+2024.02.19 09:00:00   [CICLO 15] validacao sem filtro: 80 operacoes, fator de lucro 1.49, liquido R$ 1699
+2024.02.19 09:00:00   [CICLO 15] ESCOLHIDO p* 0.450, fracao 0.35, 4 variaveis | validacao: 22 operacoes, fator de lucro 2.98, liquido R$ 1358, rebaixamento R$ 307, recuperacao 4.43, AUC 0.789
+2024.02.19 09:00:00   [CICLO 15] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.795
+2024.02.19 09:00:00   [CICLO 15] variaveis que mais pesaram na validacao: gap_abertura (0.056), candidatos_no_dia (0.037), minutos_abertura (0.025)
+2024.02.22 17:30:00   POSICAO FECHADA | ticket 530 | motivo: horario de encerramento
+2024.03.07 17:30:00   POSICAO FECHADA | ticket 552 | motivo: horario de encerramento
+2024.03.13 17:30:00   POSICAO FECHADA | ticket 560 | motivo: horario de encerramento
+2024.03.18 09:00:00   [CICLO 16] 2024.03.18 | 1335 candidatos em 90 pregoes (0 descartados) | y=1 em 9.6% | treino em 3004 ms
+2024.03.18 09:00:00   [CICLO 16] validacao sem filtro: 83 operacoes, fator de lucro 0.97, liquido R$ -127
+2024.03.18 09:00:00   [CICLO 16] ESCOLHIDO p* 0.500, fracao 0.35, 8 variaveis | validacao: 21 operacoes, fator de lucro 1.28, liquido R$ 228, rebaixamento R$ 331, recuperacao 0.69, AUC 0.710
+2024.03.18 09:00:00   [CICLO 16] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.562
+2024.03.18 09:00:00   [CICLO 16] variaveis que mais pesaram na validacao: minutos_abertura (0.088), candidatos_no_dia (0.017), atr_sobre_preco (0.016)
+2024.04.16 09:00:00   [CICLO 17] 2024.04.16 | 1356 candidatos em 90 pregoes (0 descartados) | y=1 em 11.3% | treino em 2526 ms
+2024.04.16 09:00:00   [CICLO 17] validacao sem filtro: 88 operacoes, fator de lucro 1.03, liquido R$ 117
+2024.04.16 09:00:00   [CICLO 17] ESCOLHIDO p* 0.550, fracao 0.20, 4 variaveis | validacao: 27 operacoes, fator de lucro 2.10, liquido R$ 653, rebaixamento R$ 224, recuperacao 2.92, AUC 0.601
+2024.04.16 09:00:00   [CICLO 17] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.621
+2024.04.16 09:00:00   [CICLO 17] variaveis que mais pesaram na validacao: retorno_4 (0.008), gap_abertura (0.007), minutos_abertura (0.006)
+2024.04.29 17:30:00   POSICAO FECHADA | ticket 604 | motivo: horario de encerramento
+2024.05.14 17:30:00   POSICAO FECHADA | ticket 622 | motivo: horario de encerramento
+2024.05.15 09:00:00   [CICLO 18] 2024.05.15 | 1348 candidatos em 90 pregoes (0 descartados) | y=1 em 9.9% | treino em 2570 ms
+2024.05.15 09:00:00   [CICLO 18] validacao sem filtro: 88 operacoes, fator de lucro 1.13, liquido R$ 448
+2024.05.15 09:00:00   [CICLO 18] ESCOLHIDO p* 0.400, fracao 0.20, 4 variaveis | validacao: 45 operacoes, fator de lucro 2.13, liquido R$ 1448, rebaixamento R$ 317, recuperacao 4.56, AUC 0.661
+2024.05.15 09:00:00   [CICLO 18] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.857
+2024.05.15 09:00:00   [CICLO 18] variaveis que mais pesaram na validacao: adx (0.040), minutos_abertura (0.030), candidatos_no_dia (0.012)
+2024.05.17 17:30:00   POSICAO FECHADA | ticket 632 | motivo: horario de encerramento
+2024.05.20 17:30:00   POSICAO FECHADA | ticket 634 | motivo: horario de encerramento
+2024.05.21 17:30:00   POSICAO FECHADA | ticket 640 | motivo: horario de encerramento
+2024.05.23 17:30:00   POSICAO FECHADA | ticket 644 | motivo: horario de encerramento
+2024.05.31 17:30:00   POSICAO FECHADA | ticket 658 | motivo: horario de encerramento
+2024.06.04 17:30:00   POSICAO FECHADA | ticket 668 | motivo: horario de encerramento
+2024.06.05 17:30:00   POSICAO FECHADA | ticket 674 | motivo: horario de encerramento
+2024.06.11 17:30:00   POSICAO FECHADA | ticket 684 | motivo: horario de encerramento
+2024.06.13 09:00:00   [CICLO 19] 2024.06.13 | 1342 candidatos em 90 pregoes (0 descartados) | y=1 em 9.7% | treino em 2694 ms
+2024.06.13 09:00:00   [CICLO 19] validacao sem filtro: 82 operacoes, fator de lucro 1.04, liquido R$ 114
+2024.06.13 09:00:00   [CICLO 19] ESCOLHIDO p* 0.525, fracao 0.20, 4 variaveis | validacao: 26 operacoes, fator de lucro 1.49, liquido R$ 365, rebaixamento R$ 210, recuperacao 1.74, AUC 0.664
+2024.06.13 09:00:00   [CICLO 19] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.629
+2024.06.13 09:00:00   [CICLO 19] variaveis que mais pesaram na validacao: minutos_abertura (0.051), atr_sobre_preco (0.031), gap_abertura (0.018)
+2024.06.21 17:30:00   POSICAO FECHADA | ticket 696 | motivo: horario de encerramento
+2024.06.26 17:30:00   POSICAO FECHADA | ticket 700 | motivo: horario de encerramento
+2024.06.27 17:30:00   POSICAO FECHADA | ticket 704 | motivo: horario de encerramento
+2024.07.11 09:00:00   [CICLO 20] 2024.07.11 | 1280 candidatos em 90 pregoes (0 descartados) | y=1 em 9.5% | treino em 3340 ms
+2024.07.11 09:00:00   [CICLO 20] validacao sem filtro: 82 operacoes, fator de lucro 0.61, liquido R$ -1748
+2024.07.11 09:00:00   [CICLO 20] ESCOLHIDO p* 0.425, fracao 0.35, 8 variaveis | validacao: 22 operacoes, fator de lucro 1.14, liquido R$ 145, rebaixamento R$ 438, recuperacao 0.33, AUC 0.761
+2024.07.11 09:00:00   [CICLO 20] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.817
+2024.07.11 09:00:00   [CICLO 20] variaveis que mais pesaram na validacao: minutos_abertura (0.115), atr_sobre_preco (0.059), dia_semana (0.052)
+2024.07.11 17:30:00   POSICAO FECHADA | ticket 720 | motivo: horario de encerramento
+2024.07.17 17:30:00   POSICAO FECHADA | ticket 724 | motivo: horario de encerramento
+2024.07.24 17:30:00   POSICAO FECHADA | ticket 730 | motivo: horario de encerramento
+2024.08.08 09:00:00   [CICLO 21] 2024.08.08 | 1264 candidatos em 90 pregoes (0 descartados) | y=1 em 10.9% | treino em 2500 ms
+2024.08.08 09:00:00   [CICLO 21] validacao sem filtro: 72 operacoes, fator de lucro 1.15, liquido R$ 435
+2024.08.08 09:00:00   [CICLO 21] ESCOLHIDO p* 0.475, fracao 0.35, 4 variaveis | validacao: 24 operacoes, fator de lucro 1.17, liquido R$ 157, rebaixamento R$ 307, recuperacao 0.51, AUC 0.697
+2024.08.08 09:00:00   [CICLO 21] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.625
+2024.08.08 09:00:00   [CICLO 21] variaveis que mais pesaram na validacao: gap_abertura (0.037), minutos_abertura (0.033), candidatos_no_dia (0.026)
+2024.08.15 17:30:00   POSICAO FECHADA | ticket 748 | motivo: horario de encerramento
+2024.09.05 09:00:00   [CICLO 22] 2024.09.05 | 1269 candidatos em 90 pregoes (0 descartados) | y=1 em 13.2% | treino em 2168 ms
+2024.09.05 09:00:00   [CICLO 22] validacao sem filtro: 82 operacoes, fator de lucro 1.73, liquido R$ 1968
+2024.09.05 09:00:00   [CICLO 22] ESCOLHIDO p* 0.475, fracao 0.20, 4 variaveis | validacao: 21 operacoes, fator de lucro 2.60, liquido R$ 593, rebaixamento R$ 167, recuperacao 3.56, AUC 0.565
+2024.09.05 09:00:00   [CICLO 22] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.679
+2024.09.05 09:00:00   [CICLO 22] variaveis que mais pesaram na validacao: minutos_abertura (0.058), atr_sobre_preco (0.037), candidatos_no_dia (0.034)
+2024.10.03 09:00:00   [CICLO 23] 2024.10.03 | 1280 candidatos em 90 pregoes (0 descartados) | y=1 em 13.4% | treino em 2131 ms
+2024.10.03 09:00:00   [CICLO 23] validacao sem filtro: 95 operacoes, fator de lucro 0.96, liquido R$ -195
+2024.10.03 09:00:00   [CICLO 23] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 41 operacoes, fator de lucro 1.62, liquido R$ 968, rebaixamento R$ 333, recuperacao 2.90, AUC 0.748
+2024.10.03 09:00:00   [CICLO 23] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.755
+2024.10.03 09:00:00   [CICLO 23] variaveis que mais pesaram na validacao: minutos_abertura (0.061), amplitude_dia (0.016), candidatos_no_dia (0.012)
+2024.10.04 17:30:00   POSICAO FECHADA | ticket 824 | motivo: horario de encerramento
+2024.10.31 09:00:00   [CICLO 24] 2024.10.31 | 1277 candidatos em 90 pregoes (0 descartados) | y=1 em 12.1% | treino em 2446 ms
+2024.10.31 09:00:00   [CICLO 24] validacao sem filtro: 85 operacoes, fator de lucro 0.65, liquido R$ -1584
+2024.10.31 09:00:00   [CICLO 24] ESCOLHIDO p* 0.500, fracao 0.20, 8 variaveis | validacao: 21 operacoes, fator de lucro 1.17, liquido R$ 148, rebaixamento R$ 382, recuperacao 0.39, AUC 0.788
+2024.10.31 09:00:00   [CICLO 24] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.873
+2024.10.31 09:00:00   [CICLO 24] variaveis que mais pesaram na validacao: minutos_abertura (0.109), candidatos_no_dia (0.054), dia_semana (0.032)
+2024.11.22 17:30:00   POSICAO FECHADA | ticket 892 | motivo: horario de encerramento
+2024.12.02 09:00:00   [CICLO 25] 2024.12.02 | 1319 candidatos em 90 pregoes (0 descartados) | y=1 em 13.1% | treino em 2268 ms
+2024.12.02 09:00:00   [CICLO 25] validacao sem filtro: 84 operacoes, fator de lucro 0.72, liquido R$ -1339
+2024.12.02 09:00:00   [CICLO 25] ESCOLHIDO p* 0.475, fracao 0.20, 4 variaveis | validacao: 29 operacoes, fator de lucro 1.24, liquido R$ 311, rebaixamento R$ 468, recuperacao 0.67, AUC 0.664
+2024.12.02 09:00:00   [CICLO 25] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.671
+2024.12.02 09:00:00   [CICLO 25] variaveis que mais pesaram na validacao: dia_semana (0.030), posicao_no_dia (0.025), adx (0.011)
+2025.01.03 09:00:00   [CICLO 26] 2025.01.03 | 1283 candidatos em 90 pregoes (0 descartados) | y=1 em 12.0% | treino em 2463 ms
+2025.01.03 09:00:00   [CICLO 26] validacao sem filtro: 78 operacoes, fator de lucro 1.13, liquido R$ 502
+2025.01.03 09:00:00   [CICLO 26] ESCOLHIDO p* 0.475, fracao 0.35, 4 variaveis | validacao: 22 operacoes, fator de lucro 2.24, liquido R$ 1050, rebaixamento R$ 243, recuperacao 4.32, AUC 0.718
+2025.01.03 09:00:00   [CICLO 26] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.700
+2025.01.03 09:00:00   [CICLO 26] variaveis que mais pesaram na validacao: minutos_abertura (0.100), sentido (0.021), volume_relativo (0.019)
+2025.01.08 17:30:00   POSICAO FECHADA | ticket 944 | motivo: horario de encerramento
+2025.01.17 17:30:00   POSICAO FECHADA | ticket 950 | motivo: horario de encerramento
+2025.01.31 09:00:00   [CICLO 27] 2025.01.31 | 1306 candidatos em 90 pregoes (0 descartados) | y=1 em 12.0% | treino em 2365 ms
+2025.01.31 09:00:00   [CICLO 27] validacao sem filtro: 79 operacoes, fator de lucro 1.47, liquido R$ 1557
+2025.01.31 09:00:00   [CICLO 27] ESCOLHIDO p* 0.400, fracao 0.20, 8 variaveis | validacao: 39 operacoes, fator de lucro 1.23, liquido R$ 409, rebaixamento R$ 566, recuperacao 0.72, AUC 0.546
+2025.01.31 09:00:00   [CICLO 27] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.636
+2025.01.31 09:00:00   [CICLO 27] variaveis que mais pesaram na validacao: minutos_abertura (0.113), candidatos_no_dia (0.026), percentil_atr (0.018)
+2025.02.07 17:30:00   POSICAO FECHADA | ticket 980 | motivo: horario de encerramento
+2025.02.12 17:30:00   POSICAO FECHADA | ticket 994 | motivo: horario de encerramento
+2025.02.17 17:30:00   POSICAO FECHADA | ticket 1006 | motivo: horario de encerramento
+2025.02.21 17:30:00   POSICAO FECHADA | ticket 1012 | motivo: horario de encerramento
+2025.02.24 17:30:00   POSICAO FECHADA | ticket 1018 | motivo: horario de encerramento
+2025.02.26 17:30:00   POSICAO FECHADA | ticket 1024 | motivo: horario de encerramento
+2025.02.28 09:00:00   [CICLO 28] 2025.02.28 | 1276 candidatos em 90 pregoes (0 descartados) | y=1 em 15.0% | treino em 2124 ms
+2025.02.28 09:00:00   [CICLO 28] validacao sem filtro: 78 operacoes, fator de lucro 1.44, liquido R$ 1446
+2025.02.28 09:00:00   [CICLO 28] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 36 operacoes, fator de lucro 1.54, liquido R$ 770, rebaixamento R$ 592, recuperacao 1.30, AUC 0.659
+2025.02.28 09:00:00   [CICLO 28] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.597
+2025.02.28 09:00:00   [CICLO 28] variaveis que mais pesaram na validacao: gap_abertura (0.061), adx (0.036), posicao_no_dia (0.013)
+2025.02.28 17:30:00   POSICAO FECHADA | ticket 1034 | motivo: horario de encerramento
+2025.03.07 17:30:00   POSICAO FECHADA | ticket 1040 | motivo: horario de encerramento
+2025.03.13 17:30:00   POSICAO FECHADA | ticket 1048 | motivo: horario de encerramento
+2025.03.17 17:30:00   POSICAO FECHADA | ticket 1056 | motivo: horario de encerramento
+2025.03.24 17:30:00   POSICAO FECHADA | ticket 1068 | motivo: horario de encerramento
+2025.04.01 09:00:00   [CICLO 29] 2025.04.01 | 1276 candidatos em 90 pregoes (0 descartados) | y=1 em 16.7% | treino em 2262 ms
+2025.04.01 09:00:00   [CICLO 29] validacao sem filtro: 81 operacoes, fator de lucro 1.49, liquido R$ 1642
+2025.04.01 09:00:00   [CICLO 29] ESCOLHIDO p* 0.500, fracao 0.20, 8 variaveis | validacao: 36 operacoes, fator de lucro 2.02, liquido R$ 1556, rebaixamento R$ 260, recuperacao 5.99, AUC 0.620
+2025.04.01 09:00:00   [CICLO 29] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.528
+2025.04.01 09:00:00   [CICLO 29] variaveis que mais pesaram na validacao: minutos_abertura (0.103), gap_abertura (0.029), retorno_4 (0.010)
+2025.04.03 12:00:40   TRAVA DIARIA | perda maxima atingida: R$ -379.00 (limite R$ -378.01, 1.50% do capital)
+2025.04.03 12:00:40   POSICAO FECHADA | ticket 1092 | motivo: perda maxima diaria
+2025.04.04 17:30:00   POSICAO FECHADA | ticket 1094 | motivo: horario de encerramento
+2025.05.02 09:00:00   [CICLO 30] 2025.05.02 | 1258 candidatos em 90 pregoes (0 descartados) | y=1 em 14.3% | treino em 1802 ms
+2025.05.02 09:00:00   [CICLO 30] validacao sem filtro: 89 operacoes, fator de lucro 0.56, liquido R$ -2673
+2025.05.02 09:00:00   [CICLO 30] NENHUMA das combinacoes cumpriu 20 operacoes e fator de lucro 1.05: o robo nao opera ate o proximo treino
+2025.05.02 09:00:00   [CICLO 30] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.527
+2025.05.30 09:00:00   [CICLO 31] 2025.05.30 | 1245 candidatos em 90 pregoes (0 descartados) | y=1 em 13.7% | treino em 1831 ms
+2025.05.30 09:00:00   [CICLO 31] validacao sem filtro: 88 operacoes, fator de lucro 0.84, liquido R$ -694
+2025.05.30 09:00:00   [CICLO 31] NENHUMA das combinacoes cumpriu 20 operacoes e fator de lucro 1.05: o robo nao opera ate o proximo treino
+2025.06.30 09:00:00   [CICLO 32] 2025.06.30 | 1278 candidatos em 90 pregoes (0 descartados) | y=1 em 13.1% | treino em 2352 ms
+2025.06.30 09:00:00   [CICLO 32] validacao sem filtro: 85 operacoes, fator de lucro 0.71, liquido R$ -1426
+2025.06.30 09:00:00   [CICLO 32] ESCOLHIDO p* 0.525, fracao 0.20, 8 variaveis | validacao: 22 operacoes, fator de lucro 1.33, liquido R$ 336, rebaixamento R$ 398, recuperacao 0.84, AUC 0.700
+2025.06.30 09:00:00   [CICLO 32] variaveis que mais pesaram na validacao: minutos_abertura (0.144), retorno_16 (0.066), retorno_4 (0.058)
+2025.07.03 17:30:00   POSICAO FECHADA | ticket 1142 | motivo: horario de encerramento
+2025.07.07 17:30:00   POSICAO FECHADA | ticket 1150 | motivo: horario de encerramento
+2025.07.28 09:00:00   [CICLO 33] 2025.07.28 | 1275 candidatos em 90 pregoes (0 descartados) | y=1 em 10.4% | treino em 2527 ms
+2025.07.28 09:00:00   [CICLO 33] validacao sem filtro: 70 operacoes, fator de lucro 1.04, liquido R$ 122
+2025.07.28 09:00:00   [CICLO 33] ESCOLHIDO p* 0.400, fracao 0.20, 8 variaveis | validacao: 36 operacoes, fator de lucro 1.13, liquido R$ 190, rebaixamento R$ 524, recuperacao 0.36, AUC 0.686
+2025.07.28 09:00:00   [CICLO 33] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.620
+2025.07.28 09:00:00   [CICLO 33] variaveis que mais pesaram na validacao: minutos_abertura (0.106), atr_sobre_preco (0.037), amplitude_dia (0.022)
+2025.07.29 17:30:00   POSICAO FECHADA | ticket 1184 | motivo: horario de encerramento
+2025.08.07 17:30:00   POSICAO FECHADA | ticket 1206 | motivo: horario de encerramento
+2025.08.12 17:30:00   POSICAO FECHADA | ticket 1212 | motivo: horario de encerramento
+2025.08.13 17:30:00   POSICAO FECHADA | ticket 1214 | motivo: horario de encerramento
+2025.08.19 17:30:00   POSICAO FECHADA | ticket 1230 | motivo: horario de encerramento
+2025.08.22 17:30:00   POSICAO FECHADA | ticket 1240 | motivo: horario de encerramento
+2025.08.25 09:02:00   [CICLO 34] 2025.08.25 | 1275 candidatos em 90 pregoes (0 descartados) | y=1 em 11.1% | treino em 2268 ms
+2025.08.25 09:02:00   [CICLO 34] validacao sem filtro: 84 operacoes, fator de lucro 0.93, liquido R$ -285
+2025.08.25 09:02:00   [CICLO 34] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 42 operacoes, fator de lucro 1.82, liquido R$ 1224, rebaixamento R$ 291, recuperacao 4.21, AUC 0.765
+2025.08.25 09:02:00   [CICLO 34] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.807
+2025.08.25 09:02:00   [CICLO 34] variaveis que mais pesaram na validacao: minutos_abertura (0.144), adx (0.013), gap_abertura (0.009)
+2025.08.25 17:30:00   POSICAO FECHADA | ticket 1244 | motivo: horario de encerramento
+2025.09.08 17:30:00   POSICAO FECHADA | ticket 1268 | motivo: horario de encerramento
+2025.09.22 09:00:00   [CICLO 35] 2025.09.22 | 1317 candidatos em 90 pregoes (0 descartados) | y=1 em 12.1% | treino em 2508 ms
+2025.09.22 09:00:00   [CICLO 35] validacao sem filtro: 90 operacoes, fator de lucro 1.40, liquido R$ 1357
+2025.09.22 09:00:00   [CICLO 35] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 35 operacoes, fator de lucro 1.57, liquido R$ 813, rebaixamento R$ 291, recuperacao 2.79, AUC 0.575
+2025.09.22 09:00:00   [CICLO 35] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.511
+2025.09.22 09:00:00   [CICLO 35] variaveis que mais pesaram na validacao: minutos_abertura (0.081), gap_abertura (0.046), atr_sobre_preco (0.021)
+2025.09.25 17:30:00   POSICAO FECHADA | ticket 1302 | motivo: horario de encerramento
+2025.09.26 17:30:00   POSICAO FECHADA | ticket 1308 | motivo: horario de encerramento
+2025.09.30 17:30:00   POSICAO FECHADA | ticket 1320 | motivo: horario de encerramento
+2025.10.06 17:30:00   POSICAO FECHADA | ticket 1338 | motivo: horario de encerramento
+2025.10.07 17:30:00   POSICAO FECHADA | ticket 1344 | motivo: horario de encerramento
+2025.10.13 17:30:00   POSICAO FECHADA | ticket 1360 | motivo: horario de encerramento
+2025.10.20 09:00:00   [CICLO 36] 2025.10.20 | 1287 candidatos em 90 pregoes (0 descartados) | y=1 em 12.2% | treino em 2944 ms
+2025.10.20 09:00:00   [CICLO 36] validacao sem filtro: 95 operacoes, fator de lucro 0.64, liquido R$ -1685
+2025.10.20 09:00:00   [CICLO 36] ESCOLHIDO p* 0.475, fracao 0.35, 8 variaveis | validacao: 39 operacoes, fator de lucro 1.07, liquido R$ 136, rebaixamento R$ 445, recuperacao 0.30, AUC 0.782
+2025.10.20 09:00:00   [CICLO 36] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.779
+2025.10.20 09:00:00   [CICLO 36] variaveis que mais pesaram na validacao: minutos_abertura (0.125), gap_abertura (0.090), dia_semana (0.042)
+2025.11.05 17:30:00   POSICAO FECHADA | ticket 1388 | motivo: horario de encerramento
+2025.11.17 09:03:00   [CICLO 37] 2025.11.17 | 1295 candidatos em 90 pregoes (0 descartados) | y=1 em 10.3% | treino em 3754 ms
+2025.11.17 09:03:00   [CICLO 37] validacao sem filtro: 94 operacoes, fator de lucro 0.79, liquido R$ -875
+2025.11.17 09:03:00   [CICLO 37] ESCOLHIDO p* 0.450, fracao 0.50, 8 variaveis | validacao: 22 operacoes, fator de lucro 4.20, liquido R$ 1040, rebaixamento R$ 101, recuperacao 10.28, AUC 0.772
+2025.11.17 09:03:00   [CICLO 37] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.806
+2025.11.17 09:03:00   [CICLO 37] variaveis que mais pesaram na validacao: minutos_abertura (0.124), dia_semana (0.033), gap_abertura (0.020)
+2025.11.25 17:30:00   POSICAO FECHADA | ticket 1396 | motivo: horario de encerramento
+2025.12.16 09:03:00   [CICLO 38] 2025.12.16 | 1328 candidatos em 90 pregoes (0 descartados) | y=1 em 10.5% | treino em 3113 ms
+2025.12.16 09:03:00   [CICLO 38] validacao sem filtro: 86 operacoes, fator de lucro 1.01, liquido R$ 26
+2025.12.16 09:03:00   [CICLO 38] ESCOLHIDO p* 0.425, fracao 0.35, 8 variaveis | validacao: 24 operacoes, fator de lucro 2.73, liquido R$ 1314, rebaixamento R$ 189, recuperacao 6.93, AUC 0.740
+2025.12.16 09:03:00   [CICLO 38] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.653
+2025.12.16 09:03:00   [CICLO 38] variaveis que mais pesaram na validacao: minutos_abertura (0.111), dia_semana (0.027), percentil_atr (0.018)
+2026.01.02 17:30:00   POSICAO FECHADA | ticket 1424 | motivo: horario de encerramento
+2026.01.15 17:30:00   POSICAO FECHADA | ticket 1450 | motivo: horario de encerramento
+2026.01.19 09:00:00   [CICLO 39] 2026.01.19 | 1308 candidatos em 90 pregoes (0 descartados) | y=1 em 8.5% | treino em 2716 ms
+2026.01.19 09:00:00   [CICLO 39] validacao sem filtro: 86 operacoes, fator de lucro 1.18, liquido R$ 708
+2026.01.19 09:00:00   [CICLO 39] ESCOLHIDO p* 0.525, fracao 0.20, 8 variaveis | validacao: 26 operacoes, fator de lucro 2.49, liquido R$ 1021, rebaixamento R$ 157, recuperacao 6.51, AUC 0.796
+2026.01.19 09:00:00   [CICLO 39] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.757
+2026.01.19 09:00:00   [CICLO 39] variaveis que mais pesaram na validacao: minutos_abertura (0.191), atr_sobre_preco (0.025), amplitude_dia (0.015)
+2026.02.18 13:00:00   [CICLO 40] 2026.02.18 | 1337 candidatos em 90 pregoes (0 descartados) | y=1 em 12.0% | treino em 2390 ms
+2026.02.18 13:00:00   [CICLO 40] validacao sem filtro: 91 operacoes, fator de lucro 1.33, liquido R$ 1880
+2026.02.18 13:00:00   [CICLO 40] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 26 operacoes, fator de lucro 1.50, liquido R$ 608, rebaixamento R$ 441, recuperacao 1.38, AUC 0.632
+2026.02.18 13:00:00   [CICLO 40] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.624
+2026.02.18 13:00:00   [CICLO 40] variaveis que mais pesaram na validacao: minutos_abertura (0.037), retorno_4 (0.030), retorno_16 (0.018)
+2026.02.19 17:30:00   POSICAO FECHADA | ticket 1474 | motivo: horario de encerramento
+2026.02.20 17:30:00   POSICAO FECHADA | ticket 1478 | motivo: horario de encerramento
+2026.02.27 17:30:00   POSICAO FECHADA | ticket 1496 | motivo: horario de encerramento
+2026.03.04 17:30:00   POSICAO FECHADA | ticket 1504 | motivo: horario de encerramento
+2026.03.12 17:30:00   POSICAO FECHADA | ticket 1524 | motivo: horario de encerramento
+2026.03.17 12:15:59   TRAVA DIARIA | perda maxima atingida: R$ -417.40 (limite R$ -413.48, 1.50% do capital)
+2026.03.18 09:02:00   [CICLO 41] 2026.03.18 | 1350 candidatos em 90 pregoes (0 descartados) | y=1 em 13.3% | treino em 2468 ms
+2026.03.18 09:02:00   [CICLO 41] validacao sem filtro: 83 operacoes, fator de lucro 1.00, liquido R$ 31
+2026.03.18 09:02:00   [CICLO 41] ESCOLHIDO p* 0.500, fracao 0.20, 8 variaveis | validacao: 24 operacoes, fator de lucro 2.20, liquido R$ 1540, rebaixamento R$ 444, recuperacao 3.47, AUC 0.730
+2026.03.18 09:02:00   [CICLO 41] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.726
+2026.03.18 09:02:00   [CICLO 41] variaveis que mais pesaram na validacao: minutos_abertura (0.116), retorno_4 (0.064), inclinacao_adx (0.022)
+2026.03.25 17:30:00   POSICAO FECHADA | ticket 1546 | motivo: horario de encerramento
+2026.03.31 17:30:00   POSICAO FECHADA | ticket 1552 | motivo: horario de encerramento
+2026.04.07 11:28:20   TRAVA DIARIA | perda maxima atingida: R$ -421.80 (limite R$ -411.80, 1.50% do capital)
+2026.04.07 11:28:20   POSICAO FECHADA | ticket 1562 | motivo: perda maxima diaria
+2026.04.15 17:30:00   POSICAO FECHADA | ticket 1574 | motivo: horario de encerramento
+2026.04.16 09:03:00   [CICLO 42] 2026.04.16 | 1352 candidatos em 90 pregoes (0 descartados) | y=1 em 12.8% | treino em 1847 ms
+2026.04.16 09:03:00   [CICLO 42] validacao sem filtro: 81 operacoes, fator de lucro 0.78, liquido R$ -1996
+2026.04.16 09:03:00   [CICLO 42] NENHUMA das combinacoes cumpriu 20 operacoes e fator de lucro 1.05: o robo nao opera ate o proximo treino
+2026.04.16 09:03:00   [CICLO 42] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.657
+2026.05.18 09:00:00   [CICLO 43] 2026.05.18 | 1336 candidatos em 90 pregoes (0 descartados) | y=1 em 13.8% | treino em 2493 ms
+2026.05.18 09:00:00   [CICLO 43] validacao sem filtro: 84 operacoes, fator de lucro 1.12, liquido R$ 656
+2026.05.18 09:00:00   [CICLO 43] ESCOLHIDO p* 0.525, fracao 0.20, 8 variaveis | validacao: 27 operacoes, fator de lucro 2.04, liquido R$ 1556, rebaixamento R$ 496, recuperacao 3.14, AUC 0.646
+2026.05.18 09:00:00   [CICLO 43] variaveis que mais pesaram na validacao: minutos_abertura (0.034), gap_abertura (0.022), retorno_4 (0.018)
+2026.06.02 17:30:00   POSICAO FECHADA | ticket 1606 | motivo: horario de encerramento
+2026.06.16 09:00:00   [CICLO 44] 2026.06.16 | 1352 candidatos em 90 pregoes (0 descartados) | y=1 em 12.0% | treino em 2689 ms
+2026.06.16 09:00:00   [CICLO 44] validacao sem filtro: 86 operacoes, fator de lucro 1.34, liquido R$ 1699
+2026.06.16 09:00:00   [CICLO 44] ESCOLHIDO p* 0.475, fracao 0.20, 8 variaveis | validacao: 29 operacoes, fator de lucro 2.27, liquido R$ 1546, rebaixamento R$ 253, recuperacao 6.11, AUC 0.669
+2026.06.16 09:00:00   [CICLO 44] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.652
+2026.06.16 09:00:00   [CICLO 44] variaveis que mais pesaram na validacao: minutos_abertura (0.163), gap_abertura (0.021), amplitude_dia (0.021)
+2026.06.22 17:30:00   POSICAO FECHADA | ticket 1640 | motivo: horario de encerramento
+2026.07.14 09:02:00   [CICLO 45] 2026.07.14 | 1336 candidatos em 90 pregoes (0 descartados) | y=1 em 10.3% | treino em 2399 ms
+2026.07.14 09:02:00   [CICLO 45] validacao sem filtro: 88 operacoes, fator de lucro 1.06, liquido R$ 334
+2026.07.14 09:02:00   [CICLO 45] ESCOLHIDO p* 0.425, fracao 0.20, 4 variaveis | validacao: 44 operacoes, fator de lucro 1.61, liquido R$ 1446, rebaixamento R$ 433, recuperacao 3.34, AUC 0.660
+2026.07.14 09:02:00   [CICLO 45] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.826
+2026.07.14 09:02:00   [CICLO 45] variaveis que mais pesaram na validacao: minutos_abertura (0.021), posicao_no_dia (0.017), percentil_atr (0.015)
+2026.07.24 17:30:00   POSICAO FECHADA | ticket 1718 | motivo: horario de encerramento
+2026.07.27 17:30:00   POSICAO FECHADA | ticket 1720 | motivo: horario de encerramento
+2026.08.11 09:03:00   [CICLO 46] 2026.08.11 | 1327 candidatos em 90 pregoes (0 descartados) | y=1 em 9.9% | treino em 2414 ms
+2026.08.11 09:03:00   [CICLO 46] validacao sem filtro: 83 operacoes, fator de lucro 1.03, liquido R$ 150
+2026.08.11 09:03:00   [CICLO 46] ESCOLHIDO p* 0.550, fracao 0.20, 4 variaveis | validacao: 32 operacoes, fator de lucro 1.91, liquido R$ 1057, rebaixamento R$ 276, recuperacao 3.83, AUC 0.722
+2026.08.11 09:03:00   [CICLO 46] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.587
+2026.08.11 09:03:00   [CICLO 46] variaveis que mais pesaram na validacao: retorno_16 (0.035), dia_semana (0.016), retorno_1 (0.007)
+2026.09.09 09:03:00   [CICLO 47] 2026.09.09 | 1336 candidatos em 90 pregoes (0 descartados) | y=1 em 10.4% | treino em 2449 ms
+2026.09.09 09:03:00   [CICLO 47] validacao sem filtro: 89 operacoes, fator de lucro 1.58, liquido R$ 2708
+2026.09.09 09:03:00   [CICLO 47] ESCOLHIDO p* 0.500, fracao 0.20, 4 variaveis | validacao: 34 operacoes, fator de lucro 2.06, liquido R$ 1585, rebaixamento R$ 628, recuperacao 2.52, AUC 0.699
+2026.09.09 09:03:00   [CICLO 47] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.806
+2026.09.09 09:03:00   [CICLO 47] variaveis que mais pesaram na validacao: retorno_4 (0.018), minutos_abertura (0.018), retorno_16 (0.008)
+2026.09.22 17:30:00   POSICAO FECHADA | ticket 1788 | motivo: horario de encerramento
+2026.10.07 09:00:00   [CICLO 48] 2026.10.07 | 1375 candidatos em 90 pregoes (0 descartados) | y=1 em 9.9% | treino em 3202 ms
+2026.10.07 09:00:00   [CICLO 48] validacao sem filtro: 86 operacoes, fator de lucro 0.92, liquido R$ -526
+2026.10.07 09:00:00   [CICLO 48] ESCOLHIDO p* 0.475, fracao 0.35, 8 variaveis | validacao: 21 operacoes, fator de lucro 1.16, liquido R$ 277, rebaixamento R$ 606, recuperacao 0.46, AUC 0.598
+2026.10.07 09:00:00   [CICLO 48] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.574
+2026.10.07 09:00:00   [CICLO 48] variaveis que mais pesaram na validacao: minutos_abertura (0.105), gap_abertura (0.033), retorno_4 (0.030)
+2026.10.16 17:30:00   POSICAO FECHADA | ticket 1820 | motivo: horario de encerramento
+2026.10.28 17:30:00   POSICAO FECHADA | ticket 1830 | motivo: horario de encerramento
+2026.10.30 18:24:59   [RESUMO] modo otimizado | 916 operacoes | acerto 31.4%
+2026.10.30 18:24:59   [RESUMO] sem custos: liquido R$ 5460.80 | fator de lucro 1.112
+2026.10.30 18:24:59   [RESUMO] com R$ 3.00 por contrato: liquido R$ 2700.80 | fator de lucro 1.053 | rebaixamento R$ 3730.60 | recuperacao 0.72
+Tester	final balance 25460.80 BRL
+Tester	OnTester result 0.7239586125556098
+2026.10.30 18:24:59   Cata-vento Seletivo finalizado (motivo 1).
+Tester	WIN$,M15: 2136056 ticks, 35957 bars generated. Environment synchronized in 0:00:00.095. Test passed in 0:02:07.272 (including ticks preprocessing 0:00:00.128).
+Tester	WIN$,M15: total time from login to stop testing 0:02:07.367 (including 0:00:00.095 for history data synchronization)
+Tester	77 Mb memory used including 96 Mb of history data, 64 Mb of tick data
+Tester	log file "Y:\Tester\Agent-127.0.0.1-3000\logs\20261127.log" written
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WIN$,M15 thread finished
