@@ -1,0 +1,877 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 184604 bytes loaded
+Tester	5793 Mb available, 72 blocks set for ticks generating
+Tester	initial deposit 20000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WIN$,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WIN$,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2023.01.02 00:00 to 2026.10.31 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=20.0
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=0.0
+Tester	  InpAlvoPontos=0.0
+Tester	  InpGatilhoPontos=0.0
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=1
+Tester	  InpLote=1.0
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=17:00
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=3.0
+Tester	  InpPerdaMaxDiaPct=1.5
+Tester	  InpMaxOperacoesDia=4
+Tester	  InpMaxStopsSeguidos=3
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=0
+Tester	  InpPregoesTreino=90
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=false
+Tester	  InpRotulo=01_regra_sem_filtro
+2023.01.02 00:00:00   Cata-vento Seletivo iniciado | sinais em WIN$, ordens em WIN$ | DMI(12), ADX >= 20 | R$ 0.20 por ponto
+2023.01.02 00:00:00   Saidas em ATR(14): stop 1.5, alvo 3.0, trava no zero a zero apos 1.5
+2023.01.02 00:00:00   Lote POR RISCO: 0.25% do capital por operacao, 0.50% com P >= 0.65, de 1 a 5 contratos
+2023.01.02 00:00:00   Modelo DESLIGADO: o robo opera todo candidato da regra.
+2023.01.02 00:00:00   Janela 09:15 as 17:00 | encerramento 17:30 | limites diarios +3.00% / -1.50% do capital | 4 operacoes | 3 stops seguidos
+2023.01.02 10:47:40   TRAVA DIARIA | ganho maximo atingido: R$ 616.80 (limite R$ 600.00, 3.00% do capital)
+2023.01.02 10:47:40   POSICAO FECHADA | ticket 4 | motivo: ganho maximo diario
+2023.01.03 12:49:40   TRAVA DIARIA | perda maxima atingida: R$ -311.00 (limite R$ -309.25, 1.50% do capital)
+2023.01.03 12:49:40   POSICAO FECHADA | ticket 8 | motivo: perda maxima diaria
+2023.01.04 13:20:40   TRAVA DIARIA | perda maxima atingida: R$ -339.80 (limite R$ -304.58, 1.50% do capital)
+2023.01.04 13:20:40   POSICAO FECHADA | ticket 12 | motivo: perda maxima diaria
+2023.01.05 17:30:00   POSICAO FECHADA | ticket 18 | motivo: horario de encerramento
+2023.01.06 17:30:00   POSICAO FECHADA | ticket 26 | motivo: horario de encerramento
+2023.01.10 17:30:00   POSICAO FECHADA | ticket 34 | motivo: horario de encerramento
+2023.01.11 14:22:40   TRAVA DIARIA | perda maxima atingida: R$ -328.40 (limite R$ -309.39, 1.50% do capital)
+2023.01.11 14:22:40   POSICAO FECHADA | ticket 38 | motivo: perda maxima diaria
+2023.01.13 17:30:00   POSICAO FECHADA | ticket 50 | motivo: horario de encerramento
+2023.01.16 17:30:00   POSICAO FECHADA | ticket 54 | motivo: horario de encerramento
+2023.01.17 17:30:00   POSICAO FECHADA | ticket 62 | motivo: horario de encerramento
+2023.01.18 17:30:00   POSICAO FECHADA | ticket 68 | motivo: horario de encerramento
+2023.01.19 13:22:40   TRAVA DIARIA | perda maxima atingida: R$ -317.60 (limite R$ -307.08, 1.50% do capital)
+2023.01.19 13:22:40   POSICAO FECHADA | ticket 72 | motivo: perda maxima diaria
+2023.01.20 17:30:00   POSICAO FECHADA | ticket 74 | motivo: horario de encerramento
+2023.01.23 14:15:40   TRAVA DIARIA | perda maxima atingida: R$ -306.00 (limite R$ -301.48, 1.50% do capital)
+2023.01.23 14:15:40   POSICAO FECHADA | ticket 80 | motivo: perda maxima diaria
+2023.01.24 11:57:40   TRAVA DIARIA | perda maxima atingida: R$ -311.20 (limite R$ -296.89, 1.50% do capital)
+2023.01.24 11:57:40   POSICAO FECHADA | ticket 84 | motivo: perda maxima diaria
+2023.01.25 17:30:00   POSICAO FECHADA | ticket 92 | motivo: horario de encerramento
+2023.01.26 15:38:40   TRAVA DIARIA | perda maxima atingida: R$ -298.00 (limite R$ -291.19, 1.50% do capital)
+2023.01.26 15:38:40   POSICAO FECHADA | ticket 98 | motivo: perda maxima diaria
+2023.01.27 17:30:00   POSICAO FECHADA | ticket 106 | motivo: horario de encerramento
+2023.01.30 15:20:20   TRAVA DIARIA | perda maxima atingida: R$ -296.20 (limite R$ -291.22, 1.50% do capital)
+2023.01.30 15:20:20   POSICAO FECHADA | ticket 112 | motivo: perda maxima diaria
+2023.01.31 17:30:00   POSICAO FECHADA | ticket 116 | motivo: horario de encerramento
+2023.02.01 17:03:40   TRAVA DIARIA | ganho maximo atingido: R$ 620.00 (limite R$ 580.94, 3.00% do capital)
+2023.02.01 17:03:40   POSICAO FECHADA | ticket 124 | motivo: ganho maximo diario
+2023.02.02 17:30:00   POSICAO FECHADA | ticket 132 | motivo: horario de encerramento
+2023.02.03 17:30:00   POSICAO FECHADA | ticket 138 | motivo: horario de encerramento
+2023.02.06 11:50:40   TRAVA DIARIA | perda maxima atingida: R$ -313.80 (limite R$ -302.41, 1.50% do capital)
+2023.02.06 11:50:40   POSICAO FECHADA | ticket 142 | motivo: perda maxima diaria
+2023.02.07 17:30:00   POSICAO FECHADA | ticket 150 | motivo: horario de encerramento
+2023.02.08 12:53:20   TRAVA DIARIA | perda maxima atingida: R$ -303.00 (limite R$ -298.57, 1.50% do capital)
+2023.02.08 12:53:20   POSICAO FECHADA | ticket 154 | motivo: perda maxima diaria
+2023.02.09 11:30:40   TRAVA DIARIA | perda maxima atingida: R$ -316.20 (limite R$ -294.03, 1.50% do capital)
+2023.02.09 11:30:40   POSICAO FECHADA | ticket 160 | motivo: perda maxima diaria
+2023.02.10 17:30:00   POSICAO FECHADA | ticket 164 | motivo: horario de encerramento
+2023.02.13 17:30:00   POSICAO FECHADA | ticket 168 | motivo: horario de encerramento
+2023.02.14 12:32:20   TRAVA DIARIA | perda maxima atingida: R$ -298.00 (limite R$ -287.74, 1.50% do capital)
+2023.02.14 12:32:20   POSICAO FECHADA | ticket 172 | motivo: perda maxima diaria
+2023.02.16 17:30:00   POSICAO FECHADA | ticket 186 | motivo: horario de encerramento
+2023.02.17 15:26:40   TRAVA DIARIA | perda maxima atingida: R$ -289.20 (limite R$ -289.06, 1.50% do capital)
+2023.02.17 15:26:40   POSICAO FECHADA | ticket 190 | motivo: perda maxima diaria
+2023.02.22 17:30:00   POSICAO FECHADA | ticket 194 | motivo: horario de encerramento
+2023.02.24 17:30:00   POSICAO FECHADA | ticket 204 | motivo: horario de encerramento
+2023.02.27 11:28:40   TRAVA DIARIA | perda maxima atingida: R$ -295.40 (limite R$ -284.93, 1.50% do capital)
+2023.02.27 11:28:40   POSICAO FECHADA | ticket 210 | motivo: perda maxima diaria
+2023.02.28 15:35:40   TRAVA DIARIA | perda maxima atingida: R$ -282.80 (limite R$ -280.49, 1.50% do capital)
+2023.02.28 15:35:40   POSICAO FECHADA | ticket 216 | motivo: perda maxima diaria
+2023.03.01 13:17:40   TRAVA DIARIA | ganho maximo atingido: R$ 559.80 (limite R$ 552.50, 3.00% do capital)
+2023.03.01 13:17:40   POSICAO FECHADA | ticket 220 | motivo: ganho maximo diario
+2023.03.02 11:26:59   TRAVA DIARIA | perda maxima atingida: R$ -287.00 (limite R$ -284.64, 1.50% do capital)
+2023.03.03 17:30:00   POSICAO FECHADA | ticket 228 | motivo: horario de encerramento
+2023.03.08 17:30:00   POSICAO FECHADA | ticket 250 | motivo: horario de encerramento
+2023.03.10 13:51:40   TRAVA DIARIA | perda maxima atingida: R$ -296.00 (limite R$ -279.61, 1.50% do capital)
+2023.03.10 13:51:40   POSICAO FECHADA | ticket 260 | motivo: perda maxima diaria
+2023.03.13 13:49:40   TRAVA DIARIA | perda maxima atingida: R$ -292.00 (limite R$ -275.17, 1.50% do capital)
+2023.03.13 13:49:40   POSICAO FECHADA | ticket 266 | motivo: perda maxima diaria
+2023.03.14 13:25:40   TRAVA DIARIA | perda maxima atingida: R$ -293.20 (limite R$ -270.79, 1.50% do capital)
+2023.03.14 13:25:40   POSICAO FECHADA | ticket 270 | motivo: perda maxima diaria
+2023.03.15 17:30:00   POSICAO FECHADA | ticket 276 | motivo: horario de encerramento
+2023.03.16 17:30:00   POSICAO FECHADA | ticket 280 | motivo: horario de encerramento
+2023.03.20 17:30:00   POSICAO FECHADA | ticket 288 | motivo: horario de encerramento
+2023.03.21 17:30:00   POSICAO FECHADA | ticket 292 | motivo: horario de encerramento
+2023.03.23 15:55:40   TRAVA DIARIA | ganho maximo atingido: R$ 636.00 (limite R$ 556.58, 3.00% do capital)
+2023.03.23 15:55:40   POSICAO FECHADA | ticket 308 | motivo: ganho maximo diario
+2023.03.24 17:30:00   POSICAO FECHADA | ticket 312 | motivo: horario de encerramento
+2023.03.27 17:30:00   POSICAO FECHADA | ticket 320 | motivo: horario de encerramento
+2023.03.28 17:30:00   POSICAO FECHADA | ticket 324 | motivo: horario de encerramento
+2023.03.30 17:30:00   POSICAO FECHADA | ticket 336 | motivo: horario de encerramento
+2023.04.03 17:30:00   POSICAO FECHADA | ticket 346 | motivo: horario de encerramento
+2023.04.04 17:30:00   POSICAO FECHADA | ticket 352 | motivo: horario de encerramento
+2023.04.05 11:19:20   TRAVA DIARIA | ganho maximo atingido: R$ 590.00 (limite R$ 584.52, 3.00% do capital)
+2023.04.05 11:19:20   POSICAO FECHADA | ticket 358 | motivo: ganho maximo diario
+2023.04.06 17:30:00   POSICAO FECHADA | ticket 360 | motivo: horario de encerramento
+2023.04.11 10:47:40   TRAVA DIARIA | ganho maximo atingido: R$ 615.20 (limite R$ 602.36, 3.00% do capital)
+2023.04.11 10:47:40   POSICAO FECHADA | ticket 374 | motivo: ganho maximo diario
+2023.04.12 17:30:00   POSICAO FECHADA | ticket 380 | motivo: horario de encerramento
+2023.04.13 17:30:00   POSICAO FECHADA | ticket 384 | motivo: horario de encerramento
+2023.04.14 10:50:40   TRAVA DIARIA | perda maxima atingida: R$ -314.00 (limite R$ -306.94, 1.50% do capital)
+2023.04.14 10:50:40   POSICAO FECHADA | ticket 392 | motivo: perda maxima diaria
+2023.04.17 17:30:00   POSICAO FECHADA | ticket 396 | motivo: horario de encerramento
+2023.04.18 11:52:40   TRAVA DIARIA | perda maxima atingida: R$ -302.80 (limite R$ -299.83, 1.50% do capital)
+2023.04.18 11:52:40   POSICAO FECHADA | ticket 402 | motivo: perda maxima diaria
+2023.04.19 17:30:00   POSICAO FECHADA | ticket 408 | motivo: horario de encerramento
+2023.04.20 11:05:40   TRAVA DIARIA | perda maxima atingida: R$ -310.20 (limite R$ -299.24, 1.50% do capital)
+2023.04.20 11:05:40   POSICAO FECHADA | ticket 412 | motivo: perda maxima diaria
+2023.04.24 17:30:00   POSICAO FECHADA | ticket 418 | motivo: horario de encerramento
+2023.04.26 17:30:00   POSICAO FECHADA | ticket 428 | motivo: horario de encerramento
+2023.04.27 13:30:20   TRAVA DIARIA | perda maxima atingida: R$ -297.80 (limite R$ -296.52, 1.50% do capital)
+2023.04.27 13:30:20   POSICAO FECHADA | ticket 436 | motivo: perda maxima diaria
+2023.04.28 11:59:59   TRAVA DIARIA | perda maxima atingida: R$ -294.40 (limite R$ -292.05, 1.50% do capital)
+2023.05.02 17:30:00   POSICAO FECHADA | ticket 446 | motivo: horario de encerramento
+2023.05.03 15:15:40   TRAVA DIARIA | perda maxima atingida: R$ -292.40 (limite R$ -292.27, 1.50% do capital)
+2023.05.03 15:15:40   POSICAO FECHADA | ticket 452 | motivo: perda maxima diaria
+2023.05.04 14:32:40   TRAVA DIARIA | ganho maximo atingido: R$ 621.00 (limite R$ 575.77, 3.00% do capital)
+2023.05.04 14:32:40   POSICAO FECHADA | ticket 460 | motivo: ganho maximo diario
+2023.05.05 14:36:40   TRAVA DIARIA | ganho maximo atingido: R$ 601.40 (limite R$ 594.40, 3.00% do capital)
+2023.05.05 14:36:40   POSICAO FECHADA | ticket 464 | motivo: ganho maximo diario
+2023.05.08 14:45:20   TRAVA DIARIA | perda maxima atingida: R$ -319.00 (limite R$ -306.22, 1.50% do capital)
+2023.05.08 14:45:20   POSICAO FECHADA | ticket 470 | motivo: perda maxima diaria
+2023.05.10 17:30:00   POSICAO FECHADA | ticket 480 | motivo: horario de encerramento
+2023.05.11 17:30:00   POSICAO FECHADA | ticket 486 | motivo: horario de encerramento
+2023.05.12 14:02:40   TRAVA DIARIA | perda maxima atingida: R$ -309.00 (limite R$ -307.12, 1.50% do capital)
+2023.05.12 14:02:40   POSICAO FECHADA | ticket 490 | motivo: perda maxima diaria
+2023.05.15 15:56:40   TRAVA DIARIA | perda maxima atingida: R$ -320.40 (limite R$ -302.48, 1.50% do capital)
+2023.05.15 15:56:40   POSICAO FECHADA | ticket 496 | motivo: perda maxima diaria
+2023.05.16 16:16:40   TRAVA DIARIA | perda maxima atingida: R$ -312.80 (limite R$ -297.68, 1.50% do capital)
+2023.05.16 16:16:40   POSICAO FECHADA | ticket 502 | motivo: perda maxima diaria
+2023.05.17 17:30:00   POSICAO FECHADA | ticket 508 | motivo: horario de encerramento
+2023.05.18 17:30:00   POSICAO FECHADA | ticket 512 | motivo: horario de encerramento
+2023.05.19 17:30:00   POSICAO FECHADA | ticket 516 | motivo: horario de encerramento
+2023.05.22 17:30:00   POSICAO FECHADA | ticket 520 | motivo: horario de encerramento
+2023.05.23 17:30:00   POSICAO FECHADA | ticket 528 | motivo: horario de encerramento
+2023.05.24 17:30:00   POSICAO FECHADA | ticket 534 | motivo: horario de encerramento
+2023.05.25 15:42:40   TRAVA DIARIA | perda maxima atingida: R$ -302.40 (limite R$ -291.23, 1.50% do capital)
+2023.05.25 15:42:40   POSICAO FECHADA | ticket 540 | motivo: perda maxima diaria
+2023.05.26 17:30:00   POSICAO FECHADA | ticket 548 | motivo: horario de encerramento
+2023.05.29 17:30:00   POSICAO FECHADA | ticket 554 | motivo: horario de encerramento
+2023.05.30 17:30:00   POSICAO FECHADA | ticket 558 | motivo: horario de encerramento
+2023.06.01 17:30:00   POSICAO FECHADA | ticket 570 | motivo: horario de encerramento
+2023.06.05 17:30:00   POSICAO FECHADA | ticket 586 | motivo: horario de encerramento
+2023.06.06 17:30:00   POSICAO FECHADA | ticket 592 | motivo: horario de encerramento
+2023.06.07 17:30:00   POSICAO FECHADA | ticket 600 | motivo: horario de encerramento
+2023.06.12 12:25:40   TRAVA DIARIA | perda maxima atingida: R$ -297.80 (limite R$ -285.26, 1.50% do capital)
+2023.06.12 12:25:40   POSICAO FECHADA | ticket 614 | motivo: perda maxima diaria
+2023.06.13 17:30:00   POSICAO FECHADA | ticket 622 | motivo: horario de encerramento
+2023.06.15 17:30:00   POSICAO FECHADA | ticket 628 | motivo: horario de encerramento
+2023.06.16 17:30:00   POSICAO FECHADA | ticket 636 | motivo: horario de encerramento
+2023.06.19 17:30:00   POSICAO FECHADA | ticket 642 | motivo: horario de encerramento
+2023.06.20 17:30:00   POSICAO FECHADA | ticket 648 | motivo: horario de encerramento
+2023.06.21 17:30:00   POSICAO FECHADA | ticket 654 | motivo: horario de encerramento
+2023.06.22 17:30:00   POSICAO FECHADA | ticket 660 | motivo: horario de encerramento
+2023.06.23 12:34:59   TRAVA DIARIA | perda maxima atingida: R$ -290.60 (limite R$ -289.64, 1.50% do capital)
+2023.06.27 17:30:00   POSICAO FECHADA | ticket 678 | motivo: horario de encerramento
+2023.06.28 17:30:00   POSICAO FECHADA | ticket 684 | motivo: horario de encerramento
+2023.06.29 17:30:00   POSICAO FECHADA | ticket 688 | motivo: horario de encerramento
+2023.06.30 17:30:00   POSICAO FECHADA | ticket 692 | motivo: horario de encerramento
+2023.07.03 17:30:00   POSICAO FECHADA | ticket 694 | motivo: horario de encerramento
+2023.07.04 17:30:00   POSICAO FECHADA | ticket 702 | motivo: horario de encerramento
+2023.07.07 17:03:40   TRAVA DIARIA | perda maxima atingida: R$ -326.40 (limite R$ -304.58, 1.50% do capital)
+2023.07.07 17:03:40   POSICAO FECHADA | ticket 722 | motivo: perda maxima diaria
+2023.07.10 17:30:00   POSICAO FECHADA | ticket 728 | motivo: horario de encerramento
+2023.07.11 17:30:00   POSICAO FECHADA | ticket 734 | motivo: horario de encerramento
+2023.07.12 17:30:00   POSICAO FECHADA | ticket 740 | motivo: horario de encerramento
+2023.07.13 17:30:00   POSICAO FECHADA | ticket 742 | motivo: horario de encerramento
+2023.07.14 17:30:00   POSICAO FECHADA | ticket 748 | motivo: horario de encerramento
+2023.07.17 17:30:00   POSICAO FECHADA | ticket 756 | motivo: horario de encerramento
+2023.07.19 17:30:00   POSICAO FECHADA | ticket 764 | motivo: horario de encerramento
+2023.07.20 17:30:00   POSICAO FECHADA | ticket 770 | motivo: horario de encerramento
+2023.07.21 17:30:00   POSICAO FECHADA | ticket 776 | motivo: horario de encerramento
+2023.07.24 17:30:00   POSICAO FECHADA | ticket 782 | motivo: horario de encerramento
+2023.07.25 17:30:00   POSICAO FECHADA | ticket 786 | motivo: horario de encerramento
+2023.07.27 17:30:00   POSICAO FECHADA | ticket 800 | motivo: horario de encerramento
+2023.07.28 17:30:00   POSICAO FECHADA | ticket 802 | motivo: horario de encerramento
+2023.07.31 17:30:00   POSICAO FECHADA | ticket 804 | motivo: horario de encerramento
+2023.08.01 17:30:00   POSICAO FECHADA | ticket 810 | motivo: horario de encerramento
+2023.08.03 13:18:40   TRAVA DIARIA | perda maxima atingida: R$ -342.60 (limite R$ -340.20, 1.50% do capital)
+2023.08.03 13:18:40   POSICAO FECHADA | ticket 820 | motivo: perda maxima diaria
+2023.08.04 12:17:40   TRAVA DIARIA | perda maxima atingida: R$ -339.00 (limite R$ -335.06, 1.50% do capital)
+2023.08.04 12:17:40   POSICAO FECHADA | ticket 826 | motivo: perda maxima diaria
+2023.08.07 15:24:40   TRAVA DIARIA | perda maxima atingida: R$ -338.00 (limite R$ -329.98, 1.50% do capital)
+2023.08.07 15:24:40   POSICAO FECHADA | ticket 832 | motivo: perda maxima diaria
+2023.08.08 17:30:00   POSICAO FECHADA | ticket 836 | motivo: horario de encerramento
+2023.08.09 17:30:00   POSICAO FECHADA | ticket 840 | motivo: horario de encerramento
+2023.08.10 17:30:00   POSICAO FECHADA | ticket 846 | motivo: horario de encerramento
+2023.08.14 17:30:00   POSICAO FECHADA | ticket 852 | motivo: horario de encerramento
+2023.08.15 10:35:40   TRAVA DIARIA | perda maxima atingida: R$ -338.40 (limite R$ -333.39, 1.50% do capital)
+2023.08.15 10:35:40   POSICAO FECHADA | ticket 858 | motivo: perda maxima diaria
+2023.08.16 17:30:00   POSICAO FECHADA | ticket 864 | motivo: horario de encerramento
+2023.08.17 17:30:00   POSICAO FECHADA | ticket 868 | motivo: horario de encerramento
+2023.08.21 17:30:00   POSICAO FECHADA | ticket 878 | motivo: horario de encerramento
+2023.08.22 17:30:00   POSICAO FECHADA | ticket 880 | motivo: horario de encerramento
+2023.08.23 17:30:00   POSICAO FECHADA | ticket 886 | motivo: horario de encerramento
+2023.08.28 17:30:00   POSICAO FECHADA | ticket 902 | motivo: horario de encerramento
+2023.08.29 17:30:00   POSICAO FECHADA | ticket 910 | motivo: horario de encerramento
+2023.08.30 17:30:00   POSICAO FECHADA | ticket 918 | motivo: horario de encerramento
+2023.08.31 17:30:00   POSICAO FECHADA | ticket 926 | motivo: horario de encerramento
+2023.09.01 17:30:00   POSICAO FECHADA | ticket 930 | motivo: horario de encerramento
+2023.09.04 17:30:00   POSICAO FECHADA | ticket 934 | motivo: horario de encerramento
+2023.09.06 17:30:00   POSICAO FECHADA | ticket 946 | motivo: horario de encerramento
+2023.09.08 17:30:00   POSICAO FECHADA | ticket 950 | motivo: horario de encerramento
+2023.09.11 14:09:59   TRAVA DIARIA | perda maxima atingida: R$ -350.00 (limite R$ -349.11, 1.50% do capital)
+2023.09.12 17:30:00   POSICAO FECHADA | ticket 960 | motivo: horario de encerramento
+2023.09.13 17:30:00   POSICAO FECHADA | ticket 968 | motivo: horario de encerramento
+2023.09.14 17:30:00   POSICAO FECHADA | ticket 970 | motivo: horario de encerramento
+2023.09.15 17:30:00   POSICAO FECHADA | ticket 976 | motivo: horario de encerramento
+2023.09.18 17:30:00   POSICAO FECHADA | ticket 978 | motivo: horario de encerramento
+2023.09.20 17:30:00   POSICAO FECHADA | ticket 992 | motivo: horario de encerramento
+2023.09.21 17:30:00   POSICAO FECHADA | ticket 996 | motivo: horario de encerramento
+2023.09.22 17:30:00   POSICAO FECHADA | ticket 998 | motivo: horario de encerramento
+2023.09.26 17:30:00   POSICAO FECHADA | ticket 1006 | motivo: horario de encerramento
+2023.09.28 17:30:00   POSICAO FECHADA | ticket 1016 | motivo: horario de encerramento
+2023.09.29 17:30:00   POSICAO FECHADA | ticket 1022 | motivo: horario de encerramento
+2023.10.02 17:30:00   POSICAO FECHADA | ticket 1026 | motivo: horario de encerramento
+2023.10.03 17:30:00   POSICAO FECHADA | ticket 1030 | motivo: horario de encerramento
+2023.10.04 17:30:00   POSICAO FECHADA | ticket 1034 | motivo: horario de encerramento
+2023.10.05 17:30:00   POSICAO FECHADA | ticket 1040 | motivo: horario de encerramento
+2023.10.06 17:30:00   POSICAO FECHADA | ticket 1048 | motivo: horario de encerramento
+2023.10.10 17:30:00   POSICAO FECHADA | ticket 1056 | motivo: horario de encerramento
+2023.10.11 17:30:00   POSICAO FECHADA | ticket 1062 | motivo: horario de encerramento
+2023.10.13 17:30:00   POSICAO FECHADA | ticket 1066 | motivo: horario de encerramento
+2023.10.16 17:30:00   POSICAO FECHADA | ticket 1070 | motivo: horario de encerramento
+2023.10.17 17:30:00   POSICAO FECHADA | ticket 1078 | motivo: horario de encerramento
+2023.10.18 17:30:00   POSICAO FECHADA | ticket 1086 | motivo: horario de encerramento
+2023.10.23 17:30:00   POSICAO FECHADA | ticket 1108 | motivo: horario de encerramento
+2023.10.24 17:30:00   POSICAO FECHADA | ticket 1116 | motivo: horario de encerramento
+2023.10.25 17:30:00   POSICAO FECHADA | ticket 1122 | motivo: horario de encerramento
+2023.10.27 17:30:00   POSICAO FECHADA | ticket 1138 | motivo: horario de encerramento
+2023.10.30 17:30:00   POSICAO FECHADA | ticket 1144 | motivo: horario de encerramento
+2023.10.31 17:30:00   POSICAO FECHADA | ticket 1150 | motivo: horario de encerramento
+2023.11.01 17:30:00   POSICAO FECHADA | ticket 1156 | motivo: horario de encerramento
+2023.11.03 17:30:00   POSICAO FECHADA | ticket 1162 | motivo: horario de encerramento
+2023.11.07 17:30:00   POSICAO FECHADA | ticket 1178 | motivo: horario de encerramento
+2023.11.10 17:30:00   POSICAO FECHADA | ticket 1200 | motivo: horario de encerramento
+2023.11.13 17:30:00   POSICAO FECHADA | ticket 1206 | motivo: horario de encerramento
+2023.11.14 17:30:00   POSICAO FECHADA | ticket 1212 | motivo: horario de encerramento
+2023.11.16 17:30:00   POSICAO FECHADA | ticket 1218 | motivo: horario de encerramento
+2023.11.17 17:30:00   POSICAO FECHADA | ticket 1224 | motivo: horario de encerramento
+2023.11.23 17:30:00   POSICAO FECHADA | ticket 1246 | motivo: horario de encerramento
+2023.11.24 17:30:00   POSICAO FECHADA | ticket 1250 | motivo: horario de encerramento
+2023.11.27 17:30:00   POSICAO FECHADA | ticket 1256 | motivo: horario de encerramento
+2023.11.30 17:30:00   POSICAO FECHADA | ticket 1276 | motivo: horario de encerramento
+2023.12.01 17:30:00   POSICAO FECHADA | ticket 1284 | motivo: horario de encerramento
+2023.12.04 17:30:00   POSICAO FECHADA | ticket 1290 | motivo: horario de encerramento
+2023.12.05 17:30:00   POSICAO FECHADA | ticket 1298 | motivo: horario de encerramento
+2023.12.06 17:30:00   POSICAO FECHADA | ticket 1304 | motivo: horario de encerramento
+2023.12.11 17:30:00   POSICAO FECHADA | ticket 1322 | motivo: horario de encerramento
+2023.12.12 17:30:00   POSICAO FECHADA | ticket 1330 | motivo: horario de encerramento
+2023.12.14 17:30:00   POSICAO FECHADA | ticket 1340 | motivo: horario de encerramento
+2023.12.18 17:30:00   POSICAO FECHADA | ticket 1350 | motivo: horario de encerramento
+2023.12.21 17:30:00   POSICAO FECHADA | ticket 1372 | motivo: horario de encerramento
+2023.12.26 17:30:00   POSICAO FECHADA | ticket 1382 | motivo: horario de encerramento
+2023.12.27 17:30:00   POSICAO FECHADA | ticket 1390 | motivo: horario de encerramento
+2023.12.28 17:30:00   POSICAO FECHADA | ticket 1394 | motivo: horario de encerramento
+2024.01.02 17:30:00   POSICAO FECHADA | ticket 1402 | motivo: horario de encerramento
+2024.01.04 17:30:00   POSICAO FECHADA | ticket 1414 | motivo: horario de encerramento
+2024.01.08 17:30:00   POSICAO FECHADA | ticket 1424 | motivo: horario de encerramento
+2024.01.10 17:30:00   POSICAO FECHADA | ticket 1432 | motivo: horario de encerramento
+2024.01.11 17:30:00   POSICAO FECHADA | ticket 1438 | motivo: horario de encerramento
+2024.01.15 17:30:00   POSICAO FECHADA | ticket 1454 | motivo: horario de encerramento
+2024.01.16 17:30:00   POSICAO FECHADA | ticket 1456 | motivo: horario de encerramento
+2024.01.17 17:30:00   POSICAO FECHADA | ticket 1460 | motivo: horario de encerramento
+2024.01.18 17:30:00   POSICAO FECHADA | ticket 1464 | motivo: horario de encerramento
+2024.01.19 17:30:00   POSICAO FECHADA | ticket 1470 | motivo: horario de encerramento
+2024.01.23 17:30:00   POSICAO FECHADA | ticket 1482 | motivo: horario de encerramento
+2024.01.24 17:30:00   POSICAO FECHADA | ticket 1488 | motivo: horario de encerramento
+2024.01.25 17:30:00   POSICAO FECHADA | ticket 1490 | motivo: horario de encerramento
+2024.01.26 17:30:00   POSICAO FECHADA | ticket 1496 | motivo: horario de encerramento
+2024.01.29 17:30:00   POSICAO FECHADA | ticket 1502 | motivo: horario de encerramento
+2024.01.30 17:30:00   POSICAO FECHADA | ticket 1510 | motivo: horario de encerramento
+2024.02.01 17:30:00   POSICAO FECHADA | ticket 1524 | motivo: horario de encerramento
+2024.02.02 17:30:00   POSICAO FECHADA | ticket 1528 | motivo: horario de encerramento
+2024.02.05 17:30:00   POSICAO FECHADA | ticket 1534 | motivo: horario de encerramento
+2024.02.06 17:30:00   POSICAO FECHADA | ticket 1538 | motivo: horario de encerramento
+2024.02.08 17:30:00   POSICAO FECHADA | ticket 1546 | motivo: horario de encerramento
+2024.02.09 17:30:00   POSICAO FECHADA | ticket 1550 | motivo: horario de encerramento
+2024.02.14 17:30:00   POSICAO FECHADA | ticket 1552 | motivo: horario de encerramento
+2024.02.15 17:30:00   POSICAO FECHADA | ticket 1556 | motivo: horario de encerramento
+2024.02.16 17:30:00   POSICAO FECHADA | ticket 1564 | motivo: horario de encerramento
+2024.02.19 17:30:00   POSICAO FECHADA | ticket 1568 | motivo: horario de encerramento
+2024.02.20 17:30:00   POSICAO FECHADA | ticket 1572 | motivo: horario de encerramento
+2024.02.21 17:30:00   POSICAO FECHADA | ticket 1580 | motivo: horario de encerramento
+2024.02.22 17:30:00   POSICAO FECHADA | ticket 1584 | motivo: horario de encerramento
+2024.02.27 17:30:00   POSICAO FECHADA | ticket 1602 | motivo: horario de encerramento
+2024.02.29 17:30:00   POSICAO FECHADA | ticket 1616 | motivo: horario de encerramento
+2024.03.01 17:30:00   POSICAO FECHADA | ticket 1624 | motivo: horario de encerramento
+2024.03.04 17:30:00   POSICAO FECHADA | ticket 1632 | motivo: horario de encerramento
+2024.03.05 17:30:00   POSICAO FECHADA | ticket 1640 | motivo: horario de encerramento
+2024.03.06 17:30:00   POSICAO FECHADA | ticket 1646 | motivo: horario de encerramento
+2024.03.07 17:30:00   POSICAO FECHADA | ticket 1652 | motivo: horario de encerramento
+2024.03.08 17:30:00   POSICAO FECHADA | ticket 1656 | motivo: horario de encerramento
+2024.03.12 17:30:00   POSICAO FECHADA | ticket 1664 | motivo: horario de encerramento
+2024.03.13 17:30:00   POSICAO FECHADA | ticket 1668 | motivo: horario de encerramento
+2024.03.15 17:30:00   POSICAO FECHADA | ticket 1680 | motivo: horario de encerramento
+2024.03.19 17:30:00   POSICAO FECHADA | ticket 1692 | motivo: horario de encerramento
+2024.03.21 17:30:00   POSICAO FECHADA | ticket 1702 | motivo: horario de encerramento
+2024.03.22 17:30:00   POSICAO FECHADA | ticket 1706 | motivo: horario de encerramento
+2024.03.25 17:30:00   POSICAO FECHADA | ticket 1710 | motivo: horario de encerramento
+2024.03.26 17:30:00   POSICAO FECHADA | ticket 1716 | motivo: horario de encerramento
+2024.04.01 17:30:00   POSICAO FECHADA | ticket 1736 | motivo: horario de encerramento
+2024.04.02 17:30:00   POSICAO FECHADA | ticket 1744 | motivo: horario de encerramento
+2024.04.08 17:30:00   POSICAO FECHADA | ticket 1772 | motivo: horario de encerramento
+2024.04.09 17:30:00   POSICAO FECHADA | ticket 1778 | motivo: horario de encerramento
+2024.04.10 17:30:00   POSICAO FECHADA | ticket 1782 | motivo: horario de encerramento
+2024.04.11 17:30:00   POSICAO FECHADA | ticket 1788 | motivo: horario de encerramento
+2024.04.12 17:30:00   POSICAO FECHADA | ticket 1792 | motivo: horario de encerramento
+2024.04.17 17:30:00   POSICAO FECHADA | ticket 1810 | motivo: horario de encerramento
+2024.04.18 17:30:00   POSICAO FECHADA | ticket 1816 | motivo: horario de encerramento
+2024.04.19 17:30:00   POSICAO FECHADA | ticket 1824 | motivo: horario de encerramento
+2024.04.22 17:30:00   POSICAO FECHADA | ticket 1830 | motivo: horario de encerramento
+2024.04.24 17:30:00   POSICAO FECHADA | ticket 1842 | motivo: horario de encerramento
+2024.04.25 17:30:00   POSICAO FECHADA | ticket 1846 | motivo: horario de encerramento
+2024.04.26 17:30:00   POSICAO FECHADA | ticket 1850 | motivo: horario de encerramento
+2024.04.30 17:30:00   POSICAO FECHADA | ticket 1858 | motivo: horario de encerramento
+2024.05.03 17:30:00   POSICAO FECHADA | ticket 1870 | motivo: horario de encerramento
+2024.05.06 17:30:00   POSICAO FECHADA | ticket 1874 | motivo: horario de encerramento
+2024.05.07 17:30:00   POSICAO FECHADA | ticket 1882 | motivo: horario de encerramento
+2024.05.08 17:30:00   POSICAO FECHADA | ticket 1888 | motivo: horario de encerramento
+2024.05.10 17:30:00   POSICAO FECHADA | ticket 1898 | motivo: horario de encerramento
+2024.05.14 17:30:00   POSICAO FECHADA | ticket 1910 | motivo: horario de encerramento
+2024.05.15 17:30:00   POSICAO FECHADA | ticket 1914 | motivo: horario de encerramento
+2024.05.16 17:30:00   POSICAO FECHADA | ticket 1920 | motivo: horario de encerramento
+2024.05.17 17:30:00   POSICAO FECHADA | ticket 1926 | motivo: horario de encerramento
+2024.05.20 17:30:00   POSICAO FECHADA | ticket 1932 | motivo: horario de encerramento
+2024.05.21 17:30:00   POSICAO FECHADA | ticket 1938 | motivo: horario de encerramento
+2024.05.22 17:30:00   POSICAO FECHADA | ticket 1944 | motivo: horario de encerramento
+2024.05.23 17:30:00   POSICAO FECHADA | ticket 1946 | motivo: horario de encerramento
+2024.05.27 17:30:00   POSICAO FECHADA | ticket 1956 | motivo: horario de encerramento
+2024.05.28 17:30:00   POSICAO FECHADA | ticket 1962 | motivo: horario de encerramento
+2024.05.31 17:30:00   POSICAO FECHADA | ticket 1974 | motivo: horario de encerramento
+2024.06.04 17:30:00   POSICAO FECHADA | ticket 1988 | motivo: horario de encerramento
+2024.06.05 17:30:00   POSICAO FECHADA | ticket 1994 | motivo: horario de encerramento
+2024.06.06 17:30:00   POSICAO FECHADA | ticket 1998 | motivo: horario de encerramento
+2024.06.07 17:30:00   POSICAO FECHADA | ticket 2002 | motivo: horario de encerramento
+2024.06.10 17:30:00   POSICAO FECHADA | ticket 2008 | motivo: horario de encerramento
+2024.06.11 17:30:00   POSICAO FECHADA | ticket 2012 | motivo: horario de encerramento
+2024.06.12 17:30:00   POSICAO FECHADA | ticket 2016 | motivo: horario de encerramento
+2024.06.14 17:30:00   POSICAO FECHADA | ticket 2028 | motivo: horario de encerramento
+2024.06.18 17:30:00   POSICAO FECHADA | ticket 2042 | motivo: horario de encerramento
+2024.06.19 17:30:00   POSICAO FECHADA | ticket 2048 | motivo: horario de encerramento
+2024.06.24 17:30:00   POSICAO FECHADA | ticket 2064 | motivo: horario de encerramento
+2024.06.25 17:30:00   POSICAO FECHADA | ticket 2068 | motivo: horario de encerramento
+2024.06.26 17:30:00   POSICAO FECHADA | ticket 2076 | motivo: horario de encerramento
+2024.06.27 17:30:00   POSICAO FECHADA | ticket 2082 | motivo: horario de encerramento
+2024.06.28 17:30:00   POSICAO FECHADA | ticket 2088 | motivo: horario de encerramento
+2024.07.01 17:30:00   POSICAO FECHADA | ticket 2092 | motivo: horario de encerramento
+2024.07.03 17:30:00   POSICAO FECHADA | ticket 2106 | motivo: horario de encerramento
+2024.07.04 17:30:00   POSICAO FECHADA | ticket 2110 | motivo: horario de encerramento
+2024.07.05 17:30:00   POSICAO FECHADA | ticket 2112 | motivo: horario de encerramento
+2024.07.09 17:30:00   POSICAO FECHADA | ticket 2122 | motivo: horario de encerramento
+2024.07.10 17:30:00   POSICAO FECHADA | ticket 2126 | motivo: horario de encerramento
+2024.07.11 17:30:00   POSICAO FECHADA | ticket 2130 | motivo: horario de encerramento
+2024.07.12 17:30:00   POSICAO FECHADA | ticket 2134 | motivo: horario de encerramento
+2024.07.15 17:30:00   POSICAO FECHADA | ticket 2136 | motivo: horario de encerramento
+2024.07.17 17:30:00   POSICAO FECHADA | ticket 2144 | motivo: horario de encerramento
+2024.07.18 17:30:00   POSICAO FECHADA | ticket 2152 | motivo: horario de encerramento
+2024.07.19 17:30:00   POSICAO FECHADA | ticket 2156 | motivo: horario de encerramento
+2024.07.22 17:30:00   POSICAO FECHADA | ticket 2160 | motivo: horario de encerramento
+2024.07.23 17:30:00   POSICAO FECHADA | ticket 2166 | motivo: horario de encerramento
+2024.07.24 17:30:00   POSICAO FECHADA | ticket 2170 | motivo: horario de encerramento
+2024.07.25 17:30:00   POSICAO FECHADA | ticket 2176 | motivo: horario de encerramento
+2024.07.26 17:30:00   POSICAO FECHADA | ticket 2180 | motivo: horario de encerramento
+2024.07.29 17:30:00   POSICAO FECHADA | ticket 2184 | motivo: horario de encerramento
+2024.07.30 17:30:00   POSICAO FECHADA | ticket 2188 | motivo: horario de encerramento
+2024.07.31 17:30:00   POSICAO FECHADA | ticket 2194 | motivo: horario de encerramento
+2024.08.01 17:30:00   POSICAO FECHADA | ticket 2202 | motivo: horario de encerramento
+2024.08.02 17:30:00   POSICAO FECHADA | ticket 2206 | motivo: horario de encerramento
+2024.08.05 17:30:00   POSICAO FECHADA | ticket 2208 | motivo: horario de encerramento
+2024.08.07 17:30:00   POSICAO FECHADA | ticket 2218 | motivo: horario de encerramento
+2024.08.08 17:30:00   POSICAO FECHADA | ticket 2222 | motivo: horario de encerramento
+2024.08.09 17:30:00   POSICAO FECHADA | ticket 2228 | motivo: horario de encerramento
+2024.08.12 17:30:00   POSICAO FECHADA | ticket 2232 | motivo: horario de encerramento
+2024.08.13 17:30:00   POSICAO FECHADA | ticket 2238 | motivo: horario de encerramento
+2024.08.15 17:30:00   POSICAO FECHADA | ticket 2244 | motivo: horario de encerramento
+2024.08.16 17:30:00   POSICAO FECHADA | ticket 2252 | motivo: horario de encerramento
+2024.08.20 17:30:00   POSICAO FECHADA | ticket 2262 | motivo: horario de encerramento
+2024.08.21 17:30:00   POSICAO FECHADA | ticket 2266 | motivo: horario de encerramento
+2024.08.23 17:30:00   POSICAO FECHADA | ticket 2280 | motivo: horario de encerramento
+2024.08.26 17:30:00   POSICAO FECHADA | ticket 2286 | motivo: horario de encerramento
+2024.08.28 17:30:00   POSICAO FECHADA | ticket 2302 | motivo: horario de encerramento
+2024.08.29 17:30:00   POSICAO FECHADA | ticket 2308 | motivo: horario de encerramento
+2024.09.02 17:30:00   POSICAO FECHADA | ticket 2318 | motivo: horario de encerramento
+2024.09.06 17:30:00   POSICAO FECHADA | ticket 2344 | motivo: horario de encerramento
+2024.09.10 17:30:00   POSICAO FECHADA | ticket 2356 | motivo: horario de encerramento
+2024.09.11 17:30:00   POSICAO FECHADA | ticket 2362 | motivo: horario de encerramento
+2024.09.12 17:30:00   POSICAO FECHADA | ticket 2368 | motivo: horario de encerramento
+2024.09.16 17:30:00   POSICAO FECHADA | ticket 2380 | motivo: horario de encerramento
+2024.09.19 17:30:00   POSICAO FECHADA | ticket 2400 | motivo: horario de encerramento
+2024.09.20 17:30:00   POSICAO FECHADA | ticket 2406 | motivo: horario de encerramento
+2024.09.23 17:30:00   POSICAO FECHADA | ticket 2410 | motivo: horario de encerramento
+2024.09.24 17:30:00   POSICAO FECHADA | ticket 2416 | motivo: horario de encerramento
+2024.09.25 17:30:00   POSICAO FECHADA | ticket 2422 | motivo: horario de encerramento
+2024.09.26 17:30:00   POSICAO FECHADA | ticket 2428 | motivo: horario de encerramento
+2024.09.27 17:30:00   POSICAO FECHADA | ticket 2434 | motivo: horario de encerramento
+2024.10.01 17:30:00   POSICAO FECHADA | ticket 2448 | motivo: horario de encerramento
+2024.10.02 17:30:00   POSICAO FECHADA | ticket 2456 | motivo: horario de encerramento
+2024.10.03 17:30:00   POSICAO FECHADA | ticket 2460 | motivo: horario de encerramento
+2024.10.04 17:30:00   POSICAO FECHADA | ticket 2462 | motivo: horario de encerramento
+2024.10.07 17:30:00   POSICAO FECHADA | ticket 2468 | motivo: horario de encerramento
+2024.10.08 17:30:00   POSICAO FECHADA | ticket 2474 | motivo: horario de encerramento
+2024.10.09 17:30:00   POSICAO FECHADA | ticket 2480 | motivo: horario de encerramento
+2024.10.10 17:30:00   POSICAO FECHADA | ticket 2482 | motivo: horario de encerramento
+2024.10.14 17:30:00   POSICAO FECHADA | ticket 2496 | motivo: horario de encerramento
+2024.10.15 17:30:00   POSICAO FECHADA | ticket 2502 | motivo: horario de encerramento
+2024.10.16 17:30:00   POSICAO FECHADA | ticket 2508 | motivo: horario de encerramento
+2024.10.17 17:30:00   POSICAO FECHADA | ticket 2516 | motivo: horario de encerramento
+2024.10.21 17:30:00   POSICAO FECHADA | ticket 2528 | motivo: horario de encerramento
+2024.10.22 17:30:00   POSICAO FECHADA | ticket 2534 | motivo: horario de encerramento
+2024.10.23 17:30:00   POSICAO FECHADA | ticket 2538 | motivo: horario de encerramento
+2024.10.28 17:30:00   POSICAO FECHADA | ticket 2556 | motivo: horario de encerramento
+2024.10.29 17:30:00   POSICAO FECHADA | ticket 2560 | motivo: horario de encerramento
+2024.10.30 17:30:00   POSICAO FECHADA | ticket 2566 | motivo: horario de encerramento
+2024.10.31 17:30:00   POSICAO FECHADA | ticket 2572 | motivo: horario de encerramento
+2024.11.01 17:30:00   POSICAO FECHADA | ticket 2578 | motivo: horario de encerramento
+2024.11.04 17:30:00   POSICAO FECHADA | ticket 2584 | motivo: horario de encerramento
+2024.11.05 17:30:00   POSICAO FECHADA | ticket 2590 | motivo: horario de encerramento
+2024.11.06 17:30:00   POSICAO FECHADA | ticket 2594 | motivo: horario de encerramento
+2024.11.07 17:30:00   POSICAO FECHADA | ticket 2600 | motivo: horario de encerramento
+2024.11.08 17:30:00   POSICAO FECHADA | ticket 2606 | motivo: horario de encerramento
+2024.11.11 17:30:00   POSICAO FECHADA | ticket 2608 | motivo: horario de encerramento
+2024.11.13 17:30:00   POSICAO FECHADA | ticket 2620 | motivo: horario de encerramento
+2024.11.18 17:30:00   POSICAO FECHADA | ticket 2630 | motivo: horario de encerramento
+2024.11.19 17:30:00   POSICAO FECHADA | ticket 2636 | motivo: horario de encerramento
+2024.11.22 17:30:00   POSICAO FECHADA | ticket 2650 | motivo: horario de encerramento
+2024.11.25 17:30:00   POSICAO FECHADA | ticket 2654 | motivo: horario de encerramento
+2024.11.26 17:30:00   POSICAO FECHADA | ticket 2660 | motivo: horario de encerramento
+2024.11.27 17:30:00   POSICAO FECHADA | ticket 2664 | motivo: horario de encerramento
+2024.12.02 17:30:00   POSICAO FECHADA | ticket 2676 | motivo: horario de encerramento
+2024.12.03 17:30:00   POSICAO FECHADA | ticket 2678 | motivo: horario de encerramento
+2024.12.04 17:30:00   POSICAO FECHADA | ticket 2682 | motivo: horario de encerramento
+2024.12.05 17:30:00   POSICAO FECHADA | ticket 2686 | motivo: horario de encerramento
+2024.12.06 17:30:00   POSICAO FECHADA | ticket 2692 | motivo: horario de encerramento
+2024.12.09 17:30:00   POSICAO FECHADA | ticket 2698 | motivo: horario de encerramento
+2024.12.12 17:30:00   POSICAO FECHADA | ticket 2716 | motivo: horario de encerramento
+2024.12.13 17:30:00   POSICAO FECHADA | ticket 2720 | motivo: horario de encerramento
+2024.12.16 17:30:00   POSICAO FECHADA | ticket 2724 | motivo: horario de encerramento
+2024.12.18 17:30:00   POSICAO FECHADA | ticket 2738 | motivo: horario de encerramento
+2024.12.19 17:30:00   POSICAO FECHADA | ticket 2740 | motivo: horario de encerramento
+2024.12.23 17:30:00   POSICAO FECHADA | ticket 2746 | motivo: horario de encerramento
+2024.12.27 17:30:00   POSICAO FECHADA | ticket 2758 | motivo: horario de encerramento
+2024.12.30 17:30:00   POSICAO FECHADA | ticket 2764 | motivo: horario de encerramento
+2025.01.02 17:30:00   POSICAO FECHADA | ticket 2772 | motivo: horario de encerramento
+2025.01.03 17:30:00   POSICAO FECHADA | ticket 2778 | motivo: horario de encerramento
+2025.01.06 17:30:00   POSICAO FECHADA | ticket 2782 | motivo: horario de encerramento
+2025.01.08 17:30:00   POSICAO FECHADA | ticket 2790 | motivo: horario de encerramento
+2025.01.09 17:30:00   POSICAO FECHADA | ticket 2794 | motivo: horario de encerramento
+2025.01.10 17:30:00   POSICAO FECHADA | ticket 2798 | motivo: horario de encerramento
+2025.01.13 17:30:00   POSICAO FECHADA | ticket 2802 | motivo: horario de encerramento
+2025.01.16 17:30:00   POSICAO FECHADA | ticket 2822 | motivo: horario de encerramento
+2025.01.17 17:30:00   POSICAO FECHADA | ticket 2826 | motivo: horario de encerramento
+2025.01.20 17:30:00   POSICAO FECHADA | ticket 2834 | motivo: horario de encerramento
+2025.01.21 17:30:00   POSICAO FECHADA | ticket 2840 | motivo: horario de encerramento
+2025.01.22 17:30:00   POSICAO FECHADA | ticket 2844 | motivo: horario de encerramento
+2025.01.23 17:30:00   POSICAO FECHADA | ticket 2850 | motivo: horario de encerramento
+2025.01.24 17:30:00   POSICAO FECHADA | ticket 2854 | motivo: horario de encerramento
+2025.01.27 17:30:00   POSICAO FECHADA | ticket 2862 | motivo: horario de encerramento
+2025.01.28 17:30:00   POSICAO FECHADA | ticket 2864 | motivo: horario de encerramento
+2025.01.31 17:30:00   POSICAO FECHADA | ticket 2884 | motivo: horario de encerramento
+2025.02.03 17:30:00   POSICAO FECHADA | ticket 2886 | motivo: horario de encerramento
+2025.02.04 17:30:00   POSICAO FECHADA | ticket 2892 | motivo: horario de encerramento
+2025.02.05 17:30:00   POSICAO FECHADA | ticket 2896 | motivo: horario de encerramento
+2025.02.07 17:30:00   POSICAO FECHADA | ticket 2908 | motivo: horario de encerramento
+2025.02.10 17:30:00   POSICAO FECHADA | ticket 2914 | motivo: horario de encerramento
+2025.02.11 17:30:00   POSICAO FECHADA | ticket 2918 | motivo: horario de encerramento
+2025.02.12 17:30:00   POSICAO FECHADA | ticket 2926 | motivo: horario de encerramento
+2025.02.13 17:30:00   POSICAO FECHADA | ticket 2930 | motivo: horario de encerramento
+2025.02.17 17:30:00   POSICAO FECHADA | ticket 2940 | motivo: horario de encerramento
+2025.02.19 17:30:00   POSICAO FECHADA | ticket 2952 | motivo: horario de encerramento
+2025.02.21 17:30:00   POSICAO FECHADA | ticket 2960 | motivo: horario de encerramento
+2025.02.24 17:30:00   POSICAO FECHADA | ticket 2966 | motivo: horario de encerramento
+2025.02.25 17:30:00   POSICAO FECHADA | ticket 2970 | motivo: horario de encerramento
+2025.02.26 17:30:00   POSICAO FECHADA | ticket 2974 | motivo: horario de encerramento
+2025.02.28 17:30:00   POSICAO FECHADA | ticket 2984 | motivo: horario de encerramento
+2025.03.05 17:30:00   POSICAO FECHADA | ticket 2986 | motivo: horario de encerramento
+2025.03.06 17:30:00   POSICAO FECHADA | ticket 2988 | motivo: horario de encerramento
+2025.03.07 17:30:00   POSICAO FECHADA | ticket 2996 | motivo: horario de encerramento
+2025.03.11 17:30:00   POSICAO FECHADA | ticket 3010 | motivo: horario de encerramento
+2025.03.12 17:30:00   POSICAO FECHADA | ticket 3014 | motivo: horario de encerramento
+2025.03.13 17:30:00   POSICAO FECHADA | ticket 3018 | motivo: horario de encerramento
+2025.03.14 17:30:00   POSICAO FECHADA | ticket 3026 | motivo: horario de encerramento
+2025.03.18 17:30:00   POSICAO FECHADA | ticket 3038 | motivo: horario de encerramento
+2025.03.19 17:30:00   POSICAO FECHADA | ticket 3044 | motivo: horario de encerramento
+2025.03.20 17:30:00   POSICAO FECHADA | ticket 3048 | motivo: horario de encerramento
+2025.03.21 17:30:00   POSICAO FECHADA | ticket 3054 | motivo: horario de encerramento
+2025.03.24 17:30:00   POSICAO FECHADA | ticket 3058 | motivo: horario de encerramento
+2025.03.25 17:30:00   POSICAO FECHADA | ticket 3066 | motivo: horario de encerramento
+2025.03.27 17:30:00   POSICAO FECHADA | ticket 3076 | motivo: horario de encerramento
+2025.03.31 17:30:00   POSICAO FECHADA | ticket 3090 | motivo: horario de encerramento
+2025.04.01 17:30:00   POSICAO FECHADA | ticket 3096 | motivo: horario de encerramento
+2025.04.03 12:09:40   TRAVA DIARIA | perda maxima atingida: R$ -494.40 (limite R$ -476.34, 1.50% do capital)
+2025.04.03 12:09:40   POSICAO FECHADA | ticket 3106 | motivo: perda maxima diaria
+2025.04.04 17:30:00   POSICAO FECHADA | ticket 3110 | motivo: horario de encerramento
+2025.04.07 12:41:40   TRAVA DIARIA | perda maxima atingida: R$ -474.60 (limite R$ -474.44, 1.50% do capital)
+2025.04.07 12:41:40   POSICAO FECHADA | ticket 3116 | motivo: perda maxima diaria
+2025.04.08 17:30:00   POSICAO FECHADA | ticket 3124 | motivo: horario de encerramento
+2025.04.09 17:30:00   POSICAO FECHADA | ticket 3130 | motivo: horario de encerramento
+2025.04.11 17:30:00   POSICAO FECHADA | ticket 3144 | motivo: horario de encerramento
+2025.04.15 17:30:00   POSICAO FECHADA | ticket 3156 | motivo: horario de encerramento
+2025.04.22 17:30:00   POSICAO FECHADA | ticket 3176 | motivo: horario de encerramento
+2025.04.23 17:30:00   POSICAO FECHADA | ticket 3182 | motivo: horario de encerramento
+2025.04.24 17:30:00   POSICAO FECHADA | ticket 3188 | motivo: horario de encerramento
+2025.04.28 17:30:00   POSICAO FECHADA | ticket 3198 | motivo: horario de encerramento
+2025.04.29 17:30:00   POSICAO FECHADA | ticket 3206 | motivo: horario de encerramento
+2025.04.30 17:30:00   POSICAO FECHADA | ticket 3210 | motivo: horario de encerramento
+2025.05.02 17:30:00   POSICAO FECHADA | ticket 3214 | motivo: horario de encerramento
+2025.05.05 17:30:00   POSICAO FECHADA | ticket 3220 | motivo: horario de encerramento
+2025.05.06 17:30:00   POSICAO FECHADA | ticket 3226 | motivo: horario de encerramento
+2025.05.09 17:30:00   POSICAO FECHADA | ticket 3244 | motivo: horario de encerramento
+2025.05.12 17:30:00   POSICAO FECHADA | ticket 3248 | motivo: horario de encerramento
+2025.05.14 17:30:00   POSICAO FECHADA | ticket 3258 | motivo: horario de encerramento
+2025.05.16 17:30:00   POSICAO FECHADA | ticket 3270 | motivo: horario de encerramento
+2025.05.19 17:30:00   POSICAO FECHADA | ticket 3274 | motivo: horario de encerramento
+2025.05.20 17:30:00   POSICAO FECHADA | ticket 3282 | motivo: horario de encerramento
+2025.05.21 17:30:00   POSICAO FECHADA | ticket 3288 | motivo: horario de encerramento
+2025.05.22 17:30:00   POSICAO FECHADA | ticket 3296 | motivo: horario de encerramento
+2025.05.23 17:30:00   POSICAO FECHADA | ticket 3300 | motivo: horario de encerramento
+2025.05.26 17:30:00   POSICAO FECHADA | ticket 3306 | motivo: horario de encerramento
+2025.05.27 17:30:00   POSICAO FECHADA | ticket 3314 | motivo: horario de encerramento
+2025.05.28 17:30:00   POSICAO FECHADA | ticket 3318 | motivo: horario de encerramento
+2025.05.29 17:30:00   POSICAO FECHADA | ticket 3324 | motivo: horario de encerramento
+2025.06.02 17:30:00   POSICAO FECHADA | ticket 3338 | motivo: horario de encerramento
+2025.06.03 17:30:00   POSICAO FECHADA | ticket 3344 | motivo: horario de encerramento
+2025.06.04 17:30:00   POSICAO FECHADA | ticket 3350 | motivo: horario de encerramento
+2025.06.09 17:30:00   POSICAO FECHADA | ticket 3372 | motivo: horario de encerramento
+2025.06.11 15:16:40   TRAVA DIARIA | perda maxima atingida: R$ -443.80 (limite R$ -442.31, 1.50% do capital)
+2025.06.11 15:16:40   POSICAO FECHADA | ticket 3384 | motivo: perda maxima diaria
+2025.06.12 17:30:00   POSICAO FECHADA | ticket 3392 | motivo: horario de encerramento
+2025.06.13 17:30:00   POSICAO FECHADA | ticket 3396 | motivo: horario de encerramento
+2025.06.20 17:30:00   POSICAO FECHADA | ticket 3412 | motivo: horario de encerramento
+2025.06.25 17:30:00   POSICAO FECHADA | ticket 3426 | motivo: horario de encerramento
+2025.06.26 17:30:00   POSICAO FECHADA | ticket 3430 | motivo: horario de encerramento
+2025.06.27 17:30:00   POSICAO FECHADA | ticket 3436 | motivo: horario de encerramento
+2025.06.30 17:30:00   POSICAO FECHADA | ticket 3442 | motivo: horario de encerramento
+2025.07.01 17:30:00   POSICAO FECHADA | ticket 3444 | motivo: horario de encerramento
+2025.07.02 17:30:00   POSICAO FECHADA | ticket 3452 | motivo: horario de encerramento
+2025.07.03 17:30:00   POSICAO FECHADA | ticket 3454 | motivo: horario de encerramento
+2025.07.04 17:30:00   POSICAO FECHADA | ticket 3458 | motivo: horario de encerramento
+2025.07.07 17:30:00   POSICAO FECHADA | ticket 3464 | motivo: horario de encerramento
+2025.07.08 17:30:00   POSICAO FECHADA | ticket 3468 | motivo: horario de encerramento
+2025.07.10 17:30:00   POSICAO FECHADA | ticket 3476 | motivo: horario de encerramento
+2025.07.11 17:30:00   POSICAO FECHADA | ticket 3480 | motivo: horario de encerramento
+2025.07.14 17:30:00   POSICAO FECHADA | ticket 3484 | motivo: horario de encerramento
+2025.07.16 17:30:00   POSICAO FECHADA | ticket 3496 | motivo: horario de encerramento
+2025.07.17 17:30:00   POSICAO FECHADA | ticket 3502 | motivo: horario de encerramento
+2025.07.18 17:30:00   POSICAO FECHADA | ticket 3508 | motivo: horario de encerramento
+2025.07.21 17:30:00   POSICAO FECHADA | ticket 3512 | motivo: horario de encerramento
+2025.07.22 17:30:00   POSICAO FECHADA | ticket 3518 | motivo: horario de encerramento
+2025.07.23 17:30:00   POSICAO FECHADA | ticket 3522 | motivo: horario de encerramento
+2025.07.24 17:30:00   POSICAO FECHADA | ticket 3528 | motivo: horario de encerramento
+2025.07.25 17:30:00   POSICAO FECHADA | ticket 3532 | motivo: horario de encerramento
+2025.07.29 17:30:00   POSICAO FECHADA | ticket 3544 | motivo: horario de encerramento
+2025.08.01 17:30:00   POSICAO FECHADA | ticket 3560 | motivo: horario de encerramento
+2025.08.04 17:30:00   POSICAO FECHADA | ticket 3568 | motivo: horario de encerramento
+2025.08.05 14:53:40   TRAVA DIARIA | perda maxima atingida: R$ -439.60 (limite R$ -430.48, 1.50% do capital)
+2025.08.05 14:53:40   POSICAO FECHADA | ticket 3576 | motivo: perda maxima diaria
+2025.08.06 17:30:00   POSICAO FECHADA | ticket 3582 | motivo: horario de encerramento
+2025.08.07 17:30:00   POSICAO FECHADA | ticket 3586 | motivo: horario de encerramento
+2025.08.11 17:30:00   POSICAO FECHADA | ticket 3592 | motivo: horario de encerramento
+2025.08.12 17:30:00   POSICAO FECHADA | ticket 3598 | motivo: horario de encerramento
+2025.08.13 17:30:00   POSICAO FECHADA | ticket 3600 | motivo: horario de encerramento
+2025.08.18 17:30:00   POSICAO FECHADA | ticket 3622 | motivo: horario de encerramento
+2025.08.19 17:30:00   POSICAO FECHADA | ticket 3630 | motivo: horario de encerramento
+2025.08.20 17:30:00   POSICAO FECHADA | ticket 3634 | motivo: horario de encerramento
+2025.08.21 17:30:00   POSICAO FECHADA | ticket 3638 | motivo: horario de encerramento
+2025.08.22 17:30:00   POSICAO FECHADA | ticket 3646 | motivo: horario de encerramento
+2025.08.26 17:30:00   POSICAO FECHADA | ticket 3658 | motivo: horario de encerramento
+2025.08.28 17:30:00   POSICAO FECHADA | ticket 3670 | motivo: horario de encerramento
+2025.08.29 17:30:00   POSICAO FECHADA | ticket 3676 | motivo: horario de encerramento
+2025.09.02 17:30:00   POSICAO FECHADA | ticket 3686 | motivo: horario de encerramento
+2025.09.03 17:30:00   POSICAO FECHADA | ticket 3692 | motivo: horario de encerramento
+2025.09.05 17:30:00   POSICAO FECHADA | ticket 3706 | motivo: horario de encerramento
+2025.09.09 17:30:00   POSICAO FECHADA | ticket 3722 | motivo: horario de encerramento
+2025.09.10 17:30:00   POSICAO FECHADA | ticket 3726 | motivo: horario de encerramento
+2025.09.11 17:30:00   POSICAO FECHADA | ticket 3732 | motivo: horario de encerramento
+2025.09.12 17:30:00   POSICAO FECHADA | ticket 3740 | motivo: horario de encerramento
+2025.09.15 17:30:00   POSICAO FECHADA | ticket 3746 | motivo: horario de encerramento
+2025.09.16 17:30:00   POSICAO FECHADA | ticket 3748 | motivo: horario de encerramento
+2025.09.18 17:30:00   POSICAO FECHADA | ticket 3760 | motivo: horario de encerramento
+2025.09.19 17:30:00   POSICAO FECHADA | ticket 3764 | motivo: horario de encerramento
+2025.09.23 17:30:00   POSICAO FECHADA | ticket 3776 | motivo: horario de encerramento
+2025.09.25 17:30:00   POSICAO FECHADA | ticket 3784 | motivo: horario de encerramento
+2025.09.26 17:30:00   POSICAO FECHADA | ticket 3790 | motivo: horario de encerramento
+2025.09.29 17:30:00   POSICAO FECHADA | ticket 3798 | motivo: horario de encerramento
+2025.10.01 17:30:00   POSICAO FECHADA | ticket 3814 | motivo: horario de encerramento
+2025.10.02 17:30:00   POSICAO FECHADA | ticket 3818 | motivo: horario de encerramento
+2025.10.03 17:30:00   POSICAO FECHADA | ticket 3824 | motivo: horario de encerramento
+2025.10.07 17:30:00   POSICAO FECHADA | ticket 3838 | motivo: horario de encerramento
+2025.10.08 17:30:00   POSICAO FECHADA | ticket 3846 | motivo: horario de encerramento
+2025.10.09 17:30:00   POSICAO FECHADA | ticket 3852 | motivo: horario de encerramento
+2025.10.13 17:30:00   POSICAO FECHADA | ticket 3862 | motivo: horario de encerramento
+2025.10.14 17:30:00   POSICAO FECHADA | ticket 3870 | motivo: horario de encerramento
+2025.10.17 17:30:00   POSICAO FECHADA | ticket 3892 | motivo: horario de encerramento
+2025.10.20 17:30:00   POSICAO FECHADA | ticket 3900 | motivo: horario de encerramento
+2025.10.21 17:30:00   POSICAO FECHADA | ticket 3906 | motivo: horario de encerramento
+2025.10.22 17:30:00   POSICAO FECHADA | ticket 3914 | motivo: horario de encerramento
+2025.10.24 17:30:00   POSICAO FECHADA | ticket 3926 | motivo: horario de encerramento
+2025.10.27 17:30:00   POSICAO FECHADA | ticket 3930 | motivo: horario de encerramento
+2025.10.28 17:30:00   POSICAO FECHADA | ticket 3932 | motivo: horario de encerramento
+2025.10.29 17:30:00   POSICAO FECHADA | ticket 3940 | motivo: horario de encerramento
+2025.10.30 17:30:00   POSICAO FECHADA | ticket 3944 | motivo: horario de encerramento
+2025.10.31 17:30:00   POSICAO FECHADA | ticket 3950 | motivo: horario de encerramento
+2025.11.03 17:30:00   POSICAO FECHADA | ticket 3958 | motivo: horario de encerramento
+2025.11.04 17:30:00   POSICAO FECHADA | ticket 3962 | motivo: horario de encerramento
+2025.11.06 17:30:00   POSICAO FECHADA | ticket 3974 | motivo: horario de encerramento
+2025.11.07 17:30:00   POSICAO FECHADA | ticket 3982 | motivo: horario de encerramento
+2025.11.10 17:30:00   POSICAO FECHADA | ticket 3988 | motivo: horario de encerramento
+2025.11.11 17:30:00   POSICAO FECHADA | ticket 3996 | motivo: horario de encerramento
+2025.11.13 17:30:00   POSICAO FECHADA | ticket 4006 | motivo: horario de encerramento
+2025.11.14 17:30:00   POSICAO FECHADA | ticket 4010 | motivo: horario de encerramento
+2025.11.18 17:30:00   POSICAO FECHADA | ticket 4020 | motivo: horario de encerramento
+2025.11.19 17:30:00   POSICAO FECHADA | ticket 4026 | motivo: horario de encerramento
+2025.11.21 17:30:00   POSICAO FECHADA | ticket 4030 | motivo: horario de encerramento
+2025.11.25 17:30:00   POSICAO FECHADA | ticket 4038 | motivo: horario de encerramento
+2025.11.26 17:30:00   POSICAO FECHADA | ticket 4046 | motivo: horario de encerramento
+2025.11.27 17:30:00   POSICAO FECHADA | ticket 4048 | motivo: horario de encerramento
+2025.11.28 17:30:00   POSICAO FECHADA | ticket 4054 | motivo: horario de encerramento
+2025.12.01 17:30:00   POSICAO FECHADA | ticket 4060 | motivo: horario de encerramento
+2025.12.02 17:30:00   POSICAO FECHADA | ticket 4068 | motivo: horario de encerramento
+2025.12.03 17:30:00   POSICAO FECHADA | ticket 4072 | motivo: horario de encerramento
+2025.12.08 14:45:40   TRAVA DIARIA | perda maxima atingida: R$ -444.60 (limite R$ -442.55, 1.50% do capital)
+2025.12.08 14:45:40   POSICAO FECHADA | ticket 4092 | motivo: perda maxima diaria
+2025.12.09 17:30:00   POSICAO FECHADA | ticket 4100 | motivo: horario de encerramento
+2025.12.11 17:30:00   POSICAO FECHADA | ticket 4108 | motivo: horario de encerramento
+2025.12.12 17:30:00   POSICAO FECHADA | ticket 4114 | motivo: horario de encerramento
+2025.12.15 17:30:00   POSICAO FECHADA | ticket 4122 | motivo: horario de encerramento
+2025.12.16 17:30:00   POSICAO FECHADA | ticket 4126 | motivo: horario de encerramento
+2025.12.17 17:30:00   POSICAO FECHADA | ticket 4132 | motivo: horario de encerramento
+2025.12.18 17:30:00   POSICAO FECHADA | ticket 4136 | motivo: horario de encerramento
+2025.12.19 17:30:00   POSICAO FECHADA | ticket 4144 | motivo: horario de encerramento
+2025.12.22 17:30:00   POSICAO FECHADA | ticket 4148 | motivo: horario de encerramento
+2025.12.23 17:30:00   POSICAO FECHADA | ticket 4152 | motivo: horario de encerramento
+2025.12.26 17:30:00   POSICAO FECHADA | ticket 4160 | motivo: horario de encerramento
+2025.12.30 17:30:00   POSICAO FECHADA | ticket 4170 | motivo: horario de encerramento
+2026.01.02 17:30:00   POSICAO FECHADA | ticket 4172 | motivo: horario de encerramento
+2026.01.05 17:30:00   POSICAO FECHADA | ticket 4176 | motivo: horario de encerramento
+2026.01.06 17:30:00   POSICAO FECHADA | ticket 4184 | motivo: horario de encerramento
+2026.01.07 17:30:00   POSICAO FECHADA | ticket 4190 | motivo: horario de encerramento
+2026.01.08 17:30:00   POSICAO FECHADA | ticket 4196 | motivo: horario de encerramento
+2026.01.09 17:30:00   POSICAO FECHADA | ticket 4202 | motivo: horario de encerramento
+2026.01.12 17:30:00   POSICAO FECHADA | ticket 4206 | motivo: horario de encerramento
+2026.01.13 17:30:00   POSICAO FECHADA | ticket 4214 | motivo: horario de encerramento
+2026.01.14 17:30:00   POSICAO FECHADA | ticket 4220 | motivo: horario de encerramento
+2026.01.15 17:30:00   POSICAO FECHADA | ticket 4224 | motivo: horario de encerramento
+2026.01.16 17:30:00   POSICAO FECHADA | ticket 4230 | motivo: horario de encerramento
+2026.01.19 17:30:00   POSICAO FECHADA | ticket 4236 | motivo: horario de encerramento
+2026.01.21 17:01:40   TRAVA DIARIA | ganho maximo atingido: R$ 922.80 (limite R$ 907.93, 3.00% do capital)
+2026.01.21 17:01:40   POSICAO FECHADA | ticket 4252 | motivo: ganho maximo diario
+2026.01.22 12:38:40   TRAVA DIARIA | ganho maximo atingido: R$ 961.40 (limite R$ 935.61, 3.00% do capital)
+2026.01.22 12:38:40   POSICAO FECHADA | ticket 4258 | motivo: ganho maximo diario
+2026.01.26 11:30:59   TRAVA DIARIA | perda maxima atingida: R$ -623.60 (limite R$ -485.77, 1.50% do capital)
+2026.01.29 17:30:00   POSICAO FECHADA | ticket 4286 | motivo: horario de encerramento
+2026.02.02 17:30:00   POSICAO FECHADA | ticket 4296 | motivo: horario de encerramento
+2026.02.04 17:30:00   POSICAO FECHADA | ticket 4308 | motivo: horario de encerramento
+2026.02.09 17:30:00   POSICAO FECHADA | ticket 4324 | motivo: horario de encerramento
+2026.02.11 17:30:00   POSICAO FECHADA | ticket 4336 | motivo: horario de encerramento
+2026.02.12 17:30:00   POSICAO FECHADA | ticket 4340 | motivo: horario de encerramento
+2026.02.13 17:30:00   POSICAO FECHADA | ticket 4348 | motivo: horario de encerramento
+2026.02.18 17:30:00   POSICAO FECHADA | ticket 4352 | motivo: horario de encerramento
+2026.02.19 17:30:00   POSICAO FECHADA | ticket 4356 | motivo: horario de encerramento
+2026.02.20 17:30:00   POSICAO FECHADA | ticket 4362 | motivo: horario de encerramento
+2026.02.23 17:30:00   POSICAO FECHADA | ticket 4368 | motivo: horario de encerramento
+2026.02.25 17:30:00   POSICAO FECHADA | ticket 4382 | motivo: horario de encerramento
+2026.02.27 17:30:00   POSICAO FECHADA | ticket 4394 | motivo: horario de encerramento
+2026.03.02 17:30:00   POSICAO FECHADA | ticket 4400 | motivo: horario de encerramento
+2026.03.03 11:44:40   TRAVA DIARIA | ganho maximo atingido: R$ 999.60 (limite R$ 984.97, 3.00% do capital)
+2026.03.03 11:44:40   POSICAO FECHADA | ticket 4404 | motivo: ganho maximo diario
+2026.03.04 14:02:40   TRAVA DIARIA | perda maxima atingida: R$ -514.80 (limite R$ -507.47, 1.50% do capital)
+2026.03.04 14:02:40   POSICAO FECHADA | ticket 4408 | motivo: perda maxima diaria
+2026.03.06 13:37:40   TRAVA DIARIA | perda maxima atingida: R$ -524.60 (limite R$ -508.55, 1.50% do capital)
+2026.03.06 13:37:40   POSICAO FECHADA | ticket 4420 | motivo: perda maxima diaria
+2026.03.09 14:30:40   TRAVA DIARIA | perda maxima atingida: R$ -514.20 (limite R$ -500.68, 1.50% do capital)
+2026.03.09 14:30:40   POSICAO FECHADA | ticket 4428 | motivo: perda maxima diaria
+2026.03.10 17:30:00   POSICAO FECHADA | ticket 4434 | motivo: horario de encerramento
+2026.03.11 17:30:00   POSICAO FECHADA | ticket 4440 | motivo: horario de encerramento
+2026.03.12 17:30:00   POSICAO FECHADA | ticket 4444 | motivo: horario de encerramento
+2026.03.13 17:30:00   POSICAO FECHADA | ticket 4450 | motivo: horario de encerramento
+2026.03.16 16:27:40   TRAVA DIARIA | perda maxima atingida: R$ -501.20 (limite R$ -495.40, 1.50% do capital)
+2026.03.16 16:27:40   POSICAO FECHADA | ticket 4456 | motivo: perda maxima diaria
+2026.03.17 14:41:40   TRAVA DIARIA | perda maxima atingida: R$ -494.20 (limite R$ -487.88, 1.50% do capital)
+2026.03.17 14:41:40   POSICAO FECHADA | ticket 4464 | motivo: perda maxima diaria
+2026.03.18 17:30:00   POSICAO FECHADA | ticket 4470 | motivo: horario de encerramento
+2026.03.19 17:30:00   POSICAO FECHADA | ticket 4476 | motivo: horario de encerramento
+2026.03.20 17:30:00   POSICAO FECHADA | ticket 4482 | motivo: horario de encerramento
+2026.03.23 11:01:40   TRAVA DIARIA | ganho maximo atingido: R$ 1019.40 (limite R$ 986.45, 3.00% do capital)
+2026.03.23 11:01:40   POSICAO FECHADA | ticket 4486 | motivo: ganho maximo diario
+2026.03.25 17:30:00   POSICAO FECHADA | ticket 4498 | motivo: horario de encerramento
+2026.03.26 14:00:40   TRAVA DIARIA | perda maxima atingida: R$ -508.00 (limite R$ -499.67, 1.50% do capital)
+2026.03.26 14:00:40   POSICAO FECHADA | ticket 4504 | motivo: perda maxima diaria
+2026.03.27 17:30:00   POSICAO FECHADA | ticket 4510 | motivo: horario de encerramento
+2026.03.31 13:24:40   TRAVA DIARIA | perda maxima atingida: R$ -488.20 (limite R$ -486.89, 1.50% do capital)
+2026.03.31 13:24:40   POSICAO FECHADA | ticket 4520 | motivo: perda maxima diaria
+2026.04.01 17:30:00   POSICAO FECHADA | ticket 4524 | motivo: horario de encerramento
+2026.04.02 17:30:00   POSICAO FECHADA | ticket 4532 | motivo: horario de encerramento
+2026.04.06 17:30:00   POSICAO FECHADA | ticket 4538 | motivo: horario de encerramento
+2026.04.07 15:56:40   TRAVA DIARIA | perda maxima atingida: R$ -472.00 (limite R$ -470.06, 1.50% do capital)
+2026.04.07 15:56:40   POSICAO FECHADA | ticket 4544 | motivo: perda maxima diaria
+2026.04.08 17:30:00   POSICAO FECHADA | ticket 4548 | motivo: horario de encerramento
+2026.04.09 17:30:00   POSICAO FECHADA | ticket 4554 | motivo: horario de encerramento
+2026.04.13 17:30:00   POSICAO FECHADA | ticket 4566 | motivo: horario de encerramento
+2026.04.14 17:30:00   POSICAO FECHADA | ticket 4570 | motivo: horario de encerramento
+2026.04.15 17:30:00   POSICAO FECHADA | ticket 4574 | motivo: horario de encerramento
+2026.04.16 17:30:00   POSICAO FECHADA | ticket 4582 | motivo: horario de encerramento
+2026.04.17 17:30:00   POSICAO FECHADA | ticket 4586 | motivo: horario de encerramento
+2026.04.20 17:30:00   POSICAO FECHADA | ticket 4594 | motivo: horario de encerramento
+2026.04.22 17:30:00   POSICAO FECHADA | ticket 4596 | motivo: horario de encerramento
+2026.04.23 17:30:00   POSICAO FECHADA | ticket 4602 | motivo: horario de encerramento
+2026.04.24 17:30:00   POSICAO FECHADA | ticket 4606 | motivo: horario de encerramento
+2026.04.27 17:30:00   POSICAO FECHADA | ticket 4612 | motivo: horario de encerramento
+2026.04.28 17:30:00   POSICAO FECHADA | ticket 4618 | motivo: horario de encerramento
+2026.04.30 17:30:00   POSICAO FECHADA | ticket 4628 | motivo: horario de encerramento
+2026.05.04 17:30:00   POSICAO FECHADA | ticket 4634 | motivo: horario de encerramento
+2026.05.05 17:30:00   POSICAO FECHADA | ticket 4642 | motivo: horario de encerramento
+2026.05.08 17:30:00   POSICAO FECHADA | ticket 4660 | motivo: horario de encerramento
+2026.05.11 17:30:00   POSICAO FECHADA | ticket 4666 | motivo: horario de encerramento
+2026.05.12 17:30:00   POSICAO FECHADA | ticket 4670 | motivo: horario de encerramento
+2026.05.13 17:30:00   POSICAO FECHADA | ticket 4678 | motivo: horario de encerramento
+2026.05.14 17:30:00   POSICAO FECHADA | ticket 4680 | motivo: horario de encerramento
+2026.05.15 17:30:00   POSICAO FECHADA | ticket 4686 | motivo: horario de encerramento
+2026.05.19 17:30:00   POSICAO FECHADA | ticket 4694 | motivo: horario de encerramento
+2026.05.20 17:30:00   POSICAO FECHADA | ticket 4700 | motivo: horario de encerramento
+2026.05.22 17:30:00   POSICAO FECHADA | ticket 4716 | motivo: horario de encerramento
+2026.05.25 17:30:00   POSICAO FECHADA | ticket 4722 | motivo: horario de encerramento
+2026.05.26 17:30:00   POSICAO FECHADA | ticket 4724 | motivo: horario de encerramento
+2026.05.27 17:30:00   POSICAO FECHADA | ticket 4730 | motivo: horario de encerramento
+2026.05.28 17:30:00   POSICAO FECHADA | ticket 4736 | motivo: horario de encerramento
+2026.05.29 17:30:00   POSICAO FECHADA | ticket 4742 | motivo: horario de encerramento
+2026.06.01 17:30:00   POSICAO FECHADA | ticket 4748 | motivo: horario de encerramento
+2026.06.02 17:30:00   POSICAO FECHADA | ticket 4754 | motivo: horario de encerramento
+2026.06.03 17:30:00   POSICAO FECHADA | ticket 4760 | motivo: horario de encerramento
+2026.06.10 17:30:00   POSICAO FECHADA | ticket 4782 | motivo: horario de encerramento
+2026.06.11 17:30:00   POSICAO FECHADA | ticket 4788 | motivo: horario de encerramento
+2026.06.12 17:30:00   POSICAO FECHADA | ticket 4792 | motivo: horario de encerramento
+2026.06.15 17:30:00   POSICAO FECHADA | ticket 4800 | motivo: horario de encerramento
+2026.06.17 17:30:00   POSICAO FECHADA | ticket 4816 | motivo: horario de encerramento
+2026.06.18 17:30:00   POSICAO FECHADA | ticket 4822 | motivo: horario de encerramento
+2026.06.22 17:30:00   POSICAO FECHADA | ticket 4834 | motivo: horario de encerramento
+2026.06.23 17:30:00   POSICAO FECHADA | ticket 4840 | motivo: horario de encerramento
+2026.06.26 17:30:00   POSICAO FECHADA | ticket 4858 | motivo: horario de encerramento
+2026.06.29 17:30:00   POSICAO FECHADA | ticket 4862 | motivo: horario de encerramento
+2026.07.01 17:30:00   POSICAO FECHADA | ticket 4876 | motivo: horario de encerramento
+2026.07.02 17:04:40   TRAVA DIARIA | perda maxima atingida: R$ -500.00 (limite R$ -491.81, 1.50% do capital)
+2026.07.02 17:04:40   POSICAO FECHADA | ticket 4884 | motivo: perda maxima diaria
+2026.07.03 17:30:00   POSICAO FECHADA | ticket 4888 | motivo: horario de encerramento
+2026.07.06 17:30:00   POSICAO FECHADA | ticket 4894 | motivo: horario de encerramento
+2026.07.07 17:30:00   POSICAO FECHADA | ticket 4896 | motivo: horario de encerramento
+2026.07.08 17:30:00   POSICAO FECHADA | ticket 4902 | motivo: horario de encerramento
+2026.07.09 17:30:00   POSICAO FECHADA | ticket 4908 | motivo: horario de encerramento
+2026.07.13 17:30:00   POSICAO FECHADA | ticket 4918 | motivo: horario de encerramento
+2026.07.14 17:30:00   POSICAO FECHADA | ticket 4922 | motivo: horario de encerramento
+2026.07.15 17:30:00   POSICAO FECHADA | ticket 4928 | motivo: horario de encerramento
+2026.07.21 17:30:00   POSICAO FECHADA | ticket 4954 | motivo: horario de encerramento
+2026.07.23 17:30:00   POSICAO FECHADA | ticket 4966 | motivo: horario de encerramento
+2026.07.24 17:30:00   POSICAO FECHADA | ticket 4970 | motivo: horario de encerramento
+2026.07.27 17:30:00   POSICAO FECHADA | ticket 4972 | motivo: horario de encerramento
+2026.07.28 17:30:00   POSICAO FECHADA | ticket 4980 | motivo: horario de encerramento
+2026.07.30 17:30:00   POSICAO FECHADA | ticket 4990 | motivo: horario de encerramento
+2026.07.31 17:30:00   POSICAO FECHADA | ticket 4992 | motivo: horario de encerramento
+2026.08.03 17:30:00   POSICAO FECHADA | ticket 5000 | motivo: horario de encerramento
+2026.08.04 17:30:00   POSICAO FECHADA | ticket 5008 | motivo: horario de encerramento
+2026.08.05 17:30:00   POSICAO FECHADA | ticket 5014 | motivo: horario de encerramento
+2026.08.06 17:30:00   POSICAO FECHADA | ticket 5018 | motivo: horario de encerramento
+2026.08.07 17:30:00   POSICAO FECHADA | ticket 5024 | motivo: horario de encerramento
+2026.08.10 17:30:00   POSICAO FECHADA | ticket 5028 | motivo: horario de encerramento
+2026.08.13 17:30:00   POSICAO FECHADA | ticket 5048 | motivo: horario de encerramento
+2026.08.14 17:30:00   POSICAO FECHADA | ticket 5052 | motivo: horario de encerramento
+2026.08.17 17:30:00   POSICAO FECHADA | ticket 5058 | motivo: horario de encerramento
+2026.08.18 17:30:00   POSICAO FECHADA | ticket 5062 | motivo: horario de encerramento
+2026.08.19 17:30:00   POSICAO FECHADA | ticket 5070 | motivo: horario de encerramento
+2026.08.20 17:30:00   POSICAO FECHADA | ticket 5076 | motivo: horario de encerramento
+2026.08.21 17:30:00   POSICAO FECHADA | ticket 5080 | motivo: horario de encerramento
+2026.08.24 17:30:00   POSICAO FECHADA | ticket 5086 | motivo: horario de encerramento
+2026.08.25 17:30:00   POSICAO FECHADA | ticket 5090 | motivo: horario de encerramento
+2026.08.26 17:30:00   POSICAO FECHADA | ticket 5096 | motivo: horario de encerramento
+2026.08.27 17:30:00   POSICAO FECHADA | ticket 5100 | motivo: horario de encerramento
+2026.08.28 17:30:00   POSICAO FECHADA | ticket 5108 | motivo: horario de encerramento
+2026.08.31 17:30:00   POSICAO FECHADA | ticket 5112 | motivo: horario de encerramento
+2026.09.01 17:30:00   POSICAO FECHADA | ticket 5118 | motivo: horario de encerramento
+2026.09.02 12:03:59   TRAVA DIARIA | ganho maximo atingido: R$ 1096.80 (limite R$ 1032.66, 3.00% do capital)
+2026.09.03 17:30:00   POSICAO FECHADA | ticket 5134 | motivo: horario de encerramento
+2026.09.04 17:30:00   POSICAO FECHADA | ticket 5142 | motivo: horario de encerramento
+2026.09.08 17:30:00   POSICAO FECHADA | ticket 5148 | motivo: horario de encerramento
+2026.09.10 17:30:00   POSICAO FECHADA | ticket 5158 | motivo: horario de encerramento
+2026.09.11 17:30:00   POSICAO FECHADA | ticket 5162 | motivo: horario de encerramento
+2026.09.14 17:30:00   POSICAO FECHADA | ticket 5166 | motivo: horario de encerramento
+2026.09.15 17:30:00   POSICAO FECHADA | ticket 5168 | motivo: horario de encerramento
+2026.09.16 17:30:00   POSICAO FECHADA | ticket 5176 | motivo: horario de encerramento
+2026.09.17 11:10:40   TRAVA DIARIA | perda maxima atingida: R$ -538.20 (limite R$ -536.68, 1.50% do capital)
+2026.09.17 11:10:40   POSICAO FECHADA | ticket 5182 | motivo: perda maxima diaria
+2026.09.18 17:30:00   POSICAO FECHADA | ticket 5186 | motivo: horario de encerramento
+2026.09.21 17:30:00   POSICAO FECHADA | ticket 5192 | motivo: horario de encerramento
+2026.09.22 17:30:00   POSICAO FECHADA | ticket 5196 | motivo: horario de encerramento
+2026.09.23 17:30:00   POSICAO FECHADA | ticket 5202 | motivo: horario de encerramento
+2026.09.24 17:30:00   POSICAO FECHADA | ticket 5210 | motivo: horario de encerramento
+2026.09.25 17:30:00   POSICAO FECHADA | ticket 5216 | motivo: horario de encerramento
+2026.09.28 17:30:00   POSICAO FECHADA | ticket 5220 | motivo: horario de encerramento
+2026.09.29 17:30:00   POSICAO FECHADA | ticket 5228 | motivo: horario de encerramento
+2026.09.30 17:30:00   POSICAO FECHADA | ticket 5234 | motivo: horario de encerramento
+2026.10.01 17:30:00   POSICAO FECHADA | ticket 5240 | motivo: horario de encerramento
+2026.10.05 11:22:40   TRAVA DIARIA | perda maxima atingida: R$ -581.40 (limite R$ -531.76, 1.50% do capital)
+2026.10.05 11:22:40   POSICAO FECHADA | ticket 5250 | motivo: perda maxima diaria
+2026.10.06 17:11:59   TRAVA DIARIA | perda maxima atingida: R$ -525.20 (limite R$ -523.03, 1.50% do capital)
+2026.10.07 14:09:40   TRAVA DIARIA | perda maxima atingida: R$ -529.20 (limite R$ -515.16, 1.50% do capital)
+2026.10.07 14:09:40   POSICAO FECHADA | ticket 5262 | motivo: perda maxima diaria
+2026.10.08 17:30:00   POSICAO FECHADA | ticket 5270 | motivo: horario de encerramento
+2026.10.09 17:30:00   POSICAO FECHADA | ticket 5272 | motivo: horario de encerramento
+2026.10.13 17:30:00   POSICAO FECHADA | ticket 5280 | motivo: horario de encerramento
+2026.10.14 17:30:00   POSICAO FECHADA | ticket 5286 | motivo: horario de encerramento
+2026.10.15 16:30:40   TRAVA DIARIA | perda maxima atingida: R$ -503.60 (limite R$ -499.21, 1.50% do capital)
+2026.10.15 16:30:40   POSICAO FECHADA | ticket 5294 | motivo: perda maxima diaria
+2026.10.16 17:30:00   POSICAO FECHADA | ticket 5298 | motivo: horario de encerramento
+2026.10.19 17:30:00   POSICAO FECHADA | ticket 5304 | motivo: horario de encerramento
+2026.10.20 17:30:00   POSICAO FECHADA | ticket 5308 | motivo: horario de encerramento
+2026.10.21 17:30:00   POSICAO FECHADA | ticket 5312 | motivo: horario de encerramento
+2026.10.22 17:30:00   POSICAO FECHADA | ticket 5316 | motivo: horario de encerramento
+2026.10.23 17:30:00   POSICAO FECHADA | ticket 5318 | motivo: horario de encerramento
+2026.10.26 09:39:20   TRAVA DIARIA | ganho maximo atingido: R$ 1670.40 (limite R$ 976.82, 3.00% do capital)
+2026.10.26 09:39:20   POSICAO FECHADA | ticket 5322 | motivo: ganho maximo diario
+2026.10.27 17:30:00   POSICAO FECHADA | ticket 5328 | motivo: horario de encerramento
+2026.10.28 11:41:40   TRAVA DIARIA | ganho maximo atingido: R$ 1014.80 (limite R$ 1012.86, 3.00% do capital)
+2026.10.28 11:41:40   POSICAO FECHADA | ticket 5334 | motivo: ganho maximo diario
+2026.10.29 17:30:00   POSICAO FECHADA | ticket 5338 | motivo: horario de encerramento
+2026.10.30 17:30:00   POSICAO FECHADA | ticket 5344 | motivo: horario de encerramento
+2026.10.30 18:24:59   [RESUMO] modo sem_filtro | 2672 operacoes | acerto 34.8%
+2026.10.30 18:24:59   [RESUMO] sem custos: liquido R$ 14995.80 | fator de lucro 1.108
+2026.10.30 18:24:59   [RESUMO] com R$ 3.00 por contrato: liquido R$ 6979.80 | fator de lucro 1.048 | rebaixamento R$ 4989.60 | recuperacao 1.40
+Tester	final balance 34995.80 BRL
+Tester	OnTester result 1.398869648869658
+2026.10.30 18:24:59   Cata-vento Seletivo finalizado (motivo 1).
+Tester	WIN$,M15: 2136056 ticks, 35957 bars generated. Environment synchronized in 0:00:00.249. Test passed in 0:00:02.278 (including ticks preprocessing 0:00:00.125).
+Tester	WIN$,M15: total time from login to stop testing 0:00:02.527 (including 0:00:00.249 for history data synchronization)
+Tester	1 Mb memory used including 6 Mb of history data, 64 Mb of tick data
+Tester	log file "Y:\Tester\Agent-127.0.0.1-3000\logs\20261127.log" written
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WIN$,M15 thread finished
