@@ -1,0 +1,954 @@
+Tester	expert file added: Experts\TrabalhoFinal\CataVento_Seletivo.ex5. 184178 bytes loaded
+Tester	5974 Mb available, 74 blocks set for ticks generating
+Tester	initial deposit 20000.00 BRL, leverage 1:1
+Tester	successfully initialized
+Tester	VirtualApple @ 2.50GHz, 16383 MB
+Tester	WIN$,M15 (XPMT5-DEMO): 1 minutes OHLC ticks generating
+Tester	WIN$,M15: testing of Experts\TrabalhoFinal\CataVento_Seletivo.ex5 from 2023.01.02 00:00 to 2026.10.31 00:00 started with inputs:
+Tester	  Regra de entrada (DMI / ADX)=
+Tester	  InpDMIPeriodo=12
+Tester	  InpADXMinimo=20.0
+Tester	  Saidas (em multiplos do ATR)=
+Tester	  InpATRPeriodo=14
+Tester	  InpStopATR=1.5
+Tester	  InpAlvoATR=3.0
+Tester	  InpTravaZeroAZero=true
+Tester	  InpGatilhoATR=1.5
+Tester	  Saidas fixas em pontos - SO para conferir com o Trabalho 01=
+Tester	  InpStopPontos=0.0
+Tester	  InpAlvoPontos=0.0
+Tester	  InpGatilhoPontos=0.0
+Tester	  Tamanho da posicao=
+Tester	  InpModoLote=1
+Tester	  InpLote=1.0
+Tester	  InpRiscoBasePct=0.25
+Tester	  InpRiscoFortePct=0.5
+Tester	  InpPSinalForte=0.65
+Tester	  InpLoteMaximo=5.0
+Tester	  Horarios (HH:MM, hora do servidor)=
+Tester	  InpHoraInicio=09:15
+Tester	  InpHoraFim=17:00
+Tester	  InpHoraFechamento=17:30
+Tester	  Limites diarios=
+Tester	  InpGanhoMaxDiaPct=3.0
+Tester	  InpPerdaMaxDiaPct=1.5
+Tester	  InpMaxOperacoesDia=4
+Tester	  InpMaxStopsSeguidos=3
+Tester	  Aprendizado de maquina (Random Forest)=
+Tester	  InpModoFiltro=1
+Tester	  InpCriterioRotulo=1
+Tester	  InpPregoesTreino=90
+Tester	  InpPregoesValidacao=30
+Tester	  InpPregoesExecucao=20
+Tester	  InpArvores=100
+Tester	  InpSemente=42
+Tester	  InpLimiarPadrao=0.5
+Tester	  InpFracaoPadrao=0.35
+Tester	  InpVariaveisPadrao=4
+Tester	  InpMinOperacoesVal=20
+Tester	  InpMinFatorLucroVal=1.05
+Tester	  InpCustoOperacao=3.0
+Tester	  Execucao=
+Tester	  InpMagic=20263
+Tester	  InpSimboloOrdens=
+Tester	  InpLogDetalhado=false
+Tester	  InpRotulo=16_rotulo_lucro_padrao
+2023.01.02 00:00:00   Cata-vento Seletivo iniciado | sinais em WIN$, ordens em WIN$ | DMI(12), ADX >= 20 | R$ 0.20 por ponto
+2023.01.02 00:00:00   Saidas em ATR(14): stop 1.5, alvo 3.0, trava no zero a zero apos 1.5
+2023.01.02 00:00:00   Lote POR RISCO: 0.25% do capital por operacao, 0.50% com P >= 0.65, de 1 a 5 contratos
+2023.01.02 00:00:00   Modelo PADRAO | Random Forest de 100 arvores | treino 90 + validacao 30 pregoes, retreina a cada 20
+2023.01.02 00:00:00   Rotulo do treino: LUCRO (acerto = operacao com lucro apos os custos)
+2023.01.02 00:00:00   Janela 09:15 as 17:00 | encerramento 17:30 | limites diarios +3.00% / -1.50% do capital | 4 operacoes | 3 stops seguidos
+2023.01.02 09:00:00   [CICLO 1] 2023.01.02 | 1752 candidatos em 120 pregoes (0 descartados) | y=1 em 43.2% | treino em 762 ms
+2023.01.02 09:00:00   [CICLO 1] validacao sem filtro: 73 operacoes, fator de lucro 0.72, liquido R$ -1737
+2023.01.02 09:00:00   [CICLO 1] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.01.02 09:00:00   [CICLO 1] variaveis que mais pesaram na validacao: percentil_atr (0.023), candidatos_no_dia (0.022), inclinacao_adx (0.021)
+2023.01.02 17:30:00   POSICAO FECHADA | ticket 2 | motivo: horario de encerramento
+2023.01.05 17:30:00   POSICAO FECHADA | ticket 6 | motivo: horario de encerramento
+2023.01.09 17:30:00   POSICAO FECHADA | ticket 8 | motivo: horario de encerramento
+2023.01.10 17:30:00   POSICAO FECHADA | ticket 12 | motivo: horario de encerramento
+2023.01.16 17:30:00   POSICAO FECHADA | ticket 16 | motivo: horario de encerramento
+2023.01.18 15:32:40   TRAVA DIARIA | perda maxima atingida: R$ -320.20 (limite R$ -316.16, 1.50% do capital)
+2023.01.18 15:32:40   POSICAO FECHADA | ticket 22 | motivo: perda maxima diaria
+2023.01.19 13:22:40   TRAVA DIARIA | perda maxima atingida: R$ -317.60 (limite R$ -311.35, 1.50% do capital)
+2023.01.19 13:22:40   POSICAO FECHADA | ticket 26 | motivo: perda maxima diaria
+2023.01.25 17:30:00   POSICAO FECHADA | ticket 28 | motivo: horario de encerramento
+2023.01.30 09:00:00   [CICLO 2] 2023.01.30 | 1719 candidatos em 120 pregoes (0 descartados) | y=1 em 44.3% | treino em 700 ms
+2023.01.30 09:00:00   [CICLO 2] validacao sem filtro: 81 operacoes, fator de lucro 1.08, liquido R$ 428
+2023.01.30 09:00:00   [CICLO 2] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.01.30 09:00:00   [CICLO 2] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.561
+2023.01.30 09:00:00   [CICLO 2] variaveis que mais pesaram na validacao: candidatos_no_dia (0.036), distancia_vwap (0.008), atr_sobre_preco (0.006)
+2023.01.30 17:30:00   POSICAO FECHADA | ticket 34 | motivo: horario de encerramento
+2023.01.31 17:30:00   POSICAO FECHADA | ticket 36 | motivo: horario de encerramento
+2023.02.01 17:30:00   POSICAO FECHADA | ticket 40 | motivo: horario de encerramento
+2023.02.02 17:30:00   POSICAO FECHADA | ticket 44 | motivo: horario de encerramento
+2023.02.06 17:30:00   POSICAO FECHADA | ticket 52 | motivo: horario de encerramento
+2023.02.08 17:30:00   POSICAO FECHADA | ticket 58 | motivo: horario de encerramento
+2023.02.09 17:30:00   POSICAO FECHADA | ticket 62 | motivo: horario de encerramento
+2023.02.10 17:30:00   POSICAO FECHADA | ticket 64 | motivo: horario de encerramento
+2023.02.14 17:30:00   POSICAO FECHADA | ticket 70 | motivo: horario de encerramento
+2023.02.22 17:30:00   POSICAO FECHADA | ticket 78 | motivo: horario de encerramento
+2023.02.27 13:31:40   TRAVA DIARIA | perda maxima atingida: R$ -317.40 (limite R$ -307.41, 1.50% do capital)
+2023.02.27 13:31:40   POSICAO FECHADA | ticket 88 | motivo: perda maxima diaria
+2023.03.01 09:00:00   [CICLO 3] 2023.03.01 | 1714 candidatos em 120 pregoes (0 descartados) | y=1 em 43.3% | treino em 702 ms
+2023.03.01 09:00:00   [CICLO 3] validacao sem filtro: 83 operacoes, fator de lucro 0.88, liquido R$ -707
+2023.03.01 09:00:00   [CICLO 3] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.03.01 09:00:00   [CICLO 3] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.578
+2023.03.01 09:00:00   [CICLO 3] variaveis que mais pesaram na validacao: candidatos_no_dia (0.055), gap_abertura (0.038), minutos_abertura (0.027)
+2023.03.01 17:30:00   POSICAO FECHADA | ticket 96 | motivo: horario de encerramento
+2023.03.03 17:30:00   POSICAO FECHADA | ticket 98 | motivo: horario de encerramento
+2023.03.07 17:30:00   POSICAO FECHADA | ticket 100 | motivo: horario de encerramento
+2023.03.08 17:30:00   POSICAO FECHADA | ticket 104 | motivo: horario de encerramento
+2023.03.10 17:30:00   POSICAO FECHADA | ticket 110 | motivo: horario de encerramento
+2023.03.14 17:30:00   POSICAO FECHADA | ticket 114 | motivo: horario de encerramento
+2023.03.15 13:23:40   TRAVA DIARIA | perda maxima atingida: R$ -304.60 (limite R$ -295.60, 1.50% do capital)
+2023.03.15 13:23:40   POSICAO FECHADA | ticket 118 | motivo: perda maxima diaria
+2023.03.16 17:30:00   POSICAO FECHADA | ticket 120 | motivo: horario de encerramento
+2023.03.20 17:30:00   POSICAO FECHADA | ticket 124 | motivo: horario de encerramento
+2023.03.21 17:30:00   POSICAO FECHADA | ticket 128 | motivo: horario de encerramento
+2023.03.22 17:30:00   POSICAO FECHADA | ticket 132 | motivo: horario de encerramento
+2023.03.24 17:30:00   POSICAO FECHADA | ticket 136 | motivo: horario de encerramento
+2023.03.28 17:30:00   POSICAO FECHADA | ticket 140 | motivo: horario de encerramento
+2023.03.29 09:00:00   [CICLO 4] 2023.03.29 | 1699 candidatos em 120 pregoes (0 descartados) | y=1 em 41.0% | treino em 683 ms
+2023.03.29 09:00:00   [CICLO 4] validacao sem filtro: 83 operacoes, fator de lucro 0.89, liquido R$ -621
+2023.03.29 09:00:00   [CICLO 4] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.03.29 09:00:00   [CICLO 4] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.511
+2023.03.29 09:00:00   [CICLO 4] variaveis que mais pesaram na validacao: minutos_abertura (0.041), gap_abertura (0.041), adx (0.019)
+2023.04.04 17:30:00   POSICAO FECHADA | ticket 152 | motivo: horario de encerramento
+2023.04.05 15:53:40   TRAVA DIARIA | perda maxima atingida: R$ -302.80 (limite R$ -297.88, 1.50% do capital)
+2023.04.05 15:53:40   POSICAO FECHADA | ticket 156 | motivo: perda maxima diaria
+2023.04.10 17:30:00   POSICAO FECHADA | ticket 158 | motivo: horario de encerramento
+2023.04.13 17:30:00   POSICAO FECHADA | ticket 168 | motivo: horario de encerramento
+2023.04.14 14:00:40   TRAVA DIARIA | perda maxima atingida: R$ -296.40 (limite R$ -295.89, 1.50% do capital)
+2023.04.14 14:00:40   POSICAO FECHADA | ticket 172 | motivo: perda maxima diaria
+2023.04.17 17:30:00   POSICAO FECHADA | ticket 174 | motivo: horario de encerramento
+2023.04.20 17:30:00   POSICAO FECHADA | ticket 180 | motivo: horario de encerramento
+2023.04.24 17:30:00   POSICAO FECHADA | ticket 182 | motivo: horario de encerramento
+2023.04.25 17:30:00   POSICAO FECHADA | ticket 184 | motivo: horario de encerramento
+2023.04.28 09:00:00   [CICLO 5] 2023.04.28 | 1659 candidatos em 120 pregoes (0 descartados) | y=1 em 41.0% | treino em 684 ms
+2023.04.28 09:00:00   [CICLO 5] validacao sem filtro: 84 operacoes, fator de lucro 1.18, liquido R$ 918
+2023.04.28 09:00:00   [CICLO 5] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.04.28 09:00:00   [CICLO 5] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.546
+2023.04.28 09:00:00   [CICLO 5] variaveis que mais pesaram na validacao: minutos_abertura (0.017), candidatos_no_dia (0.015), percentil_atr (0.009)
+2023.04.28 17:30:00   POSICAO FECHADA | ticket 188 | motivo: horario de encerramento
+2023.05.04 15:04:40   TRAVA DIARIA | perda maxima atingida: R$ -295.60 (limite R$ -289.16, 1.50% do capital)
+2023.05.04 15:04:40   POSICAO FECHADA | ticket 194 | motivo: perda maxima diaria
+2023.05.09 17:30:00   POSICAO FECHADA | ticket 200 | motivo: horario de encerramento
+2023.05.10 17:30:00   POSICAO FECHADA | ticket 202 | motivo: horario de encerramento
+2023.05.11 17:30:00   POSICAO FECHADA | ticket 206 | motivo: horario de encerramento
+2023.05.12 17:30:00   POSICAO FECHADA | ticket 210 | motivo: horario de encerramento
+2023.05.15 17:30:00   POSICAO FECHADA | ticket 212 | motivo: horario de encerramento
+2023.05.17 17:30:00   POSICAO FECHADA | ticket 216 | motivo: horario de encerramento
+2023.05.18 17:30:00   POSICAO FECHADA | ticket 220 | motivo: horario de encerramento
+2023.05.19 17:30:00   POSICAO FECHADA | ticket 222 | motivo: horario de encerramento
+2023.05.22 17:30:00   POSICAO FECHADA | ticket 226 | motivo: horario de encerramento
+2023.05.24 17:30:00   POSICAO FECHADA | ticket 230 | motivo: horario de encerramento
+2023.05.25 17:30:00   POSICAO FECHADA | ticket 232 | motivo: horario de encerramento
+2023.05.26 17:30:00   POSICAO FECHADA | ticket 234 | motivo: horario de encerramento
+2023.05.29 09:00:00   [CICLO 6] 2023.05.29 | 1645 candidatos em 120 pregoes (0 descartados) | y=1 em 40.9% | treino em 676 ms
+2023.05.29 09:00:00   [CICLO 6] validacao sem filtro: 84 operacoes, fator de lucro 0.70, liquido R$ -1789
+2023.05.29 09:00:00   [CICLO 6] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.05.29 09:00:00   [CICLO 6] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.580
+2023.05.29 09:00:00   [CICLO 6] variaveis que mais pesaram na validacao: retorno_4 (0.025), minutos_abertura (0.022), sentido (0.012)
+2023.05.29 17:30:00   POSICAO FECHADA | ticket 236 | motivo: horario de encerramento
+2023.06.05 17:30:00   POSICAO FECHADA | ticket 248 | motivo: horario de encerramento
+2023.06.06 17:30:00   POSICAO FECHADA | ticket 252 | motivo: horario de encerramento
+2023.06.12 17:30:00   POSICAO FECHADA | ticket 258 | motivo: horario de encerramento
+2023.06.13 17:30:00   POSICAO FECHADA | ticket 260 | motivo: horario de encerramento
+2023.06.15 17:30:00   POSICAO FECHADA | ticket 264 | motivo: horario de encerramento
+2023.06.19 17:30:00   POSICAO FECHADA | ticket 266 | motivo: horario de encerramento
+2023.06.20 17:30:00   POSICAO FECHADA | ticket 268 | motivo: horario de encerramento
+2023.06.21 17:30:00   POSICAO FECHADA | ticket 270 | motivo: horario de encerramento
+2023.06.22 17:30:00   POSICAO FECHADA | ticket 272 | motivo: horario de encerramento
+2023.06.23 17:30:00   POSICAO FECHADA | ticket 274 | motivo: horario de encerramento
+2023.06.27 09:00:00   [CICLO 7] 2023.06.27 | 1677 candidatos em 120 pregoes (0 descartados) | y=1 em 40.8% | treino em 694 ms
+2023.06.27 09:00:00   [CICLO 7] validacao sem filtro: 91 operacoes, fator de lucro 0.83, liquido R$ -880
+2023.06.27 09:00:00   [CICLO 7] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.06.27 09:00:00   [CICLO 7] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.613
+2023.06.27 09:00:00   [CICLO 7] variaveis que mais pesaram na validacao: candidatos_no_dia (0.050), sentido (0.047), minutos_abertura (0.038)
+2023.06.27 17:30:00   POSICAO FECHADA | ticket 278 | motivo: horario de encerramento
+2023.06.29 17:30:00   POSICAO FECHADA | ticket 282 | motivo: horario de encerramento
+2023.07.06 17:30:00   POSICAO FECHADA | ticket 290 | motivo: horario de encerramento
+2023.07.11 17:30:00   POSICAO FECHADA | ticket 294 | motivo: horario de encerramento
+2023.07.12 17:30:00   POSICAO FECHADA | ticket 296 | motivo: horario de encerramento
+2023.07.17 17:30:00   POSICAO FECHADA | ticket 300 | motivo: horario de encerramento
+2023.07.19 17:30:00   POSICAO FECHADA | ticket 304 | motivo: horario de encerramento
+2023.07.20 17:30:00   POSICAO FECHADA | ticket 308 | motivo: horario de encerramento
+2023.07.21 17:30:00   POSICAO FECHADA | ticket 310 | motivo: horario de encerramento
+2023.07.25 09:00:00   [CICLO 8] 2023.07.25 | 1694 candidatos em 120 pregoes (0 descartados) | y=1 em 40.9% | treino em 808 ms
+2023.07.25 09:00:00   [CICLO 8] validacao sem filtro: 86 operacoes, fator de lucro 2.11, liquido R$ 3650
+2023.07.25 09:00:00   [CICLO 8] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.07.25 09:00:00   [CICLO 8] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.592
+2023.07.25 09:00:00   [CICLO 8] variaveis que mais pesaram na validacao: amplitude_dia (0.036), diferenca_di (0.011), inclinacao_adx (0.011)
+2023.07.26 17:30:00   POSICAO FECHADA | ticket 320 | motivo: horario de encerramento
+2023.07.27 17:30:00   POSICAO FECHADA | ticket 322 | motivo: horario de encerramento
+2023.07.28 17:30:00   POSICAO FECHADA | ticket 324 | motivo: horario de encerramento
+2023.08.01 17:30:00   POSICAO FECHADA | ticket 328 | motivo: horario de encerramento
+2023.08.02 17:30:00   POSICAO FECHADA | ticket 332 | motivo: horario de encerramento
+2023.08.03 17:30:00   POSICAO FECHADA | ticket 336 | motivo: horario de encerramento
+2023.08.04 17:30:00   POSICAO FECHADA | ticket 340 | motivo: horario de encerramento
+2023.08.07 17:30:00   POSICAO FECHADA | ticket 342 | motivo: horario de encerramento
+2023.08.08 17:30:00   POSICAO FECHADA | ticket 344 | motivo: horario de encerramento
+2023.08.09 17:30:00   POSICAO FECHADA | ticket 346 | motivo: horario de encerramento
+2023.08.10 17:30:00   POSICAO FECHADA | ticket 348 | motivo: horario de encerramento
+2023.08.14 17:30:00   POSICAO FECHADA | ticket 356 | motivo: horario de encerramento
+2023.08.15 17:30:00   POSICAO FECHADA | ticket 358 | motivo: horario de encerramento
+2023.08.16 17:30:00   POSICAO FECHADA | ticket 362 | motivo: horario de encerramento
+2023.08.17 17:30:00   POSICAO FECHADA | ticket 364 | motivo: horario de encerramento
+2023.08.22 09:00:00   [CICLO 9] 2023.08.22 | 1699 candidatos em 120 pregoes (0 descartados) | y=1 em 41.1% | treino em 816 ms
+2023.08.22 09:00:00   [CICLO 9] validacao sem filtro: 75 operacoes, fator de lucro 1.54, liquido R$ 2005
+2023.08.22 09:00:00   [CICLO 9] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.08.22 09:00:00   [CICLO 9] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.576
+2023.08.22 09:00:00   [CICLO 9] variaveis que mais pesaram na validacao: posicao_no_dia (0.031), minutos_abertura (0.021), distancia_vwap (0.020)
+2023.08.22 17:30:00   POSICAO FECHADA | ticket 368 | motivo: horario de encerramento
+2023.08.28 17:30:00   POSICAO FECHADA | ticket 372 | motivo: horario de encerramento
+2023.08.29 17:30:00   POSICAO FECHADA | ticket 376 | motivo: horario de encerramento
+2023.08.30 17:30:00   POSICAO FECHADA | ticket 378 | motivo: horario de encerramento
+2023.08.31 17:30:00   POSICAO FECHADA | ticket 382 | motivo: horario de encerramento
+2023.09.01 17:30:00   POSICAO FECHADA | ticket 384 | motivo: horario de encerramento
+2023.09.06 17:30:00   POSICAO FECHADA | ticket 386 | motivo: horario de encerramento
+2023.09.08 17:30:00   POSICAO FECHADA | ticket 388 | motivo: horario de encerramento
+2023.09.11 17:30:00   POSICAO FECHADA | ticket 392 | motivo: horario de encerramento
+2023.09.12 17:30:00   POSICAO FECHADA | ticket 394 | motivo: horario de encerramento
+2023.09.13 17:30:00   POSICAO FECHADA | ticket 398 | motivo: horario de encerramento
+2023.09.15 17:30:00   POSICAO FECHADA | ticket 400 | motivo: horario de encerramento
+2023.09.18 17:30:00   POSICAO FECHADA | ticket 404 | motivo: horario de encerramento
+2023.09.19 17:30:00   POSICAO FECHADA | ticket 408 | motivo: horario de encerramento
+2023.09.20 09:00:00   [CICLO 10] 2023.09.20 | 1709 candidatos em 120 pregoes (0 descartados) | y=1 em 43.0% | treino em 709 ms
+2023.09.20 09:00:00   [CICLO 10] validacao sem filtro: 76 operacoes, fator de lucro 1.18, liquido R$ 711
+2023.09.20 09:00:00   [CICLO 10] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.09.20 09:00:00   [CICLO 10] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.515
+2023.09.20 09:00:00   [CICLO 10] variaveis que mais pesaram na validacao: minutos_abertura (0.070), posicao_no_dia (0.026), amplitude_dia (0.024)
+2023.09.20 17:30:00   POSICAO FECHADA | ticket 412 | motivo: horario de encerramento
+2023.09.21 17:30:00   POSICAO FECHADA | ticket 414 | motivo: horario de encerramento
+2023.09.22 17:30:00   POSICAO FECHADA | ticket 416 | motivo: horario de encerramento
+2023.09.26 17:30:00   POSICAO FECHADA | ticket 420 | motivo: horario de encerramento
+2023.09.28 17:30:00   POSICAO FECHADA | ticket 426 | motivo: horario de encerramento
+2023.09.29 17:30:00   POSICAO FECHADA | ticket 430 | motivo: horario de encerramento
+2023.10.02 17:30:00   POSICAO FECHADA | ticket 432 | motivo: horario de encerramento
+2023.10.03 17:30:00   POSICAO FECHADA | ticket 436 | motivo: horario de encerramento
+2023.10.04 17:30:00   POSICAO FECHADA | ticket 438 | motivo: horario de encerramento
+2023.10.06 17:30:00   POSICAO FECHADA | ticket 440 | motivo: horario de encerramento
+2023.10.09 17:30:00   POSICAO FECHADA | ticket 444 | motivo: horario de encerramento
+2023.10.10 17:30:00   POSICAO FECHADA | ticket 446 | motivo: horario de encerramento
+2023.10.11 17:30:00   POSICAO FECHADA | ticket 452 | motivo: horario de encerramento
+2023.10.16 17:30:00   POSICAO FECHADA | ticket 456 | motivo: horario de encerramento
+2023.10.17 17:30:00   POSICAO FECHADA | ticket 458 | motivo: horario de encerramento
+2023.10.18 17:30:00   POSICAO FECHADA | ticket 460 | motivo: horario de encerramento
+2023.10.19 09:00:00   [CICLO 11] 2023.10.19 | 1735 candidatos em 120 pregoes (0 descartados) | y=1 em 43.9% | treino em 708 ms
+2023.10.19 09:00:00   [CICLO 11] validacao sem filtro: 76 operacoes, fator de lucro 1.30, liquido R$ 1017
+2023.10.19 09:00:00   [CICLO 11] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.10.19 09:00:00   [CICLO 11] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.494
+2023.10.19 09:00:00   [CICLO 11] variaveis que mais pesaram na validacao: minutos_abertura (0.059), dia_semana (0.011), inclinacao_adx (0.010)
+2023.10.19 17:30:00   POSICAO FECHADA | ticket 466 | motivo: horario de encerramento
+2023.10.23 17:30:00   POSICAO FECHADA | ticket 472 | motivo: horario de encerramento
+2023.10.24 17:30:00   POSICAO FECHADA | ticket 478 | motivo: horario de encerramento
+2023.10.25 17:30:00   POSICAO FECHADA | ticket 482 | motivo: horario de encerramento
+2023.10.26 17:30:00   POSICAO FECHADA | ticket 490 | motivo: horario de encerramento
+2023.10.27 17:30:00   POSICAO FECHADA | ticket 494 | motivo: horario de encerramento
+2023.10.30 17:30:00   POSICAO FECHADA | ticket 500 | motivo: horario de encerramento
+2023.11.01 17:30:00   POSICAO FECHADA | ticket 506 | motivo: horario de encerramento
+2023.11.03 17:30:00   POSICAO FECHADA | ticket 508 | motivo: horario de encerramento
+2023.11.06 17:30:00   POSICAO FECHADA | ticket 510 | motivo: horario de encerramento
+2023.11.08 17:30:00   POSICAO FECHADA | ticket 516 | motivo: horario de encerramento
+2023.11.13 17:30:00   POSICAO FECHADA | ticket 526 | motivo: horario de encerramento
+2023.11.14 17:30:00   POSICAO FECHADA | ticket 528 | motivo: horario de encerramento
+2023.11.16 17:30:00   POSICAO FECHADA | ticket 530 | motivo: horario de encerramento
+2023.11.17 17:30:00   POSICAO FECHADA | ticket 532 | motivo: horario de encerramento
+2023.11.20 09:00:00   [CICLO 12] 2023.11.20 | 1784 candidatos em 120 pregoes (0 descartados) | y=1 em 43.5% | treino em 746 ms
+2023.11.20 09:00:00   [CICLO 12] validacao sem filtro: 97 operacoes, fator de lucro 1.13, liquido R$ 634
+2023.11.20 09:00:00   [CICLO 12] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.11.20 09:00:00   [CICLO 12] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.560
+2023.11.20 09:00:00   [CICLO 12] variaveis que mais pesaram na validacao: minutos_abertura (0.022), percentil_atr (0.016), amplitude_dia (0.016)
+2023.11.23 17:30:00   POSICAO FECHADA | ticket 546 | motivo: horario de encerramento
+2023.11.24 17:30:00   POSICAO FECHADA | ticket 548 | motivo: horario de encerramento
+2023.11.27 17:30:00   POSICAO FECHADA | ticket 552 | motivo: horario de encerramento
+2023.11.29 17:30:00   POSICAO FECHADA | ticket 554 | motivo: horario de encerramento
+2023.11.30 17:30:00   POSICAO FECHADA | ticket 556 | motivo: horario de encerramento
+2023.12.01 17:30:00   POSICAO FECHADA | ticket 558 | motivo: horario de encerramento
+2023.12.04 17:30:00   POSICAO FECHADA | ticket 560 | motivo: horario de encerramento
+2023.12.05 17:20:40   TRAVA DIARIA | perda maxima atingida: R$ -323.40 (limite R$ -317.10, 1.50% do capital)
+2023.12.05 17:20:40   POSICAO FECHADA | ticket 566 | motivo: perda maxima diaria
+2023.12.06 17:30:00   POSICAO FECHADA | ticket 568 | motivo: horario de encerramento
+2023.12.08 13:30:40   TRAVA DIARIA | perda maxima atingida: R$ -318.00 (limite R$ -311.15, 1.50% do capital)
+2023.12.08 13:30:40   POSICAO FECHADA | ticket 576 | motivo: perda maxima diaria
+2023.12.11 17:30:00   POSICAO FECHADA | ticket 578 | motivo: horario de encerramento
+2023.12.12 17:30:00   POSICAO FECHADA | ticket 582 | motivo: horario de encerramento
+2023.12.14 17:30:00   POSICAO FECHADA | ticket 586 | motivo: horario de encerramento
+2023.12.18 09:02:00   [CICLO 13] 2023.12.18 | 1758 candidatos em 120 pregoes (0 descartados) | y=1 em 42.0% | treino em 728 ms
+2023.12.18 09:02:00   [CICLO 13] validacao sem filtro: 95 operacoes, fator de lucro 1.23, liquido R$ 809
+2023.12.18 09:02:00   [CICLO 13] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2023.12.18 09:02:00   [CICLO 13] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.546
+2023.12.18 09:02:00   [CICLO 13] variaveis que mais pesaram na validacao: amplitude_dia (0.030), minutos_abertura (0.012), atr_sobre_preco (0.011)
+2023.12.21 17:30:00   POSICAO FECHADA | ticket 590 | motivo: horario de encerramento
+2024.01.02 17:30:00   POSICAO FECHADA | ticket 594 | motivo: horario de encerramento
+2024.01.03 17:30:00   POSICAO FECHADA | ticket 598 | motivo: horario de encerramento
+2024.01.04 17:30:00   POSICAO FECHADA | ticket 602 | motivo: horario de encerramento
+2024.01.05 17:30:00   POSICAO FECHADA | ticket 606 | motivo: horario de encerramento
+2024.01.11 17:30:00   POSICAO FECHADA | ticket 612 | motivo: horario de encerramento
+2024.01.15 17:30:00   POSICAO FECHADA | ticket 616 | motivo: horario de encerramento
+2024.01.16 17:30:00   POSICAO FECHADA | ticket 618 | motivo: horario de encerramento
+2024.01.18 09:00:00   [CICLO 14] 2024.01.18 | 1755 candidatos em 120 pregoes (0 descartados) | y=1 em 39.6% | treino em 899 ms
+2024.01.18 09:00:00   [CICLO 14] validacao sem filtro: 90 operacoes, fator de lucro 1.01, liquido R$ 43
+2024.01.18 09:00:00   [CICLO 14] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.01.18 09:00:00   [CICLO 14] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.443
+2024.01.18 09:00:00   [CICLO 14] variaveis que mais pesaram na validacao: percentil_atr (0.024), gap_abertura (0.020), atr_sobre_preco (0.013)
+2024.01.18 17:30:00   POSICAO FECHADA | ticket 626 | motivo: horario de encerramento
+2024.01.19 17:30:00   POSICAO FECHADA | ticket 632 | motivo: horario de encerramento
+2024.01.22 17:30:00   POSICAO FECHADA | ticket 638 | motivo: horario de encerramento
+2024.01.23 17:30:00   POSICAO FECHADA | ticket 642 | motivo: horario de encerramento
+2024.01.24 17:30:00   POSICAO FECHADA | ticket 646 | motivo: horario de encerramento
+2024.01.25 17:30:00   POSICAO FECHADA | ticket 648 | motivo: horario de encerramento
+2024.01.26 17:30:00   POSICAO FECHADA | ticket 652 | motivo: horario de encerramento
+2024.01.29 17:30:00   POSICAO FECHADA | ticket 654 | motivo: horario de encerramento
+2024.02.01 14:15:40   TRAVA DIARIA | perda maxima atingida: R$ -323.80 (limite R$ -322.12, 1.50% do capital)
+2024.02.01 14:15:40   POSICAO FECHADA | ticket 666 | motivo: perda maxima diaria
+2024.02.05 17:30:00   POSICAO FECHADA | ticket 670 | motivo: horario de encerramento
+2024.02.06 17:30:00   POSICAO FECHADA | ticket 672 | motivo: horario de encerramento
+2024.02.08 17:30:00   POSICAO FECHADA | ticket 676 | motivo: horario de encerramento
+2024.02.09 17:30:00   POSICAO FECHADA | ticket 678 | motivo: horario de encerramento
+2024.02.14 17:30:00   POSICAO FECHADA | ticket 680 | motivo: horario de encerramento
+2024.02.15 17:30:00   POSICAO FECHADA | ticket 682 | motivo: horario de encerramento
+2024.02.16 17:30:00   POSICAO FECHADA | ticket 684 | motivo: horario de encerramento
+2024.02.19 09:00:00   [CICLO 15] 2024.02.19 | 1777 candidatos em 120 pregoes (0 descartados) | y=1 em 39.0% | treino em 1036 ms
+2024.02.19 09:00:00   [CICLO 15] validacao sem filtro: 80 operacoes, fator de lucro 1.49, liquido R$ 1699
+2024.02.19 09:00:00   [CICLO 15] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.02.19 09:00:00   [CICLO 15] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.646
+2024.02.19 09:00:00   [CICLO 15] variaveis que mais pesaram na validacao: percentil_atr (0.035), atr_sobre_preco (0.021), dia_semana (0.021)
+2024.02.19 17:30:00   POSICAO FECHADA | ticket 686 | motivo: horario de encerramento
+2024.02.26 17:30:00   POSICAO FECHADA | ticket 700 | motivo: horario de encerramento
+2024.02.27 17:30:00   POSICAO FECHADA | ticket 702 | motivo: horario de encerramento
+2024.02.29 17:30:00   POSICAO FECHADA | ticket 714 | motivo: horario de encerramento
+2024.03.05 17:30:00   POSICAO FECHADA | ticket 726 | motivo: horario de encerramento
+2024.03.06 17:30:00   POSICAO FECHADA | ticket 730 | motivo: horario de encerramento
+2024.03.07 17:30:00   POSICAO FECHADA | ticket 732 | motivo: horario de encerramento
+2024.03.08 17:30:00   POSICAO FECHADA | ticket 736 | motivo: horario de encerramento
+2024.03.12 17:30:00   POSICAO FECHADA | ticket 744 | motivo: horario de encerramento
+2024.03.13 17:30:00   POSICAO FECHADA | ticket 746 | motivo: horario de encerramento
+2024.03.18 09:00:00   [CICLO 16] 2024.03.18 | 1780 candidatos em 120 pregoes (0 descartados) | y=1 em 36.3% | treino em 1012 ms
+2024.03.18 09:00:00   [CICLO 16] validacao sem filtro: 83 operacoes, fator de lucro 0.97, liquido R$ -127
+2024.03.18 09:00:00   [CICLO 16] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.03.18 09:00:00   [CICLO 16] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.563
+2024.03.18 09:00:00   [CICLO 16] variaveis que mais pesaram na validacao: dia_semana (0.054), percentil_atr (0.033), gap_abertura (0.028)
+2024.03.18 17:30:00   POSICAO FECHADA | ticket 756 | motivo: horario de encerramento
+2024.03.20 17:30:00   POSICAO FECHADA | ticket 764 | motivo: horario de encerramento
+2024.03.21 17:30:00   POSICAO FECHADA | ticket 766 | motivo: horario de encerramento
+2024.03.26 17:30:00   POSICAO FECHADA | ticket 774 | motivo: horario de encerramento
+2024.04.02 17:30:00   POSICAO FECHADA | ticket 786 | motivo: horario de encerramento
+2024.04.08 17:30:00   POSICAO FECHADA | ticket 806 | motivo: horario de encerramento
+2024.04.09 17:30:00   POSICAO FECHADA | ticket 810 | motivo: horario de encerramento
+2024.04.10 17:30:00   POSICAO FECHADA | ticket 812 | motivo: horario de encerramento
+2024.04.12 17:30:00   POSICAO FECHADA | ticket 818 | motivo: horario de encerramento
+2024.04.16 09:00:00   [CICLO 17] 2024.04.16 | 1823 candidatos em 120 pregoes (0 descartados) | y=1 em 36.2% | treino em 1029 ms
+2024.04.16 09:00:00   [CICLO 17] validacao sem filtro: 88 operacoes, fator de lucro 1.03, liquido R$ 117
+2024.04.16 09:00:00   [CICLO 17] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.04.16 09:00:00   [CICLO 17] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.543
+2024.04.16 09:00:00   [CICLO 17] variaveis que mais pesaram na validacao: percentil_atr (0.018), dia_semana (0.017), minutos_abertura (0.012)
+2024.04.16 17:30:00   POSICAO FECHADA | ticket 830 | motivo: horario de encerramento
+2024.04.17 17:30:00   POSICAO FECHADA | ticket 834 | motivo: horario de encerramento
+2024.04.18 17:30:00   POSICAO FECHADA | ticket 838 | motivo: horario de encerramento
+2024.04.22 17:30:00   POSICAO FECHADA | ticket 844 | motivo: horario de encerramento
+2024.04.24 17:30:00   POSICAO FECHADA | ticket 854 | motivo: horario de encerramento
+2024.04.25 17:30:00   POSICAO FECHADA | ticket 858 | motivo: horario de encerramento
+2024.04.26 17:30:00   POSICAO FECHADA | ticket 862 | motivo: horario de encerramento
+2024.04.30 17:30:00   POSICAO FECHADA | ticket 868 | motivo: horario de encerramento
+2024.05.03 17:30:00   POSICAO FECHADA | ticket 870 | motivo: horario de encerramento
+2024.05.06 17:30:00   POSICAO FECHADA | ticket 874 | motivo: horario de encerramento
+2024.05.08 17:30:00   POSICAO FECHADA | ticket 878 | motivo: horario de encerramento
+2024.05.09 17:30:00   POSICAO FECHADA | ticket 882 | motivo: horario de encerramento
+2024.05.10 17:30:00   POSICAO FECHADA | ticket 886 | motivo: horario de encerramento
+2024.05.14 17:30:00   POSICAO FECHADA | ticket 894 | motivo: horario de encerramento
+2024.05.15 09:00:00   [CICLO 18] 2024.05.15 | 1781 candidatos em 120 pregoes (0 descartados) | y=1 em 34.4% | treino em 996 ms
+2024.05.15 09:00:00   [CICLO 18] validacao sem filtro: 88 operacoes, fator de lucro 1.13, liquido R$ 448
+2024.05.15 09:00:00   [CICLO 18] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.05.15 09:00:00   [CICLO 18] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.439
+2024.05.15 09:00:00   [CICLO 18] variaveis que mais pesaram na validacao: distancia_vwap (0.018), gap_abertura (0.015), sentido (0.014)
+2024.05.15 12:29:40   TRAVA DIARIA | perda maxima atingida: R$ -349.00 (limite R$ -311.26, 1.50% do capital)
+2024.05.15 12:29:40   POSICAO FECHADA | ticket 898 | motivo: perda maxima diaria
+2024.05.17 17:30:00   POSICAO FECHADA | ticket 902 | motivo: horario de encerramento
+2024.05.21 17:30:00   POSICAO FECHADA | ticket 908 | motivo: horario de encerramento
+2024.05.22 17:30:00   POSICAO FECHADA | ticket 912 | motivo: horario de encerramento
+2024.05.23 17:30:00   POSICAO FECHADA | ticket 914 | motivo: horario de encerramento
+2024.05.24 17:30:00   POSICAO FECHADA | ticket 916 | motivo: horario de encerramento
+2024.05.27 17:30:00   POSICAO FECHADA | ticket 918 | motivo: horario de encerramento
+2024.05.28 17:30:00   POSICAO FECHADA | ticket 922 | motivo: horario de encerramento
+2024.05.31 17:30:00   POSICAO FECHADA | ticket 926 | motivo: horario de encerramento
+2024.06.04 17:30:00   POSICAO FECHADA | ticket 934 | motivo: horario de encerramento
+2024.06.05 17:30:00   POSICAO FECHADA | ticket 938 | motivo: horario de encerramento
+2024.06.06 17:30:00   POSICAO FECHADA | ticket 942 | motivo: horario de encerramento
+2024.06.11 17:30:00   POSICAO FECHADA | ticket 948 | motivo: horario de encerramento
+2024.06.12 17:30:00   POSICAO FECHADA | ticket 952 | motivo: horario de encerramento
+2024.06.13 09:00:00   [CICLO 19] 2024.06.13 | 1778 candidatos em 120 pregoes (0 descartados) | y=1 em 36.8% | treino em 1022 ms
+2024.06.13 09:00:00   [CICLO 19] validacao sem filtro: 82 operacoes, fator de lucro 1.04, liquido R$ 114
+2024.06.13 09:00:00   [CICLO 19] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.06.13 09:00:00   [CICLO 19] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.495
+2024.06.13 09:00:00   [CICLO 19] variaveis que mais pesaram na validacao: dia_semana (0.022), distancia_vwap (0.021), minutos_abertura (0.020)
+2024.06.18 17:30:00   POSICAO FECHADA | ticket 966 | motivo: horario de encerramento
+2024.06.19 17:30:00   POSICAO FECHADA | ticket 972 | motivo: horario de encerramento
+2024.06.20 17:30:00   POSICAO FECHADA | ticket 974 | motivo: horario de encerramento
+2024.06.21 17:30:00   POSICAO FECHADA | ticket 976 | motivo: horario de encerramento
+2024.06.24 17:30:00   POSICAO FECHADA | ticket 978 | motivo: horario de encerramento
+2024.06.25 17:30:00   POSICAO FECHADA | ticket 980 | motivo: horario de encerramento
+2024.06.26 17:30:00   POSICAO FECHADA | ticket 988 | motivo: horario de encerramento
+2024.06.27 17:30:00   POSICAO FECHADA | ticket 990 | motivo: horario de encerramento
+2024.07.01 17:30:00   POSICAO FECHADA | ticket 994 | motivo: horario de encerramento
+2024.07.02 17:30:00   POSICAO FECHADA | ticket 998 | motivo: horario de encerramento
+2024.07.04 17:30:00   POSICAO FECHADA | ticket 1004 | motivo: horario de encerramento
+2024.07.05 17:30:00   POSICAO FECHADA | ticket 1006 | motivo: horario de encerramento
+2024.07.08 17:30:00   POSICAO FECHADA | ticket 1012 | motivo: horario de encerramento
+2024.07.09 17:30:00   POSICAO FECHADA | ticket 1014 | motivo: horario de encerramento
+2024.07.11 09:00:00   [CICLO 20] 2024.07.11 | 1744 candidatos em 120 pregoes (0 descartados) | y=1 em 36.8% | treino em 1027 ms
+2024.07.11 09:00:00   [CICLO 20] validacao sem filtro: 82 operacoes, fator de lucro 0.61, liquido R$ -1748
+2024.07.11 09:00:00   [CICLO 20] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.07.11 09:00:00   [CICLO 20] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.481
+2024.07.11 09:00:00   [CICLO 20] variaveis que mais pesaram na validacao: minutos_abertura (0.026), distancia_vwap (0.021), atr_sobre_preco (0.011)
+2024.07.11 17:30:00   POSICAO FECHADA | ticket 1016 | motivo: horario de encerramento
+2024.07.12 17:30:00   POSICAO FECHADA | ticket 1018 | motivo: horario de encerramento
+2024.07.15 17:30:00   POSICAO FECHADA | ticket 1020 | motivo: horario de encerramento
+2024.07.16 17:30:00   POSICAO FECHADA | ticket 1022 | motivo: horario de encerramento
+2024.07.17 17:30:00   POSICAO FECHADA | ticket 1024 | motivo: horario de encerramento
+2024.07.18 17:30:00   POSICAO FECHADA | ticket 1028 | motivo: horario de encerramento
+2024.07.19 17:30:00   POSICAO FECHADA | ticket 1030 | motivo: horario de encerramento
+2024.07.22 17:30:00   POSICAO FECHADA | ticket 1032 | motivo: horario de encerramento
+2024.07.23 17:30:00   POSICAO FECHADA | ticket 1034 | motivo: horario de encerramento
+2024.07.24 17:30:00   POSICAO FECHADA | ticket 1038 | motivo: horario de encerramento
+2024.07.25 17:30:00   POSICAO FECHADA | ticket 1040 | motivo: horario de encerramento
+2024.07.29 17:30:00   POSICAO FECHADA | ticket 1046 | motivo: horario de encerramento
+2024.08.01 17:30:00   POSICAO FECHADA | ticket 1056 | motivo: horario de encerramento
+2024.08.02 17:30:00   POSICAO FECHADA | ticket 1058 | motivo: horario de encerramento
+2024.08.05 17:30:00   POSICAO FECHADA | ticket 1060 | motivo: horario de encerramento
+2024.08.08 09:00:00   [CICLO 21] 2024.08.08 | 1727 candidatos em 120 pregoes (0 descartados) | y=1 em 37.8% | treino em 1006 ms
+2024.08.08 09:00:00   [CICLO 21] validacao sem filtro: 72 operacoes, fator de lucro 1.15, liquido R$ 435
+2024.08.08 09:00:00   [CICLO 21] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.08.08 09:00:00   [CICLO 21] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.508
+2024.08.08 09:00:00   [CICLO 21] variaveis que mais pesaram na validacao: minutos_abertura (0.038), percentil_atr (0.022), dia_semana (0.019)
+2024.08.08 17:30:00   POSICAO FECHADA | ticket 1068 | motivo: horario de encerramento
+2024.08.09 17:30:00   POSICAO FECHADA | ticket 1072 | motivo: horario de encerramento
+2024.08.12 17:30:00   POSICAO FECHADA | ticket 1074 | motivo: horario de encerramento
+2024.08.13 17:30:00   POSICAO FECHADA | ticket 1078 | motivo: horario de encerramento
+2024.08.15 17:30:00   POSICAO FECHADA | ticket 1082 | motivo: horario de encerramento
+2024.08.16 17:30:00   POSICAO FECHADA | ticket 1084 | motivo: horario de encerramento
+2024.08.20 17:30:00   POSICAO FECHADA | ticket 1088 | motivo: horario de encerramento
+2024.08.21 17:30:00   POSICAO FECHADA | ticket 1092 | motivo: horario de encerramento
+2024.08.26 17:30:00   POSICAO FECHADA | ticket 1100 | motivo: horario de encerramento
+2024.08.28 17:30:00   POSICAO FECHADA | ticket 1108 | motivo: horario de encerramento
+2024.09.02 17:30:00   POSICAO FECHADA | ticket 1114 | motivo: horario de encerramento
+2024.09.05 09:00:00   [CICLO 22] 2024.09.05 | 1742 candidatos em 120 pregoes (0 descartados) | y=1 em 40.9% | treino em 838 ms
+2024.09.05 09:00:00   [CICLO 22] validacao sem filtro: 82 operacoes, fator de lucro 1.73, liquido R$ 1968
+2024.09.05 09:00:00   [CICLO 22] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.09.05 09:00:00   [CICLO 22] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.571
+2024.09.05 09:00:00   [CICLO 22] variaveis que mais pesaram na validacao: posicao_no_dia (0.039), dia_semana (0.020), percentil_atr (0.014)
+2024.09.05 17:30:00   POSICAO FECHADA | ticket 1122 | motivo: horario de encerramento
+2024.09.09 17:30:00   POSICAO FECHADA | ticket 1126 | motivo: horario de encerramento
+2024.09.11 17:30:00   POSICAO FECHADA | ticket 1130 | motivo: horario de encerramento
+2024.09.16 17:30:00   POSICAO FECHADA | ticket 1138 | motivo: horario de encerramento
+2024.09.18 17:30:00   POSICAO FECHADA | ticket 1140 | motivo: horario de encerramento
+2024.09.19 17:30:00   POSICAO FECHADA | ticket 1142 | motivo: horario de encerramento
+2024.09.20 17:30:00   POSICAO FECHADA | ticket 1146 | motivo: horario de encerramento
+2024.09.24 17:30:00   POSICAO FECHADA | ticket 1150 | motivo: horario de encerramento
+2024.09.25 17:30:00   POSICAO FECHADA | ticket 1154 | motivo: horario de encerramento
+2024.09.26 17:30:00   POSICAO FECHADA | ticket 1158 | motivo: horario de encerramento
+2024.09.30 17:30:00   POSICAO FECHADA | ticket 1162 | motivo: horario de encerramento
+2024.10.02 17:30:00   POSICAO FECHADA | ticket 1166 | motivo: horario de encerramento
+2024.10.03 09:00:00   [CICLO 23] 2024.10.03 | 1712 candidatos em 120 pregoes (0 descartados) | y=1 em 40.0% | treino em 899 ms
+2024.10.03 09:00:00   [CICLO 23] validacao sem filtro: 95 operacoes, fator de lucro 0.96, liquido R$ -195
+2024.10.03 09:00:00   [CICLO 23] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.10.03 09:00:00   [CICLO 23] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.573
+2024.10.03 09:00:00   [CICLO 23] variaveis que mais pesaram na validacao: percentil_atr (0.034), candidatos_no_dia (0.028), sentido (0.019)
+2024.10.03 17:30:00   POSICAO FECHADA | ticket 1170 | motivo: horario de encerramento
+2024.10.04 17:30:00   POSICAO FECHADA | ticket 1172 | motivo: horario de encerramento
+2024.10.07 17:30:00   POSICAO FECHADA | ticket 1176 | motivo: horario de encerramento
+2024.10.08 17:30:00   POSICAO FECHADA | ticket 1178 | motivo: horario de encerramento
+2024.10.09 17:30:00   POSICAO FECHADA | ticket 1182 | motivo: horario de encerramento
+2024.10.11 17:30:00   POSICAO FECHADA | ticket 1190 | motivo: horario de encerramento
+2024.10.14 17:30:00   POSICAO FECHADA | ticket 1194 | motivo: horario de encerramento
+2024.10.15 17:30:00   POSICAO FECHADA | ticket 1196 | motivo: horario de encerramento
+2024.10.16 17:30:00   POSICAO FECHADA | ticket 1202 | motivo: horario de encerramento
+2024.10.17 17:30:00   POSICAO FECHADA | ticket 1206 | motivo: horario de encerramento
+2024.10.21 17:30:00   POSICAO FECHADA | ticket 1212 | motivo: horario de encerramento
+2024.10.22 17:30:00   POSICAO FECHADA | ticket 1218 | motivo: horario de encerramento
+2024.10.23 17:30:00   POSICAO FECHADA | ticket 1222 | motivo: horario de encerramento
+2024.10.24 14:10:40   TRAVA DIARIA | perda maxima atingida: R$ -334.40 (limite R$ -330.87, 1.50% do capital)
+2024.10.24 14:10:40   POSICAO FECHADA | ticket 1228 | motivo: perda maxima diaria
+2024.10.25 13:39:40   TRAVA DIARIA | perda maxima atingida: R$ -330.40 (limite R$ -325.85, 1.50% do capital)
+2024.10.25 13:39:40   POSICAO FECHADA | ticket 1234 | motivo: perda maxima diaria
+2024.10.28 17:30:00   POSICAO FECHADA | ticket 1236 | motivo: horario de encerramento
+2024.10.29 17:30:00   POSICAO FECHADA | ticket 1240 | motivo: horario de encerramento
+2024.10.30 17:30:00   POSICAO FECHADA | ticket 1244 | motivo: horario de encerramento
+2024.10.31 09:00:00   [CICLO 24] 2024.10.31 | 1697 candidatos em 120 pregoes (0 descartados) | y=1 em 41.7% | treino em 712 ms
+2024.10.31 09:00:00   [CICLO 24] validacao sem filtro: 85 operacoes, fator de lucro 0.65, liquido R$ -1584
+2024.10.31 09:00:00   [CICLO 24] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.10.31 09:00:00   [CICLO 24] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.616
+2024.10.31 09:00:00   [CICLO 24] variaveis que mais pesaram na validacao: candidatos_no_dia (0.029), percentil_atr (0.019), minutos_abertura (0.018)
+2024.10.31 17:30:00   POSICAO FECHADA | ticket 1246 | motivo: horario de encerramento
+2024.11.01 17:30:00   POSICAO FECHADA | ticket 1248 | motivo: horario de encerramento
+2024.11.05 17:30:00   POSICAO FECHADA | ticket 1254 | motivo: horario de encerramento
+2024.11.06 17:30:00   POSICAO FECHADA | ticket 1256 | motivo: horario de encerramento
+2024.11.11 17:30:00   POSICAO FECHADA | ticket 1266 | motivo: horario de encerramento
+2024.11.12 17:30:00   POSICAO FECHADA | ticket 1268 | motivo: horario de encerramento
+2024.11.19 17:30:00   POSICAO FECHADA | ticket 1272 | motivo: horario de encerramento
+2024.11.22 17:30:00   POSICAO FECHADA | ticket 1278 | motivo: horario de encerramento
+2024.11.25 17:30:00   POSICAO FECHADA | ticket 1280 | motivo: horario de encerramento
+2024.11.26 17:30:00   POSICAO FECHADA | ticket 1282 | motivo: horario de encerramento
+2024.11.27 17:30:00   POSICAO FECHADA | ticket 1284 | motivo: horario de encerramento
+2024.11.29 15:36:40   TRAVA DIARIA | perda maxima atingida: R$ -342.00 (limite R$ -335.37, 1.50% do capital)
+2024.11.29 15:36:40   POSICAO FECHADA | ticket 1290 | motivo: perda maxima diaria
+2024.12.02 09:00:00   [CICLO 25] 2024.12.02 | 1713 candidatos em 120 pregoes (0 descartados) | y=1 em 41.9% | treino em 702 ms
+2024.12.02 09:00:00   [CICLO 25] validacao sem filtro: 84 operacoes, fator de lucro 0.72, liquido R$ -1339
+2024.12.02 09:00:00   [CICLO 25] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2024.12.02 09:00:00   [CICLO 25] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.577
+2024.12.02 09:00:00   [CICLO 25] variaveis que mais pesaram na validacao: adx (0.025), amplitude_dia (0.022), gap_abertura (0.020)
+2024.12.02 17:30:00   POSICAO FECHADA | ticket 1292 | motivo: horario de encerramento
+2024.12.04 17:30:00   POSICAO FECHADA | ticket 1296 | motivo: horario de encerramento
+2024.12.06 17:30:00   POSICAO FECHADA | ticket 1300 | motivo: horario de encerramento
+2024.12.09 17:30:00   POSICAO FECHADA | ticket 1302 | motivo: horario de encerramento
+2024.12.12 16:16:40   TRAVA DIARIA | ganho maximo atingido: R$ 665.40 (limite R$ 658.72, 3.00% do capital)
+2024.12.12 16:16:40   POSICAO FECHADA | ticket 1306 | motivo: ganho maximo diario
+2024.12.13 17:30:00   POSICAO FECHADA | ticket 1310 | motivo: horario de encerramento
+2024.12.17 17:30:00   POSICAO FECHADA | ticket 1312 | motivo: horario de encerramento
+2024.12.23 17:30:00   POSICAO FECHADA | ticket 1318 | motivo: horario de encerramento
+2024.12.26 17:30:00   POSICAO FECHADA | ticket 1324 | motivo: horario de encerramento
+2024.12.27 17:30:00   POSICAO FECHADA | ticket 1326 | motivo: horario de encerramento
+2024.12.30 17:30:00   POSICAO FECHADA | ticket 1330 | motivo: horario de encerramento
+2025.01.03 09:00:00   [CICLO 26] 2025.01.03 | 1728 candidatos em 120 pregoes (0 descartados) | y=1 em 42.8% | treino em 707 ms
+2025.01.03 09:00:00   [CICLO 26] validacao sem filtro: 78 operacoes, fator de lucro 1.13, liquido R$ 502
+2025.01.03 09:00:00   [CICLO 26] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.01.03 09:00:00   [CICLO 26] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.596
+2025.01.03 09:00:00   [CICLO 26] variaveis que mais pesaram na validacao: amplitude_dia (0.023), diferenca_di (0.020), volume_relativo (0.012)
+2025.01.03 17:30:00   POSICAO FECHADA | ticket 1334 | motivo: horario de encerramento
+2025.01.09 17:30:00   POSICAO FECHADA | ticket 1342 | motivo: horario de encerramento
+2025.01.10 17:30:00   POSICAO FECHADA | ticket 1344 | motivo: horario de encerramento
+2025.01.14 17:30:00   POSICAO FECHADA | ticket 1350 | motivo: horario de encerramento
+2025.01.16 17:30:00   POSICAO FECHADA | ticket 1352 | motivo: horario de encerramento
+2025.01.20 17:30:00   POSICAO FECHADA | ticket 1356 | motivo: horario de encerramento
+2025.01.21 17:30:00   POSICAO FECHADA | ticket 1358 | motivo: horario de encerramento
+2025.01.23 17:30:00   POSICAO FECHADA | ticket 1362 | motivo: horario de encerramento
+2025.01.24 17:30:00   POSICAO FECHADA | ticket 1366 | motivo: horario de encerramento
+2025.01.27 17:30:00   POSICAO FECHADA | ticket 1370 | motivo: horario de encerramento
+2025.01.30 17:30:00   POSICAO FECHADA | ticket 1378 | motivo: horario de encerramento
+2025.01.31 09:00:00   [CICLO 27] 2025.01.31 | 1756 candidatos em 120 pregoes (0 descartados) | y=1 em 42.7% | treino em 725 ms
+2025.01.31 09:00:00   [CICLO 27] validacao sem filtro: 79 operacoes, fator de lucro 1.47, liquido R$ 1557
+2025.01.31 09:00:00   [CICLO 27] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.01.31 09:00:00   [CICLO 27] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.584
+2025.01.31 09:00:00   [CICLO 27] variaveis que mais pesaram na validacao: percentil_atr (0.028), diferenca_di (0.026), atr_sobre_preco (0.010)
+2025.01.31 17:30:00   POSICAO FECHADA | ticket 1380 | motivo: horario de encerramento
+2025.02.06 17:30:00   POSICAO FECHADA | ticket 1384 | motivo: horario de encerramento
+2025.02.10 17:30:00   POSICAO FECHADA | ticket 1390 | motivo: horario de encerramento
+2025.02.11 17:30:00   POSICAO FECHADA | ticket 1394 | motivo: horario de encerramento
+2025.02.14 17:30:00   POSICAO FECHADA | ticket 1404 | motivo: horario de encerramento
+2025.02.18 17:30:00   POSICAO FECHADA | ticket 1408 | motivo: horario de encerramento
+2025.02.19 17:30:00   POSICAO FECHADA | ticket 1414 | motivo: horario de encerramento
+2025.02.21 17:30:00   POSICAO FECHADA | ticket 1418 | motivo: horario de encerramento
+2025.02.24 17:30:00   POSICAO FECHADA | ticket 1422 | motivo: horario de encerramento
+2025.02.25 17:30:00   POSICAO FECHADA | ticket 1426 | motivo: horario de encerramento
+2025.02.26 17:30:00   POSICAO FECHADA | ticket 1428 | motivo: horario de encerramento
+2025.02.28 09:00:00   [CICLO 28] 2025.02.28 | 1714 candidatos em 120 pregoes (0 descartados) | y=1 em 42.0% | treino em 815 ms
+2025.02.28 09:00:00   [CICLO 28] validacao sem filtro: 78 operacoes, fator de lucro 1.44, liquido R$ 1446
+2025.02.28 09:00:00   [CICLO 28] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.02.28 09:00:00   [CICLO 28] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.701
+2025.02.28 09:00:00   [CICLO 28] variaveis que mais pesaram na validacao: atr_sobre_preco (0.040), percentil_atr (0.034), inclinacao_adx (0.024)
+2025.02.28 17:30:00   POSICAO FECHADA | ticket 1434 | motivo: horario de encerramento
+2025.03.05 17:30:00   POSICAO FECHADA | ticket 1436 | motivo: horario de encerramento
+2025.03.06 17:30:00   POSICAO FECHADA | ticket 1438 | motivo: horario de encerramento
+2025.03.07 17:30:00   POSICAO FECHADA | ticket 1446 | motivo: horario de encerramento
+2025.03.13 17:30:00   POSICAO FECHADA | ticket 1454 | motivo: horario de encerramento
+2025.03.14 17:30:00   POSICAO FECHADA | ticket 1458 | motivo: horario de encerramento
+2025.03.18 17:30:00   POSICAO FECHADA | ticket 1464 | motivo: horario de encerramento
+2025.03.20 17:30:00   POSICAO FECHADA | ticket 1468 | motivo: horario de encerramento
+2025.03.21 17:30:00   POSICAO FECHADA | ticket 1470 | motivo: horario de encerramento
+2025.03.24 17:30:00   POSICAO FECHADA | ticket 1474 | motivo: horario de encerramento
+2025.04.01 09:00:00   [CICLO 29] 2025.04.01 | 1708 candidatos em 120 pregoes (0 descartados) | y=1 em 42.3% | treino em 704 ms
+2025.04.01 09:00:00   [CICLO 29] validacao sem filtro: 81 operacoes, fator de lucro 1.49, liquido R$ 1642
+2025.04.01 09:00:00   [CICLO 29] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.04.01 09:00:00   [CICLO 29] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.479
+2025.04.01 09:00:00   [CICLO 29] variaveis que mais pesaram na validacao: inclinacao_adx (0.022), gap_abertura (0.016), percentil_atr (0.012)
+2025.04.03 12:01:40   TRAVA DIARIA | perda maxima atingida: R$ -409.60 (limite R$ -389.75, 1.50% do capital)
+2025.04.03 12:01:40   POSICAO FECHADA | ticket 1488 | motivo: perda maxima diaria
+2025.04.07 17:30:00   POSICAO FECHADA | ticket 1490 | motivo: horario de encerramento
+2025.04.08 17:30:00   POSICAO FECHADA | ticket 1498 | motivo: horario de encerramento
+2025.04.09 17:30:00   POSICAO FECHADA | ticket 1504 | motivo: horario de encerramento
+2025.04.10 17:30:00   POSICAO FECHADA | ticket 1512 | motivo: horario de encerramento
+2025.04.11 13:00:20   TRAVA DIARIA | perda maxima atingida: R$ -388.00 (limite R$ -387.49, 1.50% do capital)
+2025.04.11 13:00:20   POSICAO FECHADA | ticket 1518 | motivo: perda maxima diaria
+2025.04.14 17:30:00   POSICAO FECHADA | ticket 1520 | motivo: horario de encerramento
+2025.04.15 17:30:00   POSICAO FECHADA | ticket 1522 | motivo: horario de encerramento
+2025.04.22 17:30:00   POSICAO FECHADA | ticket 1532 | motivo: horario de encerramento
+2025.04.24 17:30:00   POSICAO FECHADA | ticket 1534 | motivo: horario de encerramento
+2025.04.29 17:30:00   POSICAO FECHADA | ticket 1536 | motivo: horario de encerramento
+2025.04.30 17:30:00   POSICAO FECHADA | ticket 1538 | motivo: horario de encerramento
+2025.05.02 09:00:00   [CICLO 30] 2025.05.02 | 1694 candidatos em 120 pregoes (0 descartados) | y=1 em 40.9% | treino em 687 ms
+2025.05.02 09:00:00   [CICLO 30] validacao sem filtro: 90 operacoes, fator de lucro 0.58, liquido R$ -2566
+2025.05.02 09:00:00   [CICLO 30] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.05.02 09:00:00   [CICLO 30] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.661
+2025.05.02 09:00:00   [CICLO 30] variaveis que mais pesaram na validacao: minutos_abertura (0.032), amplitude_dia (0.028), gap_abertura (0.014)
+2025.05.02 17:30:00   POSICAO FECHADA | ticket 1540 | motivo: horario de encerramento
+2025.05.06 17:30:00   POSICAO FECHADA | ticket 1542 | motivo: horario de encerramento
+2025.05.12 17:30:00   POSICAO FECHADA | ticket 1544 | motivo: horario de encerramento
+2025.05.13 17:30:00   POSICAO FECHADA | ticket 1548 | motivo: horario de encerramento
+2025.05.16 17:30:00   POSICAO FECHADA | ticket 1552 | motivo: horario de encerramento
+2025.05.19 17:30:00   POSICAO FECHADA | ticket 1554 | motivo: horario de encerramento
+2025.05.23 17:30:00   POSICAO FECHADA | ticket 1562 | motivo: horario de encerramento
+2025.05.26 17:30:00   POSICAO FECHADA | ticket 1564 | motivo: horario de encerramento
+2025.05.27 17:30:00   POSICAO FECHADA | ticket 1566 | motivo: horario de encerramento
+2025.05.28 17:30:00   POSICAO FECHADA | ticket 1568 | motivo: horario de encerramento
+2025.05.30 09:00:00   [CICLO 31] 2025.05.30 | 1686 candidatos em 120 pregoes (0 descartados) | y=1 em 40.3% | treino em 688 ms
+2025.05.30 09:00:00   [CICLO 31] validacao sem filtro: 88 operacoes, fator de lucro 0.84, liquido R$ -694
+2025.05.30 09:00:00   [CICLO 31] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.05.30 09:00:00   [CICLO 31] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.529
+2025.05.30 09:00:00   [CICLO 31] variaveis que mais pesaram na validacao: atr_sobre_preco (0.023), candidatos_no_dia (0.022), adx (0.017)
+2025.06.02 17:30:00   POSICAO FECHADA | ticket 1576 | motivo: horario de encerramento
+2025.06.03 17:30:00   POSICAO FECHADA | ticket 1578 | motivo: horario de encerramento
+2025.06.04 17:30:00   POSICAO FECHADA | ticket 1580 | motivo: horario de encerramento
+2025.06.09 17:30:00   POSICAO FECHADA | ticket 1592 | motivo: horario de encerramento
+2025.06.11 17:30:00   POSICAO FECHADA | ticket 1600 | motivo: horario de encerramento
+2025.06.12 17:30:00   POSICAO FECHADA | ticket 1602 | motivo: horario de encerramento
+2025.06.24 17:30:00   POSICAO FECHADA | ticket 1616 | motivo: horario de encerramento
+2025.06.25 17:30:00   POSICAO FECHADA | ticket 1620 | motivo: horario de encerramento
+2025.06.26 17:30:00   POSICAO FECHADA | ticket 1622 | motivo: horario de encerramento
+2025.06.27 17:30:00   POSICAO FECHADA | ticket 1624 | motivo: horario de encerramento
+2025.06.30 09:00:00   [CICLO 32] 2025.06.30 | 1706 candidatos em 120 pregoes (0 descartados) | y=1 em 38.7% | treino em 867 ms
+2025.06.30 09:00:00   [CICLO 32] validacao sem filtro: 85 operacoes, fator de lucro 0.71, liquido R$ -1426
+2025.06.30 09:00:00   [CICLO 32] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.06.30 09:00:00   [CICLO 32] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.462
+2025.06.30 09:00:00   [CICLO 32] variaveis que mais pesaram na validacao: percentil_atr (0.041), retorno_4 (0.020), gap_abertura (0.014)
+2025.06.30 17:30:00   POSICAO FECHADA | ticket 1630 | motivo: horario de encerramento
+2025.07.01 17:30:00   POSICAO FECHADA | ticket 1632 | motivo: horario de encerramento
+2025.07.02 17:30:00   POSICAO FECHADA | ticket 1636 | motivo: horario de encerramento
+2025.07.03 17:30:00   POSICAO FECHADA | ticket 1638 | motivo: horario de encerramento
+2025.07.07 17:30:00   POSICAO FECHADA | ticket 1644 | motivo: horario de encerramento
+2025.07.08 17:30:00   POSICAO FECHADA | ticket 1646 | motivo: horario de encerramento
+2025.07.10 17:30:00   POSICAO FECHADA | ticket 1650 | motivo: horario de encerramento
+2025.07.11 17:30:00   POSICAO FECHADA | ticket 1654 | motivo: horario de encerramento
+2025.07.14 17:30:00   POSICAO FECHADA | ticket 1658 | motivo: horario de encerramento
+2025.07.15 17:30:00   POSICAO FECHADA | ticket 1662 | motivo: horario de encerramento
+2025.07.16 17:30:00   POSICAO FECHADA | ticket 1668 | motivo: horario de encerramento
+2025.07.17 17:30:00   POSICAO FECHADA | ticket 1672 | motivo: horario de encerramento
+2025.07.18 17:30:00   POSICAO FECHADA | ticket 1676 | motivo: horario de encerramento
+2025.07.21 17:30:00   POSICAO FECHADA | ticket 1680 | motivo: horario de encerramento
+2025.07.22 17:30:00   POSICAO FECHADA | ticket 1682 | motivo: horario de encerramento
+2025.07.23 17:30:00   POSICAO FECHADA | ticket 1684 | motivo: horario de encerramento
+2025.07.24 17:30:00   POSICAO FECHADA | ticket 1690 | motivo: horario de encerramento
+2025.07.25 17:30:00   POSICAO FECHADA | ticket 1692 | motivo: horario de encerramento
+2025.07.28 09:00:00   [CICLO 33] 2025.07.28 | 1693 candidatos em 120 pregoes (0 descartados) | y=1 em 37.0% | treino em 977 ms
+2025.07.28 09:00:00   [CICLO 33] validacao sem filtro: 70 operacoes, fator de lucro 1.04, liquido R$ 122
+2025.07.28 09:00:00   [CICLO 33] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.07.28 09:00:00   [CICLO 33] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.579
+2025.07.28 09:00:00   [CICLO 33] variaveis que mais pesaram na validacao: amplitude_dia (0.027), atr_sobre_preco (0.026), percentil_atr (0.016)
+2025.07.29 17:30:00   POSICAO FECHADA | ticket 1698 | motivo: horario de encerramento
+2025.07.30 15:03:40   TRAVA DIARIA | perda maxima atingida: R$ -377.20 (limite R$ -372.36, 1.50% do capital)
+2025.07.30 15:03:40   POSICAO FECHADA | ticket 1704 | motivo: perda maxima diaria
+2025.08.01 17:30:00   POSICAO FECHADA | ticket 1712 | motivo: horario de encerramento
+2025.08.04 17:30:00   POSICAO FECHADA | ticket 1718 | motivo: horario de encerramento
+2025.08.06 17:30:00   POSICAO FECHADA | ticket 1726 | motivo: horario de encerramento
+2025.08.07 17:30:00   POSICAO FECHADA | ticket 1728 | motivo: horario de encerramento
+2025.08.13 17:30:00   POSICAO FECHADA | ticket 1738 | motivo: horario de encerramento
+2025.08.14 17:30:00   POSICAO FECHADA | ticket 1744 | motivo: horario de encerramento
+2025.08.15 17:30:00   POSICAO FECHADA | ticket 1750 | motivo: horario de encerramento
+2025.08.18 17:30:00   POSICAO FECHADA | ticket 1752 | motivo: horario de encerramento
+2025.08.19 17:30:00   POSICAO FECHADA | ticket 1758 | motivo: horario de encerramento
+2025.08.20 17:30:00   POSICAO FECHADA | ticket 1760 | motivo: horario de encerramento
+2025.08.22 17:30:00   POSICAO FECHADA | ticket 1768 | motivo: horario de encerramento
+2025.08.25 09:02:00   [CICLO 34] 2025.08.25 | 1692 candidatos em 120 pregoes (0 descartados) | y=1 em 35.6% | treino em 980 ms
+2025.08.25 09:02:00   [CICLO 34] validacao sem filtro: 83 operacoes, fator de lucro 0.96, liquido R$ -157
+2025.08.25 09:02:00   [CICLO 34] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.08.25 09:02:00   [CICLO 34] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.543
+2025.08.25 09:02:00   [CICLO 34] variaveis que mais pesaram na validacao: posicao_no_dia (0.010), minutos_abertura (0.007), retorno_1 (0.007)
+2025.08.25 17:30:00   POSICAO FECHADA | ticket 1774 | motivo: horario de encerramento
+2025.08.29 17:30:00   POSICAO FECHADA | ticket 1784 | motivo: horario de encerramento
+2025.09.03 17:30:00   POSICAO FECHADA | ticket 1794 | motivo: horario de encerramento
+2025.09.05 17:30:00   POSICAO FECHADA | ticket 1802 | motivo: horario de encerramento
+2025.09.08 17:30:00   POSICAO FECHADA | ticket 1806 | motivo: horario de encerramento
+2025.09.10 17:30:00   POSICAO FECHADA | ticket 1812 | motivo: horario de encerramento
+2025.09.11 17:30:00   POSICAO FECHADA | ticket 1816 | motivo: horario de encerramento
+2025.09.12 17:30:00   POSICAO FECHADA | ticket 1820 | motivo: horario de encerramento
+2025.09.15 17:30:00   POSICAO FECHADA | ticket 1824 | motivo: horario de encerramento
+2025.09.22 09:00:00   [CICLO 35] 2025.09.22 | 1702 candidatos em 120 pregoes (0 descartados) | y=1 em 34.4% | treino em 952 ms
+2025.09.22 09:00:00   [CICLO 35] validacao sem filtro: 90 operacoes, fator de lucro 1.40, liquido R$ 1357
+2025.09.22 09:00:00   [CICLO 35] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.09.22 09:00:00   [CICLO 35] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.561
+2025.09.22 09:00:00   [CICLO 35] variaveis que mais pesaram na validacao: minutos_abertura (0.021), percentil_atr (0.018), candidatos_no_dia (0.015)
+2025.09.22 17:30:00   POSICAO FECHADA | ticket 1828 | motivo: horario de encerramento
+2025.09.23 17:30:00   POSICAO FECHADA | ticket 1830 | motivo: horario de encerramento
+2025.09.24 17:30:00   POSICAO FECHADA | ticket 1832 | motivo: horario de encerramento
+2025.09.26 17:30:00   POSICAO FECHADA | ticket 1836 | motivo: horario de encerramento
+2025.09.29 17:30:00   POSICAO FECHADA | ticket 1840 | motivo: horario de encerramento
+2025.09.30 17:30:00   POSICAO FECHADA | ticket 1846 | motivo: horario de encerramento
+2025.10.01 17:30:00   POSICAO FECHADA | ticket 1852 | motivo: horario de encerramento
+2025.10.02 17:30:00   POSICAO FECHADA | ticket 1854 | motivo: horario de encerramento
+2025.10.03 17:30:00   POSICAO FECHADA | ticket 1856 | motivo: horario de encerramento
+2025.10.07 17:30:00   POSICAO FECHADA | ticket 1864 | motivo: horario de encerramento
+2025.10.08 17:30:00   POSICAO FECHADA | ticket 1868 | motivo: horario de encerramento
+2025.10.09 17:30:00   POSICAO FECHADA | ticket 1870 | motivo: horario de encerramento
+2025.10.10 17:30:00   POSICAO FECHADA | ticket 1874 | motivo: horario de encerramento
+2025.10.15 17:30:00   POSICAO FECHADA | ticket 1882 | motivo: horario de encerramento
+2025.10.17 17:30:00   POSICAO FECHADA | ticket 1890 | motivo: horario de encerramento
+2025.10.20 09:00:00   [CICLO 36] 2025.10.20 | 1739 candidatos em 120 pregoes (0 descartados) | y=1 em 35.3% | treino em 997 ms
+2025.10.20 09:00:00   [CICLO 36] validacao sem filtro: 95 operacoes, fator de lucro 0.64, liquido R$ -1685
+2025.10.20 09:00:00   [CICLO 36] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.10.20 09:00:00   [CICLO 36] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.509
+2025.10.20 09:00:00   [CICLO 36] variaveis que mais pesaram na validacao: percentil_atr (0.032), gap_abertura (0.030), minutos_abertura (0.026)
+2025.10.20 17:30:00   POSICAO FECHADA | ticket 1898 | motivo: horario de encerramento
+2025.10.21 17:30:00   POSICAO FECHADA | ticket 1900 | motivo: horario de encerramento
+2025.10.22 17:30:00   POSICAO FECHADA | ticket 1904 | motivo: horario de encerramento
+2025.10.24 17:30:00   POSICAO FECHADA | ticket 1908 | motivo: horario de encerramento
+2025.10.28 17:30:00   POSICAO FECHADA | ticket 1910 | motivo: horario de encerramento
+2025.10.29 17:30:00   POSICAO FECHADA | ticket 1912 | motivo: horario de encerramento
+2025.10.30 17:30:00   POSICAO FECHADA | ticket 1916 | motivo: horario de encerramento
+2025.10.31 17:30:00   POSICAO FECHADA | ticket 1918 | motivo: horario de encerramento
+2025.11.03 17:30:00   POSICAO FECHADA | ticket 1922 | motivo: horario de encerramento
+2025.11.04 17:30:00   POSICAO FECHADA | ticket 1924 | motivo: horario de encerramento
+2025.11.07 17:30:00   POSICAO FECHADA | ticket 1928 | motivo: horario de encerramento
+2025.11.11 17:30:00   POSICAO FECHADA | ticket 1934 | motivo: horario de encerramento
+2025.11.13 17:30:00   POSICAO FECHADA | ticket 1940 | motivo: horario de encerramento
+2025.11.17 09:03:00   [CICLO 37] 2025.11.17 | 1746 candidatos em 120 pregoes (0 descartados) | y=1 em 33.8% | treino em 959 ms
+2025.11.17 09:03:00   [CICLO 37] validacao sem filtro: 94 operacoes, fator de lucro 0.79, liquido R$ -875
+2025.11.17 09:03:00   [CICLO 37] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.11.17 09:03:00   [CICLO 37] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.630
+2025.11.17 09:03:00   [CICLO 37] variaveis que mais pesaram na validacao: adx (0.041), inclinacao_adx (0.033), amplitude_dia (0.026)
+2025.11.19 17:30:00   POSICAO FECHADA | ticket 1948 | motivo: horario de encerramento
+2025.11.25 17:30:00   POSICAO FECHADA | ticket 1954 | motivo: horario de encerramento
+2025.11.28 17:30:00   POSICAO FECHADA | ticket 1964 | motivo: horario de encerramento
+2025.12.01 17:30:00   POSICAO FECHADA | ticket 1966 | motivo: horario de encerramento
+2025.12.03 17:30:00   POSICAO FECHADA | ticket 1970 | motivo: horario de encerramento
+2025.12.04 17:30:00   POSICAO FECHADA | ticket 1976 | motivo: horario de encerramento
+2025.12.05 13:45:40   TRAVA DIARIA | perda maxima atingida: R$ -439.40 (limite R$ -370.95, 1.50% do capital)
+2025.12.05 13:45:40   POSICAO FECHADA | ticket 1982 | motivo: perda maxima diaria
+2025.12.09 17:30:00   POSICAO FECHADA | ticket 1984 | motivo: horario de encerramento
+2025.12.12 16:00:40   TRAVA DIARIA | perda maxima atingida: R$ -370.80 (limite R$ -368.85, 1.50% do capital)
+2025.12.12 16:00:40   POSICAO FECHADA | ticket 1996 | motivo: perda maxima diaria
+2025.12.15 17:30:00   POSICAO FECHADA | ticket 2002 | motivo: horario de encerramento
+2025.12.16 09:03:00   [CICLO 38] 2025.12.16 | 1764 candidatos em 120 pregoes (0 descartados) | y=1 em 36.0% | treino em 994 ms
+2025.12.16 09:03:00   [CICLO 38] validacao sem filtro: 86 operacoes, fator de lucro 1.01, liquido R$ 26
+2025.12.16 09:03:00   [CICLO 38] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2025.12.16 09:03:00   [CICLO 38] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.532
+2025.12.16 09:03:00   [CICLO 38] variaveis que mais pesaram na validacao: gap_abertura (0.055), posicao_no_dia (0.029), amplitude_dia (0.011)
+2025.12.16 17:30:00   POSICAO FECHADA | ticket 2004 | motivo: horario de encerramento
+2025.12.17 17:30:00   POSICAO FECHADA | ticket 2006 | motivo: horario de encerramento
+2025.12.18 17:30:00   POSICAO FECHADA | ticket 2008 | motivo: horario de encerramento
+2025.12.19 17:30:00   POSICAO FECHADA | ticket 2012 | motivo: horario de encerramento
+2025.12.22 17:30:00   POSICAO FECHADA | ticket 2014 | motivo: horario de encerramento
+2025.12.23 17:30:00   POSICAO FECHADA | ticket 2016 | motivo: horario de encerramento
+2025.12.30 17:30:00   POSICAO FECHADA | ticket 2028 | motivo: horario de encerramento
+2026.01.02 17:30:00   POSICAO FECHADA | ticket 2030 | motivo: horario de encerramento
+2026.01.06 17:30:00   POSICAO FECHADA | ticket 2038 | motivo: horario de encerramento
+2026.01.07 17:30:00   POSICAO FECHADA | ticket 2040 | motivo: horario de encerramento
+2026.01.08 17:30:00   POSICAO FECHADA | ticket 2042 | motivo: horario de encerramento
+2026.01.09 17:30:00   POSICAO FECHADA | ticket 2046 | motivo: horario de encerramento
+2026.01.13 17:30:00   POSICAO FECHADA | ticket 2050 | motivo: horario de encerramento
+2026.01.14 17:30:00   POSICAO FECHADA | ticket 2054 | motivo: horario de encerramento
+2026.01.15 17:30:00   POSICAO FECHADA | ticket 2056 | motivo: horario de encerramento
+2026.01.16 17:30:00   POSICAO FECHADA | ticket 2058 | motivo: horario de encerramento
+2026.01.19 09:00:00   [CICLO 39] 2026.01.19 | 1731 candidatos em 120 pregoes (0 descartados) | y=1 em 35.9% | treino em 973 ms
+2026.01.19 09:00:00   [CICLO 39] validacao sem filtro: 86 operacoes, fator de lucro 1.18, liquido R$ 708
+2026.01.19 09:00:00   [CICLO 39] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.01.19 09:00:00   [CICLO 39] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.456
+2026.01.19 09:00:00   [CICLO 39] variaveis que mais pesaram na validacao: atr_sobre_preco (0.018), volume_relativo (0.009), adx (0.007)
+2026.01.19 17:30:00   POSICAO FECHADA | ticket 2060 | motivo: horario de encerramento
+2026.01.20 17:30:00   POSICAO FECHADA | ticket 2066 | motivo: horario de encerramento
+2026.01.21 17:30:00   POSICAO FECHADA | ticket 2072 | motivo: horario de encerramento
+2026.01.22 16:33:40   TRAVA DIARIA | perda maxima atingida: R$ -396.00 (limite R$ -375.81, 1.50% do capital)
+2026.01.22 16:33:40   POSICAO FECHADA | ticket 2078 | motivo: perda maxima diaria
+2026.01.27 17:30:00   POSICAO FECHADA | ticket 2086 | motivo: horario de encerramento
+2026.01.28 16:49:40   TRAVA DIARIA | perda maxima atingida: R$ -386.20 (limite R$ -370.63, 1.50% do capital)
+2026.01.28 16:49:40   POSICAO FECHADA | ticket 2090 | motivo: perda maxima diaria
+2026.01.29 17:30:00   POSICAO FECHADA | ticket 2096 | motivo: horario de encerramento
+2026.02.02 17:30:00   POSICAO FECHADA | ticket 2104 | motivo: horario de encerramento
+2026.02.06 17:20:59   TRAVA DIARIA | perda maxima atingida: R$ -374.20 (limite R$ -372.01, 1.50% do capital)
+2026.02.11 17:30:00   POSICAO FECHADA | ticket 2136 | motivo: horario de encerramento
+2026.02.12 17:30:00   POSICAO FECHADA | ticket 2138 | motivo: horario de encerramento
+2026.02.13 17:30:00   POSICAO FECHADA | ticket 2144 | motivo: horario de encerramento
+2026.02.18 13:00:00   [CICLO 40] 2026.02.18 | 1777 candidatos em 120 pregoes (0 descartados) | y=1 em 35.6% | treino em 1002 ms
+2026.02.18 13:00:00   [CICLO 40] validacao sem filtro: 88 operacoes, fator de lucro 1.29, liquido R$ 1560
+2026.02.18 13:00:00   [CICLO 40] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.02.18 13:00:00   [CICLO 40] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.464
+2026.02.18 13:00:00   [CICLO 40] variaveis que mais pesaram na validacao: atr_sobre_preco (0.022), percentil_atr (0.019), amplitude_dia (0.018)
+2026.02.18 17:30:00   POSICAO FECHADA | ticket 2148 | motivo: horario de encerramento
+2026.02.19 17:30:00   POSICAO FECHADA | ticket 2152 | motivo: horario de encerramento
+2026.02.20 17:30:00   POSICAO FECHADA | ticket 2156 | motivo: horario de encerramento
+2026.02.23 17:30:00   POSICAO FECHADA | ticket 2160 | motivo: horario de encerramento
+2026.02.25 15:09:40   TRAVA DIARIA | perda maxima atingida: R$ -382.80 (limite R$ -377.12, 1.50% do capital)
+2026.02.25 15:09:40   POSICAO FECHADA | ticket 2172 | motivo: perda maxima diaria
+2026.02.27 17:30:00   POSICAO FECHADA | ticket 2180 | motivo: horario de encerramento
+2026.03.02 17:30:00   POSICAO FECHADA | ticket 2182 | motivo: horario de encerramento
+2026.03.04 17:30:00   POSICAO FECHADA | ticket 2186 | motivo: horario de encerramento
+2026.03.06 17:30:00   POSICAO FECHADA | ticket 2190 | motivo: horario de encerramento
+2026.03.10 17:30:00   POSICAO FECHADA | ticket 2196 | motivo: horario de encerramento
+2026.03.11 17:30:00   POSICAO FECHADA | ticket 2200 | motivo: horario de encerramento
+2026.03.12 17:30:00   POSICAO FECHADA | ticket 2202 | motivo: horario de encerramento
+2026.03.16 17:30:00   POSICAO FECHADA | ticket 2206 | motivo: horario de encerramento
+2026.03.17 11:25:40   TRAVA DIARIA | perda maxima atingida: R$ -362.60 (limite R$ -361.46, 1.50% do capital)
+2026.03.17 11:25:40   POSICAO FECHADA | ticket 2212 | motivo: perda maxima diaria
+2026.03.18 09:02:00   [CICLO 41] 2026.03.18 | 1793 candidatos em 120 pregoes (0 descartados) | y=1 em 36.0% | treino em 1037 ms
+2026.03.18 09:02:00   [CICLO 41] validacao sem filtro: 82 operacoes, fator de lucro 0.98, liquido R$ -156
+2026.03.18 09:02:00   [CICLO 41] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.03.18 09:02:00   [CICLO 41] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.565
+2026.03.18 09:02:00   [CICLO 41] variaveis que mais pesaram na validacao: dia_semana (0.047), amplitude_dia (0.047), gap_abertura (0.030)
+2026.03.18 17:30:00   POSICAO FECHADA | ticket 2218 | motivo: horario de encerramento
+2026.03.19 17:30:00   POSICAO FECHADA | ticket 2220 | motivo: horario de encerramento
+2026.03.23 17:30:00   POSICAO FECHADA | ticket 2222 | motivo: horario de encerramento
+2026.03.24 15:00:40   TRAVA DIARIA | perda maxima atingida: R$ -424.40 (limite R$ -366.17, 1.50% do capital)
+2026.03.24 15:00:40   POSICAO FECHADA | ticket 2226 | motivo: perda maxima diaria
+2026.03.25 17:30:00   POSICAO FECHADA | ticket 2228 | motivo: horario de encerramento
+2026.03.27 13:40:40   TRAVA DIARIA | perda maxima atingida: R$ -375.20 (limite R$ -355.96, 1.50% do capital)
+2026.03.27 13:40:40   POSICAO FECHADA | ticket 2234 | motivo: perda maxima diaria
+2026.03.31 13:46:40   TRAVA DIARIA | perda maxima atingida: R$ -381.00 (limite R$ -350.34, 1.50% do capital)
+2026.03.31 13:46:40   POSICAO FECHADA | ticket 2238 | motivo: perda maxima diaria
+2026.04.01 17:30:00   POSICAO FECHADA | ticket 2240 | motivo: horario de encerramento
+2026.04.02 17:30:00   POSICAO FECHADA | ticket 2244 | motivo: horario de encerramento
+2026.04.06 17:30:00   POSICAO FECHADA | ticket 2246 | motivo: horario de encerramento
+2026.04.07 17:30:00   POSICAO FECHADA | ticket 2248 | motivo: horario de encerramento
+2026.04.08 13:04:40   TRAVA DIARIA | perda maxima atingida: R$ -373.40 (limite R$ -343.58, 1.50% do capital)
+2026.04.08 13:04:40   POSICAO FECHADA | ticket 2252 | motivo: perda maxima diaria
+2026.04.09 17:30:00   POSICAO FECHADA | ticket 2256 | motivo: horario de encerramento
+2026.04.10 17:30:00   POSICAO FECHADA | ticket 2260 | motivo: horario de encerramento
+2026.04.13 17:30:00   POSICAO FECHADA | ticket 2262 | motivo: horario de encerramento
+2026.04.14 17:30:00   POSICAO FECHADA | ticket 2266 | motivo: horario de encerramento
+2026.04.15 17:30:00   POSICAO FECHADA | ticket 2268 | motivo: horario de encerramento
+2026.04.16 09:03:00   [CICLO 42] 2026.04.16 | 1804 candidatos em 120 pregoes (0 descartados) | y=1 em 36.7% | treino em 1030 ms
+2026.04.16 09:03:00   [CICLO 42] validacao sem filtro: 79 operacoes, fator de lucro 0.78, liquido R$ -1944
+2026.04.16 09:03:00   [CICLO 42] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.04.16 09:03:00   [CICLO 42] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.581
+2026.04.16 09:03:00   [CICLO 42] variaveis que mais pesaram na validacao: minutos_abertura (0.033), percentil_atr (0.026), gap_abertura (0.022)
+2026.04.17 17:30:00   POSICAO FECHADA | ticket 2272 | motivo: horario de encerramento
+2026.04.22 17:30:00   POSICAO FECHADA | ticket 2276 | motivo: horario de encerramento
+2026.04.23 17:30:00   POSICAO FECHADA | ticket 2280 | motivo: horario de encerramento
+2026.04.24 17:30:00   POSICAO FECHADA | ticket 2282 | motivo: horario de encerramento
+2026.04.28 17:30:00   POSICAO FECHADA | ticket 2284 | motivo: horario de encerramento
+2026.04.29 17:30:00   POSICAO FECHADA | ticket 2286 | motivo: horario de encerramento
+2026.05.04 17:30:00   POSICAO FECHADA | ticket 2288 | motivo: horario de encerramento
+2026.05.07 14:02:40   TRAVA DIARIA | ganho maximo atingido: R$ 695.20 (limite R$ 685.66, 3.00% do capital)
+2026.05.07 14:02:40   POSICAO FECHADA | ticket 2296 | motivo: ganho maximo diario
+2026.05.08 17:30:00   POSICAO FECHADA | ticket 2298 | motivo: horario de encerramento
+2026.05.12 17:30:00   POSICAO FECHADA | ticket 2302 | motivo: horario de encerramento
+2026.05.13 17:30:00   POSICAO FECHADA | ticket 2308 | motivo: horario de encerramento
+2026.05.14 17:30:00   POSICAO FECHADA | ticket 2310 | motivo: horario de encerramento
+2026.05.15 17:30:00   POSICAO FECHADA | ticket 2312 | motivo: horario de encerramento
+2026.05.18 09:00:00   [CICLO 43] 2026.05.18 | 1776 candidatos em 120 pregoes (0 descartados) | y=1 em 39.6% | treino em 1042 ms
+2026.05.18 09:00:00   [CICLO 43] validacao sem filtro: 83 operacoes, fator de lucro 1.15, liquido R$ 789
+2026.05.18 09:00:00   [CICLO 43] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.05.18 09:00:00   [CICLO 43] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.560
+2026.05.18 09:00:00   [CICLO 43] variaveis que mais pesaram na validacao: gap_abertura (0.105), percentil_atr (0.081), dia_semana (0.034)
+2026.05.19 17:30:00   POSICAO FECHADA | ticket 2318 | motivo: horario de encerramento
+2026.05.20 17:30:00   POSICAO FECHADA | ticket 2322 | motivo: horario de encerramento
+2026.05.21 17:30:00   POSICAO FECHADA | ticket 2328 | motivo: horario de encerramento
+2026.05.22 17:30:00   POSICAO FECHADA | ticket 2334 | motivo: horario de encerramento
+2026.05.26 17:30:00   POSICAO FECHADA | ticket 2338 | motivo: horario de encerramento
+2026.05.27 17:30:00   POSICAO FECHADA | ticket 2344 | motivo: horario de encerramento
+2026.05.29 17:30:00   POSICAO FECHADA | ticket 2350 | motivo: horario de encerramento
+2026.06.02 17:30:00   POSICAO FECHADA | ticket 2356 | motivo: horario de encerramento
+2026.06.03 17:30:00   POSICAO FECHADA | ticket 2362 | motivo: horario de encerramento
+2026.06.08 17:30:00   POSICAO FECHADA | ticket 2370 | motivo: horario de encerramento
+2026.06.09 17:30:00   POSICAO FECHADA | ticket 2374 | motivo: horario de encerramento
+2026.06.10 17:30:00   POSICAO FECHADA | ticket 2376 | motivo: horario de encerramento
+2026.06.11 17:30:00   POSICAO FECHADA | ticket 2382 | motivo: horario de encerramento
+2026.06.12 17:30:00   POSICAO FECHADA | ticket 2386 | motivo: horario de encerramento
+2026.06.15 17:30:00   POSICAO FECHADA | ticket 2390 | motivo: horario de encerramento
+2026.06.16 09:00:00   [CICLO 44] 2026.06.16 | 1779 candidatos em 120 pregoes (0 descartados) | y=1 em 39.4% | treino em 1029 ms
+2026.06.16 09:00:00   [CICLO 44] validacao sem filtro: 85 operacoes, fator de lucro 1.37, liquido R$ 1832
+2026.06.16 09:00:00   [CICLO 44] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.06.16 09:00:00   [CICLO 44] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.551
+2026.06.16 09:00:00   [CICLO 44] variaveis que mais pesaram na validacao: gap_abertura (0.066), atr_sobre_preco (0.019), distancia_vwap (0.014)
+2026.06.16 17:30:00   POSICAO FECHADA | ticket 2392 | motivo: horario de encerramento
+2026.06.17 17:30:00   POSICAO FECHADA | ticket 2400 | motivo: horario de encerramento
+2026.06.18 17:30:00   POSICAO FECHADA | ticket 2406 | motivo: horario de encerramento
+2026.06.22 17:30:00   POSICAO FECHADA | ticket 2414 | motivo: horario de encerramento
+2026.06.25 17:30:00   POSICAO FECHADA | ticket 2426 | motivo: horario de encerramento
+2026.06.26 17:30:00   POSICAO FECHADA | ticket 2428 | motivo: horario de encerramento
+2026.06.29 17:30:00   POSICAO FECHADA | ticket 2430 | motivo: horario de encerramento
+2026.06.30 17:30:00   POSICAO FECHADA | ticket 2438 | motivo: horario de encerramento
+2026.07.01 17:30:00   POSICAO FECHADA | ticket 2444 | motivo: horario de encerramento
+2026.07.02 17:30:00   POSICAO FECHADA | ticket 2448 | motivo: horario de encerramento
+2026.07.03 17:30:00   POSICAO FECHADA | ticket 2452 | motivo: horario de encerramento
+2026.07.06 17:30:00   POSICAO FECHADA | ticket 2458 | motivo: horario de encerramento
+2026.07.07 17:30:00   POSICAO FECHADA | ticket 2460 | motivo: horario de encerramento
+2026.07.09 17:30:00   POSICAO FECHADA | ticket 2466 | motivo: horario de encerramento
+2026.07.10 17:30:00   POSICAO FECHADA | ticket 2472 | motivo: horario de encerramento
+2026.07.13 17:30:00   POSICAO FECHADA | ticket 2474 | motivo: horario de encerramento
+2026.07.14 09:02:00   [CICLO 45] 2026.07.14 | 1804 candidatos em 120 pregoes (0 descartados) | y=1 em 39.3% | treino em 1073 ms
+2026.07.14 09:02:00   [CICLO 45] validacao sem filtro: 87 operacoes, fator de lucro 1.08, liquido R$ 448
+2026.07.14 09:02:00   [CICLO 45] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.07.14 09:02:00   [CICLO 45] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.529
+2026.07.14 09:02:00   [CICLO 45] variaveis que mais pesaram na validacao: amplitude_dia (0.024), percentil_atr (0.023), minutos_abertura (0.020)
+2026.07.14 17:30:00   POSICAO FECHADA | ticket 2478 | motivo: horario de encerramento
+2026.07.15 17:30:00   POSICAO FECHADA | ticket 2484 | motivo: horario de encerramento
+2026.07.17 17:30:00   POSICAO FECHADA | ticket 2496 | motivo: horario de encerramento
+2026.07.21 17:30:00   POSICAO FECHADA | ticket 2502 | motivo: horario de encerramento
+2026.07.23 17:30:00   POSICAO FECHADA | ticket 2512 | motivo: horario de encerramento
+2026.07.24 17:30:00   POSICAO FECHADA | ticket 2514 | motivo: horario de encerramento
+2026.07.27 17:30:00   POSICAO FECHADA | ticket 2516 | motivo: horario de encerramento
+2026.07.28 17:30:00   POSICAO FECHADA | ticket 2524 | motivo: horario de encerramento
+2026.07.30 17:30:00   POSICAO FECHADA | ticket 2532 | motivo: horario de encerramento
+2026.07.31 17:30:00   POSICAO FECHADA | ticket 2534 | motivo: horario de encerramento
+2026.08.03 17:30:00   POSICAO FECHADA | ticket 2538 | motivo: horario de encerramento
+2026.08.05 17:30:00   POSICAO FECHADA | ticket 2548 | motivo: horario de encerramento
+2026.08.06 17:30:00   POSICAO FECHADA | ticket 2552 | motivo: horario de encerramento
+2026.08.07 17:30:00   POSICAO FECHADA | ticket 2556 | motivo: horario de encerramento
+2026.08.10 17:30:00   POSICAO FECHADA | ticket 2560 | motivo: horario de encerramento
+2026.08.11 09:03:00   [CICLO 46] 2026.08.11 | 1796 candidatos em 120 pregoes (0 descartados) | y=1 em 41.0% | treino em 881 ms
+2026.08.11 09:03:00   [CICLO 46] validacao sem filtro: 82 operacoes, fator de lucro 1.06, liquido R$ 265
+2026.08.11 09:03:00   [CICLO 46] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.08.11 09:03:00   [CICLO 46] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.609
+2026.08.11 09:03:00   [CICLO 46] variaveis que mais pesaram na validacao: minutos_abertura (0.042), candidatos_no_dia (0.033), dia_semana (0.016)
+2026.08.11 17:30:00   POSICAO FECHADA | ticket 2564 | motivo: horario de encerramento
+2026.08.12 17:30:00   POSICAO FECHADA | ticket 2566 | motivo: horario de encerramento
+2026.08.14 17:30:00   POSICAO FECHADA | ticket 2572 | motivo: horario de encerramento
+2026.08.21 17:30:00   POSICAO FECHADA | ticket 2578 | motivo: horario de encerramento
+2026.08.25 17:30:00   POSICAO FECHADA | ticket 2584 | motivo: horario de encerramento
+2026.08.27 17:30:00   POSICAO FECHADA | ticket 2586 | motivo: horario de encerramento
+2026.08.28 17:30:00   POSICAO FECHADA | ticket 2590 | motivo: horario de encerramento
+2026.08.31 17:30:00   POSICAO FECHADA | ticket 2592 | motivo: horario de encerramento
+2026.09.02 17:30:00   POSICAO FECHADA | ticket 2598 | motivo: horario de encerramento
+2026.09.03 17:30:00   POSICAO FECHADA | ticket 2600 | motivo: horario de encerramento
+2026.09.04 14:26:40   TRAVA DIARIA | perda maxima atingida: R$ -375.60 (limite R$ -364.83, 1.50% do capital)
+2026.09.04 14:26:40   POSICAO FECHADA | ticket 2604 | motivo: perda maxima diaria
+2026.09.08 17:30:00   POSICAO FECHADA | ticket 2606 | motivo: horario de encerramento
+2026.09.09 09:03:00   [CICLO 47] 2026.09.09 | 1783 candidatos em 120 pregoes (0 descartados) | y=1 em 41.0% | treino em 736 ms
+2026.09.09 09:03:00   [CICLO 47] validacao sem filtro: 89 operacoes, fator de lucro 1.58, liquido R$ 2708
+2026.09.09 09:03:00   [CICLO 47] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.09.09 09:03:00   [CICLO 47] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.483
+2026.09.09 09:03:00   [CICLO 47] variaveis que mais pesaram na validacao: candidatos_no_dia (0.042), minutos_abertura (0.023), atr_sobre_preco (0.015)
+2026.09.10 17:30:00   POSICAO FECHADA | ticket 2610 | motivo: horario de encerramento
+2026.09.11 17:30:00   POSICAO FECHADA | ticket 2612 | motivo: horario de encerramento
+2026.09.14 17:30:00   POSICAO FECHADA | ticket 2614 | motivo: horario de encerramento
+2026.09.15 17:30:00   POSICAO FECHADA | ticket 2616 | motivo: horario de encerramento
+2026.09.16 17:30:00   POSICAO FECHADA | ticket 2620 | motivo: horario de encerramento
+2026.09.17 16:46:59   TRAVA DIARIA | perda maxima atingida: R$ -363.80 (limite R$ -358.77, 1.50% do capital)
+2026.09.18 17:30:00   POSICAO FECHADA | ticket 2626 | motivo: horario de encerramento
+2026.09.22 17:30:00   POSICAO FECHADA | ticket 2628 | motivo: horario de encerramento
+2026.09.23 17:30:00   POSICAO FECHADA | ticket 2632 | motivo: horario de encerramento
+2026.09.24 17:30:00   POSICAO FECHADA | ticket 2638 | motivo: horario de encerramento
+2026.09.28 17:30:00   POSICAO FECHADA | ticket 2642 | motivo: horario de encerramento
+2026.09.29 17:30:00   POSICAO FECHADA | ticket 2644 | motivo: horario de encerramento
+2026.10.01 13:38:40   TRAVA DIARIA | perda maxima atingida: R$ -342.80 (limite R$ -341.94, 1.50% do capital)
+2026.10.01 13:38:40   POSICAO FECHADA | ticket 2650 | motivo: perda maxima diaria
+2026.10.02 16:09:40   TRAVA DIARIA | ganho maximo atingido: R$ 680.20 (limite R$ 673.59, 3.00% do capital)
+2026.10.02 16:09:40   POSICAO FECHADA | ticket 2654 | motivo: ganho maximo diario
+2026.10.05 17:30:00   POSICAO FECHADA | ticket 2656 | motivo: horario de encerramento
+2026.10.06 17:30:00   POSICAO FECHADA | ticket 2660 | motivo: horario de encerramento
+2026.10.07 09:00:00   [CICLO 48] 2026.10.07 | 1782 candidatos em 120 pregoes (0 descartados) | y=1 em 41.0% | treino em 747 ms
+2026.10.07 09:00:00   [CICLO 48] validacao sem filtro: 85 operacoes, fator de lucro 0.96, liquido R$ -297
+2026.10.07 09:00:00   [CICLO 48] parametros padrao: p* 0.500, fracao 0.35, 4 variaveis
+2026.10.07 09:00:00   [CICLO 48] modelo anterior nos 20 pregoes que operou (fora da amostra): AUC 0.615
+2026.10.07 09:00:00   [CICLO 48] variaveis que mais pesaram na validacao: amplitude_dia (0.021), candidatos_no_dia (0.020), volume_relativo (0.009)
+2026.10.07 17:30:00   POSICAO FECHADA | ticket 2662 | motivo: horario de encerramento
+2026.10.08 17:30:00   POSICAO FECHADA | ticket 2666 | motivo: horario de encerramento
+2026.10.09 17:30:00   POSICAO FECHADA | ticket 2668 | motivo: horario de encerramento
+2026.10.14 17:30:00   POSICAO FECHADA | ticket 2670 | motivo: horario de encerramento
+2026.10.15 16:32:40   TRAVA DIARIA | perda maxima atingida: R$ -378.60 (limite R$ -345.03, 1.50% do capital)
+2026.10.15 16:32:40   POSICAO FECHADA | ticket 2674 | motivo: perda maxima diaria
+2026.10.21 17:30:00   POSICAO FECHADA | ticket 2678 | motivo: horario de encerramento
+2026.10.26 13:21:20   TRAVA DIARIA | perda maxima atingida: R$ -351.20 (limite R$ -330.83, 1.50% do capital)
+2026.10.26 13:21:20   POSICAO FECHADA | ticket 2684 | motivo: perda maxima diaria
+2026.10.30 14:25:40   TRAVA DIARIA | perda maxima atingida: R$ -329.00 (limite R$ -314.43, 1.50% do capital)
+2026.10.30 14:25:40   POSICAO FECHADA | ticket 2694 | motivo: perda maxima diaria
+2026.10.30 18:24:59   [RESUMO] modo padrao | 1347 operacoes | acerto 40.8%
+2026.10.30 18:24:59   [RESUMO] sem custos: liquido R$ 632.80 | fator de lucro 1.009
+2026.10.30 18:24:59   [RESUMO] com R$ 3.00 por contrato: liquido R$ -3408.20 | fator de lucro 0.954 | rebaixamento R$ 7809.60 | recuperacao -0.44
+Tester	final balance 20632.80 BRL
+Tester	OnTester result -0.4364115959844308
+2026.10.30 18:24:59   Cata-vento Seletivo finalizado (motivo 1).
+Tester	WIN$,M15: 2136056 ticks, 35957 bars generated. Environment synchronized in 0:00:00.088. Test passed in 0:00:44.189 (including ticks preprocessing 0:00:00.126).
+Tester	WIN$,M15: total time from login to stop testing 0:00:44.277 (including 0:00:00.088 for history data synchronization)
+Tester	82 Mb memory used including 96 Mb of history data, 64 Mb of tick data
+Tester	log file "Y:\Tester\Agent-127.0.0.1-3000\logs\20261127.log" written
+Tester	test Experts\TrabalhoFinal\CataVento_Seletivo.ex5 on WIN$,M15 thread finished
