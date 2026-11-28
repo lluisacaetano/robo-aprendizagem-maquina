@@ -21,7 +21,7 @@ Documentacao/
   Auditoria/                           medições que fizemos antes de propor (ALGLIB e dados do WIN$)
 Proposta/                              texto da proposta entregue na primeira etapa
 Apresentacao/Proposta/                 slides da proposta (HTML e PDF)
-Testes/                                uma pasta por teste, com parâmetros, relatório, CSVs e diário
+Testes/                                uma pasta por teste, com descrição, parâmetros, relatório, CSVs e diário
 ```
 
 ## Como o robô funciona
@@ -163,13 +163,36 @@ Fator de lucro por ano, com custos:
 
 **O modelo ordena os sinais, e sabemos por quê.** A AUC fora da amostra, medida em cada ciclo nos 20 pregões que o modelo operou sem nunca ter visto, teve média 0,68 e ficou acima de 0,5 em todos os ciclos. A variável que mais pesa, de longe, é `minutos_abertura` (queda média de 0,07 na AUC ao ser embaralhada; a segunda, `candidatos_no_dia`, fica em 0,015). O modelo aprendeu sobretudo que um sinal tardio não tem tempo de andar 3 ATR até as 17:30. Isso é consequência direta do rótulo: fechar com lucro no encerramento conta como 0.
 
-**O resultado do filtro otimizado depende do tamanho da janela.** Na proposta nos comprometemos a rodar outras janelas só para relatar, sem escolher a melhor depois. Com 60 pregões de treino, o filtro otimizado fez 916 operações, fator de lucro de 1,05 com custos e fator de recuperação de 0,72, abaixo da regra sem filtro (1,40). O rebaixamento subiu de R$ 2.182,20 para R$ 3.730,60.
+**Um corte simples por horário faz quase o mesmo, e em parte melhor.** Como o horário é o que mais pesa no modelo, rodamos a regra sem modelo com entradas só até 12:00 (teste 07). Escolhemos um único horário, sem procurar o melhor.
 
-**Nenhum dos três é consistente ano a ano.** Cada versão tem um ano próximo de 1 ou abaixo. A margem continua fina depois dos custos.
+| Com custos | Operações | Lucro líquido | Fator de lucro | Rebaixamento máximo | Fator de recuperação |
+|---|---|---|---|---|---|
+| Regra sem filtro | 2.672 | R$ 6.979,80 | 1,05 | R$ 4.989,60 | 1,40 |
+| Regra com entradas até 12:00 | 1.820 | R$ 9.891,80 | 1,10 | R$ 4.129,60 | 2,40 |
+| Filtro padrão | 604 | R$ 4.364,00 | 1,15 | R$ 1.942,80 | 2,25 |
+| Filtro otimizado | 813 | R$ 4.108,40 | 1,09 | R$ 2.182,20 | 1,88 |
+
+O corte por horário tem o maior fator de recuperação e mais que o dobro do lucro dos filtros, e é a única versão com fator de lucro acima de 1 nos quatro anos (1,09, 1,15, 1,04 e 1,12). O filtro padrão mantém o maior fator de lucro e menos da metade do rebaixamento. A nossa leitura é que a maior parte do que o Random Forest entrega poderia ser obtida com uma regra de uma linha, e que o valor que sobra para o modelo está em reduzir o rebaixamento.
+
+**O resultado do filtro otimizado depende do tamanho da janela.** Na proposta nos comprometemos a rodar outras janelas só para relatar, sem escolher a melhor depois.
+
+| Treino, com custos | Operações | Lucro líquido | Fator de lucro | Rebaixamento máximo | Fator de recuperação |
+|---|---|---|---|---|---|
+| 60 pregões | 916 | R$ 2.700,80 | 1,05 | R$ 3.730,60 | 0,72 |
+| 90 pregões (proposta) | 813 | R$ 4.108,40 | 1,09 | R$ 2.182,20 | 1,88 |
+| 250 pregões | 907 | R$ 4.111,20 | 1,09 | R$ 3.120,20 | 1,32 |
+
+As três janelas dão lucro com custos, mas só a de 90 pregões supera a regra sem filtro em fator de recuperação (1,40). Em 2026 as janelas de 60 e de 250 ficaram abaixo de 1 (0,90 e 0,93).
+
+**Nenhuma versão com modelo é consistente ano a ano.** Cada uma tem um ano próximo de 1 ou abaixo. A margem continua fina depois dos custos.
+
+**O código faz o que diz.** Com o modelo desligado e os parâmetros do Trabalho 01, o robô repetiu o resultado do robô antigo no mesmo símbolo e período: 383 operações, R$ 1.567,00 e fator de lucro de 1,27 nos dois (teste 08). Com a mesma semente, duas execuções do filtro otimizado deram as mesmas 813 operações (teste 04).
 
 ## Testes
 
-Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatório do Testador (`relatorio.htm` e gráficos), os CSVs gravados pelo robô e o trecho do diário (`diario.txt`).
+Cada pasta em `Testes/` tem um `README.md` com objetivo, configuração e resultado, os parâmetros usados (`parametros.set`), o relatório do Testador (`relatorio.htm` e gráficos), os CSVs gravados pelo robô e o trecho do diário (`diario.txt`).
+
+Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15 conferem o funcionamento: regra, stop e alvo, travas diárias, lote e validação dos parâmetros.
 
 | Pasta | O que verifica | Resultado |
 |---|---|---|
@@ -220,10 +243,12 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 ## Limitações
 
 - O rótulo trata como erro a operação que fecha com lucro no encerramento. Na medição que fizemos antes de propor, 27,7% dos candidatos estão nesse caso. É a explicação mais provável para o peso do horário no modelo, e é a primeira coisa que mudaríamos.
-- Não comparamos o modelo com um filtro simples de horário. Parte do ganho pode vir só de evitar entradas tardias.
+- O corte por horário do teste 07 usa um único valor (12:00), escolhido sem busca. Não medimos outros horários, para não trocar um ajuste excessivo por outro.
+- O modelo não usa nenhuma informação que o corte por horário não capture em boa parte. Não testamos o modelo treinado só com candidatos da manhã, que seria o jeito de medir o que ele acrescenta além do horário.
 - Os custos são uma estimativa fixa de R$ 3 por contrato. A modelagem OHLC de 1 minuto não reproduz a fila de ordens nem a derrapagem real.
 - O limite de perda diária da simulação de validação considera só resultado realizado; o robô em operação considera também o resultado em aberto.
 - O período tem 48 ciclos. É suficiente para ver o padrão, mas pouco para afirmar que a diferença entre o filtro padrão e o otimizado se repetiria.
+- A conferência contra o Trabalho 01 usou uma cópia local do contrato WINV26, que venceu e saiu do cadastro da corretora. A cópia cobre de 15/04 a 21/08/2026, menos que o contrato original.
 
 ## Referências
 
