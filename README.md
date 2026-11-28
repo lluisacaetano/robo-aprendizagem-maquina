@@ -98,6 +98,7 @@ Todos os valores abaixo são `input` e podem ser alterados sem tocar no código.
 | Horários | `InpHoraInicio`, `InpHoraFim`, `InpHoraFechamento` | 09:15, 17:00, 17:30 |
 | Limites diários | `InpGanhoMaxDiaPct`, `InpPerdaMaxDiaPct`, `InpMaxOperacoesDia`, `InpMaxStopsSeguidos` | 3,0, 1,5, 4, 3 |
 | Modelo | `InpModoFiltro` | otimizado |
+| Modelo | `InpCriterioRotulo` | alvo |
 | Modelo | `InpPregoesTreino`, `InpPregoesValidacao`, `InpPregoesExecucao` | 90, 30, 20 |
 | Modelo | `InpArvores`, `InpSemente` | 100, 42 |
 | Modelo padrão | `InpLimiarPadrao`, `InpFracaoPadrao`, `InpVariaveisPadrao` | 0,50, 0,35, 4 |
@@ -188,11 +189,34 @@ As três janelas dão lucro com custos, mas só a de 90 pregões supera a regra 
 
 **O código faz o que diz.** Com o modelo desligado e os parâmetros do Trabalho 01, o robô repetiu o resultado do robô antigo no mesmo símbolo e período: 383 operações, R$ 1.567,00 e fator de lucro de 1,27 nos dois (teste 08). Com a mesma semente, duas execuções do filtro otimizado deram as mesmas 813 operações (teste 04).
 
+### Segunda tentativa: mudar o rótulo
+
+Depois de ver os resultados acima, testamos uma mudança no que o modelo aprende. É uma segunda tentativa, feita com conhecimento do resultado da primeira, e por isso a relatamos separada e com o número que deu.
+
+**A ideia.** O rótulo da proposta vale 1 só quando a operação sai no alvo de 3 ATR. Uma operação que fecha com lucro às 17:30 conta como erro, e o modelo acabou aprendendo o horário. Criamos o parâmetro `InpCriterioRotulo` com uma segunda opção: o rótulo vale 1 quando a operação termina com lucro depois dos custos, por qualquer saída. O padrão do robô continua sendo o rótulo original.
+
+**O resultado.** Piorou.
+
+| Com custos | Operações | Lucro líquido | Fator de lucro | Rebaixamento máximo | Fator de recuperação | AUC fora da amostra |
+|---|---|---|---|---|---|---|
+| Regra sem filtro | 2.672 | R$ 6.979,80 | 1,05 | R$ 4.989,60 | 1,40 | — |
+| Filtro padrão, rótulo alvo | 604 | R$ 4.364,00 | 1,15 | R$ 1.942,80 | 2,25 | 0,68 |
+| Filtro padrão, rótulo lucro | 1.347 | R$ −3.408,20 | 0,95 | R$ 7.809,60 | −0,44 | 0,55 |
+| Filtro otimizado, rótulo alvo | 813 | R$ 4.108,40 | 1,09 | R$ 2.182,20 | 1,88 | 0,68 |
+| Filtro otimizado, rótulo lucro | 914 | R$ −2.747,40 | 0,95 | R$ 4.759,20 | −0,58 | 0,55 |
+
+**O que aprendemos com isso.**
+
+- Com o rótulo original, a AUC de 0,68 vinha quase toda de uma coisa fácil de prever: se ainda há tempo no pregão para o preço andar 3 ATR. Quando a pergunta passa a ser "esta operação dá lucro?", a AUC cai para 0,55 e fica abaixo de 0,5 em um a cada quatro ou cinco ciclos.
+- As 17 variáveis quase não distinguem a operação lucrativa da perdedora. A importância do horário caiu de 0,069 para 0,014 e nenhuma outra variável passou de 0,012.
+- Prever se há lucro não é prever quanto. O filtro com o rótulo novo acerta mais operações (40% contra 31%), mas escolhe muitos ganhos pequenos no encerramento e continua levando os stops inteiros.
+- O ganho do filtro original não vinha de o modelo reconhecer bons sinais, e sim de ele preferir os sinais do começo do pregão. Isso combina com o teste 07, em que o corte simples por horário entrega resultado parecido.
+
 ## Testes
 
 Cada pasta em `Testes/` tem um `README.md` com objetivo, configuração e resultado, os parâmetros usados (`parametros.set`), o relatório do Testador (`relatorio.htm` e gráficos), os CSVs gravados pelo robô e o trecho do diário (`diario.txt`).
 
-Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15 conferem o funcionamento: regra, stop e alvo, travas diárias, lote e validação dos parâmetros.
+Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15 conferem o funcionamento: regra, stop e alvo, travas diárias, lote e validação dos parâmetros. Os testes 16 e 17 são a segunda tentativa, com o rótulo por lucro.
 
 | Pasta | O que verifica | Resultado |
 |---|---|---|
@@ -211,6 +235,8 @@ Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15
 | `13_lote_por_risco` | Lote por risco com R$ 100 mil | De 1 a 5 contratos, conforme o ATR e o P do modelo |
 | `14_parametros_invalidos` | Seis parâmetros inválidos | O robô recusa os seis na inicialização, com o motivo no diário |
 | `15_demonstracao_do_filtro` | Três meses com diário detalhado | Treino, retreino e cada decisão do modelo visíveis no diário (66 aceitos, 644 recusados) |
+| `16_rotulo_lucro_padrao` | Segunda tentativa: filtro padrão com rótulo por lucro | 1.347 operações, fator de lucro 1,01 (0,95 com custos): pior que o original |
+| `17_rotulo_lucro_otimizado` | Segunda tentativa: filtro otimizado com rótulo por lucro | 914 operações, fator de lucro 1,00 (0,95 com custos): pior que o original |
 
 ## Decisões
 
@@ -242,7 +268,7 @@ Os testes 01 a 07 são de desempenho e cobrem todo o período. Os testes 08 a 15
 
 ## Limitações
 
-- O rótulo trata como erro a operação que fecha com lucro no encerramento. Na medição que fizemos antes de propor, 27,7% dos candidatos estão nesse caso. É a explicação mais provável para o peso do horário no modelo, e é a primeira coisa que mudaríamos.
+- O rótulo original trata como erro a operação que fecha com lucro no encerramento. Na medição que fizemos antes de propor, 27,7% dos candidatos estão nesse caso. Testamos a alternativa (rótulo por lucro) e ela foi pior; não testamos um rótulo que leve em conta o tamanho do resultado, como o ganho esperado em ATR.
 - O corte por horário do teste 07 usa um único valor (12:00), escolhido sem busca. Não medimos outros horários, para não trocar um ajuste excessivo por outro.
 - O modelo não usa nenhuma informação que o corte por horário não capture em boa parte. Não testamos o modelo treinado só com candidatos da manhã, que seria o jeito de medir o que ele acrescenta além do horário.
 - Os custos são uma estimativa fixa de R$ 3 por contrato. A modelagem OHLC de 1 minuto não reproduz a fila de ordens nem a derrapagem real.
