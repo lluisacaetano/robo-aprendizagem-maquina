@@ -14,7 +14,7 @@ WIN$, M15, OHLC de 1 minuto, de 02/01/2023 a 30/10/2026, depósito de R$ 20.000.
 |---|---|---|
 | Operações | 520 | 520 |
 | Lucro líquido | R$ 5.405,80 | R$ 3.845,80 |
-| Fator de lucro | 1,21 | 1,14 |
+| Fator de lucro | 1,20 | 1,14 |
 | Rebaixamento máximo | R$ 2.052,80 | R$ 2.121,80 |
 | Fator de recuperação | 2,39 | 1,81 |
 
