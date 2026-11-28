@@ -184,6 +184,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `09_trava_de_ganho` | Limite diário de ganho em 0,5% do capital | Atingido em 58 pregões; fecha a posição e para até o dia seguinte |
 | `10_trava_de_perda` | Limite diário de perda em 0,5% do capital | Atingido em 50 pregões; fecha a posição e para até o dia seguinte |
 | `11_limites_de_operacoes` | 4 operações por dia, 3 stops seguidos, zero a zero e encerramento | Todos registrados no diário; as 179 ordens saíram com stop e alvo |
+| `12_lote_fixo` | Lote fixo de 3 contratos | As 96 operações saíram com 3 contratos |
 
 ## Decisões
 
