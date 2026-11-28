@@ -179,6 +179,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `04_reprodutibilidade` | Segunda execução do teste 03, com a mesma semente | As 813 operações e os parâmetros escolhidos em cada ciclo são idênticos |
 | `05_janela_treino_60` | Filtro otimizado com 60 pregões de treino em vez de 90 | 916 operações, fator de lucro 1,11 (1,05 com custos), recuperação 0,72 com custos |
 | `06_janela_treino_250` | Filtro otimizado com 250 pregões de treino | 907 operações, fator de lucro 1,15 (1,09 com custos), recuperação 1,32 com custos |
+| `07_referencia_por_horario` | Regra sem modelo, com entradas só até 12:00 | 1.820 operações, fator de lucro 1,16 (1,10 com custos), recuperação 2,40 com custos |
 
 ## Decisões
 
