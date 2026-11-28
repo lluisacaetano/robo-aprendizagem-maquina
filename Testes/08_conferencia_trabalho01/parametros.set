@@ -1,0 +1,14 @@
+InpModoFiltro=0
+InpRotulo=08_conferencia_trabalho01
+InpLogDetalhado=false
+InpADXMinimo=25
+InpStopPontos=150
+InpAlvoPontos=375
+InpGatilhoPontos=150
+InpHoraFim=16:30
+InpModoLote=0
+InpLote=1
+InpGanhoMaxDiaPct=0.5
+InpPerdaMaxDiaPct=0.3
+InpMaxOperacoesDia=0
+InpMaxStopsSeguidos=0

@@ -180,6 +180,7 @@ Cada pasta em `Testes/` tem os parâmetros usados (`parametros.set`), o relatór
 | `05_janela_treino_60` | Filtro otimizado com 60 pregões de treino em vez de 90 | 916 operações, fator de lucro 1,11 (1,05 com custos), recuperação 0,72 com custos |
 | `06_janela_treino_250` | Filtro otimizado com 250 pregões de treino | 907 operações, fator de lucro 1,15 (1,09 com custos), recuperação 1,32 com custos |
 | `07_referencia_por_horario` | Regra sem modelo, com entradas só até 12:00 | 1.820 operações, fator de lucro 1,16 (1,10 com custos), recuperação 2,40 com custos |
+| `08_conferencia_trabalho01` | Modelo desligado e parâmetros do Trabalho 01, contra o robô antigo | 383 operações e R$ 1.567,00 nos dois robôs: resultados idênticos |
 
 ## Decisões
 
