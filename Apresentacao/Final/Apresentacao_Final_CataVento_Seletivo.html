@@ -252,6 +252,34 @@
   .resultados .cols { margin-top: 20px; gap: 18px; }
   .resultados .card { padding: 18px 20px; gap: 10px; }
   .resultados .nota { margin-top: 16px; padding: 11px 18px; }
+  /* ---------- texto corrido justificado ---------- */
+  .slide p, .slide li, .slide td.desc, .slide .nota { text-align: justify; text-wrap: wrap; hyphens: none; -webkit-hyphens: none; }
+  .slide:not(.capa) .lede { max-width: none; }
+  .fig.fig-janela { background: linear-gradient(180deg, var(--panel2), var(--panel)); padding: 22px 24px 16px; }
+  .deck .slide .passo h3 { font-size: 1rem; font-weight: 600; }
+  .deck .slide .passo p { font-size: .92rem; text-align: left; line-height: 1.4; }
+  .deck .slide .passo i { width: 18px; height: 18px; margin-top: 2px; }
+  .deck .slide .passo { grid-template-columns: 24px 1fr; }
+  .card .fig { background: none; border: 0; border-radius: 0; padding: 0; }
+  .legenda { justify-content: space-between; gap: 12px; }
+  .legenda b { color: var(--ink); font-weight: 500; }
+  .comparacao .cols.c2 { grid-template-columns: 1.6fr 1fr; }
+  .comparacao table.cheia { table-layout: fixed; }
+  .comparacao table.cheia th:first-child { width: 37%; }
+  .comparacao table.cheia th { white-space: nowrap; }
+  .comparacao td.campo small { font-size: .78em; font-weight: 400; color: var(--dimmer); margin-left: 4px; }
+  .comparacao table.cheia tr:first-child th { vertical-align: bottom; padding-bottom: 10px; height: 1px; }
+  .comparacao table.cheia td, .comparacao table.cheia th { padding-right: 0; padding-left: 10px; }
+  .comparacao table.cheia td.campo, .comparacao table.cheia th:first-child { padding-left: 0; }
+  .deck .slide.comparacao tr.destaque td { background: none; color: var(--mint); }
+  .deck .slide.comparacao tr.destaque td.campo { color: var(--mint); }
+  .resultados .card > table.cheia { flex: 1; height: 100%; }
+  .resultados .card > table.cheia td { vertical-align: middle; }
+  .analise .cols { margin-top: 18px; }
+  .analise table.cheia tr:first-child th { vertical-align: bottom; padding-bottom: 10px; height: 1px; }
+  .analise .nums { margin-top: 20px; }
+  .card.distribui { display: flex; flex-direction: column; }
+  .card.distribui .topicos { flex: 1; justify-content: space-between; }
 </style>
 
 <div class="barra">
@@ -265,7 +293,7 @@
   <section class="slide capa">
     <svg class="arv" viewBox="0 0 560 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true" data-arvore="1"></svg>
     <div style="max-width:620px">
-      <div class="secao">Trabalho final · <b>robô com aprendizado de máquina</b></div>
+      <div class="secao">Trabalho final · <b>Robô com aprendizado de máquina</b></div>
       <h1>Cata-vento<br>Seletivo</h1>
       <p class="lede">O robô da proposta, implementado em MQL5 e testado no Mini Índice de 2023 a outubro de 2026.</p>
       <div class="capa-meta">
@@ -279,36 +307,36 @@
 
   <!-- 02 o que foi entregue -->
   <section class="slide enx">
-    <div class="secao">Entrega · <b>do proposto ao implementado</b></div>
+    <div class="secao">Entrega · <b>Requisitos do enunciado</b></div>
     <h2>Visão geral da entrega</h2>
     <div class="nums">
-      <div><div class="v up">1</div><div class="l">arquivo .mq5, sem Python nem biblioteca externa</div></div>
-      <div><div class="v">0</div><div class="l">erros e avisos na compilação</div></div>
-      <div><div class="v amb">48</div><div class="l">ciclos de retreino no backtest</div></div>
-      <div><div class="v">14</div><div class="l">testes documentados, um por pasta</div></div>
+      <div><div class="v up">1</div><div class="l">Arquivo .mq5, sem dependências externas</div></div>
+      <div><div class="v">0</div><div class="l">Erros e avisos de compilação</div></div>
+      <div><div class="v amb">48</div><div class="l">Ciclos de retreinamento no backtest</div></div>
+      <div><div class="v">14</div><div class="l">Testes documentados no repositório</div></div>
     </div>
     <div class="card" style="margin-top:20px">
-      <span class="k">critérios de validação do enunciado · onde conferir</span>
+      <span class="k">Critérios de validação</span>
       <table class="apertada">
-        <tr><td class="campo">Compila sem erros</td><td class="desc">0 erros e 0 avisos no MetaEditor</td><td><span class="tag ok">ok</span></td></tr>
-        <tr><td class="campo">Compra e venda</td><td class="desc">412 compras e 401 vendas no backtest principal</td><td><span class="tag ok">ok</span></td></tr>
-        <tr><td class="campo">Stop e alvo em toda ordem</td><td class="desc">179 de 179 ordens no teste de limites; nenhuma ordem sai sem os dois</td><td><span class="tag ok">ok</span></td></tr>
-        <tr><td class="campo">Travas diárias ativas</td><td class="desc">ganho atingido em 58 pregões e perda em 50, nos testes dedicados</td><td><span class="tag ok">ok</span></td></tr>
-        <tr><td class="campo">Backtest em <code>WIN$</code> com relatório</td><td class="desc">de 02/01/2023 a 30/10/2026, no Testador de Estratégias</td><td><span class="tag ok">ok</span></td></tr>
-        <tr><td class="campo">Padrão × otimizado</td><td class="desc">três modos do mesmo robô, no mesmo período</td><td><span class="tag ok">ok</span></td></tr>
+        <tr><td class="campo">Compilação sem erros</td><td class="desc">0 erros e 0 avisos no MetaEditor</td><td><span class="tag ok">Atendido</span></td></tr>
+        <tr><td class="campo">Operações de compra e venda</td><td class="desc">412 compras e 401 vendas no backtest principal</td><td><span class="tag ok">Atendido</span></td></tr>
+        <tr><td class="campo">Stop loss e take profit</td><td class="desc">Definidos no envio de todas as ordens: 179 de 179 no teste dedicado</td><td><span class="tag ok">Atendido</span></td></tr>
+        <tr><td class="campo">Travas diárias</td><td class="desc">Limite de ganho acionado em 58 pregões e de perda em 50</td><td><span class="tag ok">Atendido</span></td></tr>
+        <tr><td class="campo">Backtest em <code>WIN$</code> com relatório</td><td class="desc">02/01/2023 a 30/10/2026, no Testador de Estratégias</td><td><span class="tag ok">Atendido</span></td></tr>
+        <tr><td class="campo">Comparação padrão × otimizado</td><td class="desc">Três modos do mesmo robô, no mesmo período</td><td><span class="tag ok">Atendido</span></td></tr>
       </table>
     </div>
-    <aside class="notas"><p>Antes dos detalhes, o que foi entregue. O que propusemos virou um único arquivo MQL5: regra, variáveis, rótulos, treino da floresta e ordens estão no mesmo robô, sem Python e sem biblioteca externa. Ele compila com zero erros e zero avisos.</p><p>No backtest de 2023 a outubro de 2026 o robô retreinou sozinho 48 vezes. E deixamos 14 testes documentados no repositório, cada um com parâmetros, relatório do Testador, arquivos de operações e diário.</p><p>A tabela segue os critérios de validação do enunciado, um por linha, com o lugar onde cada um pode ser conferido. Compra e venda: 412 compras e 401 vendas. Stop e alvo: toda ordem sai com os dois. Travas diárias: há um teste para o limite de ganho e outro para o de perda. Backtest no WIN$ com relatório. E a comparação entre parâmetros padrão e otimizados, que fizemos com três modos do mesmo robô.</p></aside>
+    <aside class="notas"><p>Antes dos detalhes, o que foi entregue. O que propusemos virou um único arquivo MQL5: regra, variáveis, rótulos, treino da floresta e ordens estão no mesmo robô, sem Python e sem biblioteca externa. Ele compila com zero erros e zero avisos.</p><p>No backtest de 2023 a outubro de 2026 o robô retreinou sozinho 48 vezes. E deixamos 14 testes documentados no repositório, cada um com parâmetros, relatório do Testador, arquivos de operações e diário.</p><p>A tabela traz os critérios de validação do item 5 do enunciado, um por linha, com a evidência de cada um. Compra e venda: 412 compras e 401 vendas. Stop e alvo: toda ordem sai com os dois. Travas diárias: há um teste para o limite de ganho e outro para o de perda. Backtest no WIN$ com relatório. E a comparação entre parâmetros padrão e otimizados, que fizemos com três modos do mesmo robô.</p></aside>
   </section>
 
   <!-- 03 estrategia -->
   <section class="slide folgada">
-    <div class="secao">Estratégia · <b>indicadores e entrada</b></div>
+    <div class="secao">Estratégia · <b>Indicadores e entrada</b></div>
     <h2>Regra de entrada e filtro por Random Forest</h2>
-    <p class="lede">A regra é a do nosso Trabalho 01, mais permissiva de propósito (ADX ≥ 20, não 25): gera candidatos em excesso, e o modelo seleciona.</p>
+    <p class="lede">A regra do ADX Cata-vento gera os candidatos, com ADX mínimo de 20 em vez de 25. O limiar mais permissivo amplia o número de sinais, e o modelo seleciona quais se tornam ordens.</p>
     <div class="cols c-larga">
       <div class="card">
-        <span class="k">entrada · lida só na barra fechada de 15 minutos</span>
+        <span class="k">Entrada</span>
         <table>
           <tr><td class="campo up">Candidato de compra</td><td><code>DI+ &gt; DI−</code> e <code>ADX ≥ 20</code> e <code>ADX subindo</code><span class="funcao">A alta domina, e a tendência ganha força.</span></td></tr>
           <tr><td class="campo down">Candidato de venda</td><td><code>DI− &gt; DI+</code> e <code>ADX ≥ 20</code> e <code>ADX subindo</code><span class="funcao">O espelho: a baixa domina, e a tendência ganha força.</span></td></tr>
@@ -317,12 +345,12 @@
         </table>
       </div>
       <div class="card">
-        <span class="k">indicadores · (n) = barras no cálculo</span>
+        <span class="k">Indicadores · (n) = barras no cálculo</span>
         <table class="apertada">
-          <tr><td class="campo up">DI+ / DI− (12)</td><td class="desc">direção: quem domina, compradores ou vendedores</td></tr>
-          <tr><td class="campo amb">ADX (12)</td><td class="desc">força da tendência, sem dizer o lado</td></tr>
-          <tr><td class="campo">ATR (14)</td><td class="desc">volatilidade: escala o stop e o alvo</td></tr>
-          <tr><td class="campo">VWAP do dia</td><td class="desc">preço médio ponderado pelo volume: contexto para o modelo</td></tr>
+          <tr><td class="campo up">DI+ / DI− (12)</td><td class="desc">Direção: quem domina, compradores ou vendedores</td></tr>
+          <tr><td class="campo amb">ADX (12)</td><td class="desc">Força da tendência, sem dizer o lado</td></tr>
+          <tr><td class="campo">ATR (14)</td><td class="desc">Volatilidade: escala o stop e o alvo</td></tr>
+          <tr><td class="campo">VWAP do dia</td><td class="desc">Preço médio ponderado pelo volume: contexto para o modelo</td></tr>
         </table>
       </div>
     </div>
@@ -331,11 +359,11 @@
 
   <!-- 04 saidas e gestao de risco -->
   <section class="slide enx">
-    <div class="secao">Estratégia · <b>saída e gestão de risco</b></div>
+    <div class="secao">Estratégia · <b>Saída e gestão de risco</b></div>
     <h2>Stop, alvo e limites diários</h2>
     <div class="cols c2">
       <div class="card">
-        <span class="k">saídas · enviadas junto com a ordem</span>
+        <span class="k">Saídas</span>
         <table>
           <tr><td class="campo">Stop loss</td><td class="val">1,5 × ATR</td><td class="desc">Acompanha o ruído do dia.</td></tr>
           <tr><td class="campo">Take profit</td><td class="val">3,0 × ATR</td><td class="desc">Relação 2:1 entre alvo e stop.</td></tr>
@@ -344,19 +372,19 @@
         </table>
       </div>
       <div class="card">
-        <span class="k">limites do dia · todos por parâmetro</span>
+        <span class="k">Limites do dia</span>
         <table>
-          <tr><td class="campo">Perda máxima</td><td class="val">1,5%</td><td class="desc">do capital. Fecha a posição e para até o dia seguinte.</td></tr>
-          <tr><td class="campo">Ganho máximo</td><td class="val">3,0%</td><td class="desc">do capital. Pedido no enunciado desta etapa.</td></tr>
-          <tr><td class="campo">Operações</td><td class="val">4 por dia</td><td class="desc">e uma posição por vez.</td></tr>
+          <tr><td class="campo">Perda máxima</td><td class="val">1,5%</td><td class="desc">Percentual do capital. Fecha a posição e para até o dia seguinte.</td></tr>
+          <tr><td class="campo">Ganho máximo</td><td class="val">3,0%</td><td class="desc">Percentual do capital. Pedido no enunciado desta etapa.</td></tr>
+          <tr><td class="campo">Operações</td><td class="val">4 por dia</td><td class="desc">Uma posição por vez.</td></tr>
           <tr><td class="campo">Stops seguidos</td><td class="val">3</td><td class="desc">Para de entrar até o próximo pregão.</td></tr>
         </table>
       </div>
     </div>
     <div class="cols c3" style="margin-top:18px">
-      <div class="card"><span class="k">tamanho do lote</span><p><b>Por risco</b> (0,25% do capital, 0,50% se P ≥ 0,65, de 1 a 5 contratos) <b>ou fixo</b>.</p></div>
-      <div class="card"><span class="k">horário de operação</span><p>Entradas de <b>09:15 a 17:00</b>, hora do servidor.</p></div>
-      <div class="card no-verde"><span class="k">medido nos testes</span><p>Ganho travou em <b>58 pregões</b> e perda em <b>50</b>, com os limites em 0,5%.</p></div>
+      <div class="card"><span class="k">Tamanho do lote</span><p><b>Por risco</b> (0,25% do capital, 0,50% se P ≥ 0,65, de 1 a 5 contratos) <b>ou fixo</b>.</p></div>
+      <div class="card"><span class="k">Horário de operação</span><p>Entradas de <b>09:15 a 17:00</b>, hora do servidor.</p></div>
+      <div class="card"><span class="k">Medido nos testes</span><p>Ganho travou em <b>58 pregões</b> e perda em <b>50</b>, com os limites em 0,5%.</p></div>
     </div>
     <aside class="notas"><p>Saídas e gestão de risco. Toda ordem já sai com stop e alvo no servidor da corretora: stop em 1,5 ATR e alvo em 3 ATR, relação de 2 para 1. Depois de 1,5 ATR a favor, o stop vai para o preço de entrada, o zero a zero. E às 17h30 o robô fecha o que estiver aberto, porque é day trade.</p><p>Os limites do dia: perda máxima de 1,5% do capital, como estava na proposta, e ganho máximo de 3%, que acrescentamos porque o enunciado desta etapa pede os dois. Ao atingir qualquer um, o robô fecha a posição e para até o pregão seguinte. Além disso, no máximo 4 operações por dia, uma posição por vez, e parada depois de 3 stops seguidos.</p><p>O tamanho do lote é por parâmetro: por risco, que é a fórmula da proposta, ou fixo. Com R$ 20 mil a fórmula dá 1 contrato quase sempre; com R$ 100 mil ela varia de 1 a 5, e há um teste mostrando isso.</p><p>Para mostrar as travas agindo, rodamos dois testes com os limites em 0,5% do capital: o de ganho foi atingido em 58 pregões e o de perda em 50, sempre com o registro no diário e a parada até o dia seguinte.</p></aside>
   </section>
@@ -366,12 +394,12 @@
     <div class="secao">Aprendizado de máquina · <b>Random Forest dentro do MetaTrader 5</b></div>
     <h2>Treinamento do modelo com a ALGLIB</h2>
     <div class="cols c2">
-      <div class="card">
-        <span class="k">o que o modelo vê e o que aprende</span>
+      <div class="card distribui">
+        <span class="k">O que o modelo vê e o que aprende</span>
         <ul class="topicos"><li><b>17 variáveis</b> na barra do sinal, só com o passado: tendência, volatilidade, momento, posição no dia, fluxo, calendário e sinal</li><li><b>Rótulo pelas três barreiras</b>, em barras de 1 minuto: 1 se a operação sai no alvo; 0 no stop, no zero a zero ou às 17:30</li><li><b>Só cerca de 12% batem o alvo:</b> os positivos são replicados só no treino</li><li><b>P é a fração de votos</b> das 100 árvores: ordena os sinais, não é a chance real</li><li><b>Sem erro out-of-bag:</b> com as réplicas ele engana; só a validação conta</li></ul>
       </div>
-      <div class="card no-verde">
-        <span class="k">o treino, como está no robô · ALGLIB</span>
+      <div class="card">
+        <span class="k">O treino</span>
         <pre class="codigo">DFBuilderCreate(construtor);
 DFBuilderSetDataset(construtor, dados, linhas, 17, 2);
 DFBuilderSetSubsampleRatio(construtor, fracao);
@@ -384,29 +412,22 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
         <p>Treino e operação calculam as variáveis <b>pela mesma função</b>: o modelo vê ao vivo o que viu no treino.</p>
       </div>
     </div>
-    <div class="nota">Otimizamos só o filtro: <b>limiar p*</b> de 0,40 a 0,70, <b>fração do treino</b> por árvore (0,20, 0,35 ou 0,50) e <b>variáveis por divisão</b> (4 ou 8). São 78 combinações por ciclo, escolhidas pelo fator de recuperação na validação, com custos.</div>
+    <div class="nota">Otimizamos somente o filtro: <b>limiar p*</b> de 0,40 a 0,70, <b>fração do treino</b> por árvore (0,20, 0,35 ou 0,50) e <b>variáveis por divisão</b> (4 ou 8). São 78 combinações por ciclo, escolhidas pelo fator de recuperação na validação, com custos.</div>
     <aside class="notas"><p>A técnica é o Random Forest, e o ponto central é que o robô treina a própria floresta, dentro do MetaTrader 5.</p><p>O que o modelo vê: 17 variáveis calculadas na barra do sinal, só com dados do passado. O que ele aprende: o rótulo das três barreiras. Cada candidato do histórico é simulado em barras de 1 minuto com as mesmas saídas do robô, e vale 1 se sai no alvo e 0 nos outros casos. Só cerca de 12% batem o alvo, então replicamos os positivos no treino, e só no treino.</p><p>A saída P é a fração das 100 árvores que votam em "bate o alvo". Ela ordena os sinais, mas não é a probabilidade real, porque o treino é balanceado.</p><p>À direita está o treino como aparece no código, com a ALGLIB que acompanha o MetaTrader: cria o construtor, entrega os dados com 17 variáveis e 2 classes, define a fração da amostra, as variáveis por divisão e a semente, e constrói a floresta. Uma chamada, DFProcess, devolve o P.</p><p>Um cuidado de implementação: o treino e a operação calculam as variáveis pela mesma função. É o que garante que o modelo veja ao vivo exatamente o que viu no treino.</p><p>O que se otimiza é só o filtro: o limiar, a fração do treino por árvore e as variáveis por divisão. São 78 combinações por ciclo, escolhidas pelo fator de recuperação das operações filtradas na validação, já com custos. A regra e as saídas ficam fixas.</p></aside>
   </section>
 
   <!-- 06 janela movel -->
   <section class="slide enx ampla">
-    <div class="secao">Aprendizado de máquina · <b>walk-forward</b></div>
+    <div class="secao">Aprendizado de máquina · <b>Walk-forward</b></div>
     <h2>Janela móvel de treino, validação e operação</h2>
-    <div class="fig" style="margin-top:24px">
-      <svg viewBox="0 0 1110 196" aria-hidden="true">
-        <g font-family="IBM Plex Mono" font-size="13">
-          <g data-ciclos></g>
-          <line x1="70" y1="168" x2="1104" y2="168" stroke="#284A3C"/>
-          <text x="70" y="190" fill="#5A7568">tempo →  cada ciclo avança 20 pregões</text>
-          <text x="1104" y="190" fill="#F2B84B" text-anchor="end">execuções somadas = resultado fora da amostra</text>
-        </g>
-      </svg>
+    <div class="fig fig-janela" style="margin-top:24px">
+      <svg viewBox="0 0 1110 206" aria-hidden="true"><line x1="84" y1="170" x2="1104" y2="170" stroke="#284A3C" stroke-width="2"/><g font-family="IBM Plex Mono" font-size="13.3"><text x="0" y="27" fill="#8BA89A">Ciclo 1</text><rect x="84" y="8" width="500" height="28" rx="14" fill="rgba(94,230,168,.16)" stroke="#5EE6A8"/><text x="334.0" y="27" fill="#5EE6A8" text-anchor="middle">Treino · 90 pregões</text><rect x="590" y="8" width="166" height="28" rx="14" fill="rgba(139,168,154,.14)" stroke="#8BA89A"/><text x="673.0" y="27" fill="#E6F2EC" text-anchor="middle">Validação · 30</text><rect x="762" y="8" width="110" height="28" rx="14" fill="rgba(242,184,75,.18)" stroke="#F2B84B"/><text x="817.0" y="27" fill="#F2B84B" text-anchor="middle">Opera · 20</text><line x1="762" y1="40" x2="762" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><line x1="872" y1="40" x2="872" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><rect x="762" y="167" width="110" height="6" rx="3" fill="#F2B84B"/><text x="0" y="75" fill="#8BA89A">Ciclo 2</text><rect x="200" y="56" width="500" height="28" rx="14" fill="rgba(94,230,168,.16)" stroke="#5EE6A8"/><text x="450.0" y="75" fill="#5EE6A8" text-anchor="middle">Treino · 90 pregões</text><rect x="706" y="56" width="166" height="28" rx="14" fill="rgba(139,168,154,.14)" stroke="#8BA89A"/><text x="789.0" y="75" fill="#E6F2EC" text-anchor="middle">Validação · 30</text><rect x="878" y="56" width="110" height="28" rx="14" fill="rgba(242,184,75,.18)" stroke="#F2B84B"/><text x="933.0" y="75" fill="#F2B84B" text-anchor="middle">Opera · 20</text><line x1="878" y1="88" x2="878" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><line x1="988" y1="88" x2="988" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><rect x="878" y="167" width="110" height="6" rx="3" fill="#F2B84B"/><text x="0" y="123" fill="#8BA89A">Ciclo 3</text><rect x="316" y="104" width="500" height="28" rx="14" fill="rgba(94,230,168,.16)" stroke="#5EE6A8"/><text x="566.0" y="123" fill="#5EE6A8" text-anchor="middle">Treino · 90 pregões</text><rect x="822" y="104" width="166" height="28" rx="14" fill="rgba(139,168,154,.14)" stroke="#8BA89A"/><text x="905.0" y="123" fill="#E6F2EC" text-anchor="middle">Validação · 30</text><rect x="994" y="104" width="110" height="28" rx="14" fill="rgba(242,184,75,.18)" stroke="#F2B84B"/><text x="1049.0" y="123" fill="#F2B84B" text-anchor="middle">Opera · 20</text><line x1="994" y1="136" x2="994" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><line x1="1104" y1="136" x2="1104" y2="164" stroke="#F2B84B" stroke-opacity=".35" stroke-dasharray="2 4"/><rect x="994" y="167" width="110" height="6" rx="3" fill="#F2B84B"/><text x="84" y="196" fill="#8BA89A">Tempo →  cada ciclo avança 20 pregões</text><text x="1104" y="196" fill="#F2B84B" text-anchor="end">Execuções somadas = resultado fora da amostra</text></g></svg>
     </div>
     <div class="nums">
-      <div><div class="v up">120</div><div class="l">pregões na janela de treinamento (90 + 30)</div></div>
-      <div><div class="v amb">20</div><div class="l">pregões de execução por ciclo</div></div>
-      <div><div class="v">48</div><div class="l">ciclos em 957 pregões</div></div>
-      <div><div class="v">~4 s</div><div class="l">por ciclo: 8 florestas e a validação</div></div>
+      <div><div class="v up">120</div><div class="l">Pregões na janela de treinamento (90 + 30)</div></div>
+      <div><div class="v amb">20</div><div class="l">Pregões de execução por ciclo</div></div>
+      <div><div class="v">48</div><div class="l">Ciclos em 957 pregões</div></div>
+      <div><div class="v">~4 s</div><div class="l">Por ciclo: 8 florestas e a validação</div></div>
     </div>
     <div class="nota">O robô conta os pregões e <b>retreina sozinho</b> conforme o tempo do Testador anda. O modelo que opera um trecho nunca viu aquele trecho.</div>
     <aside class="notas"><p>A arquitetura temporal é a janela móvel, o walk-forward. Cada ciclo usa 120 pregões: 90 para treinar e os 30 seguintes para escolher os parâmetros. A combinação vencedora é retreinada nos 120 e opera os 20 pregões seguintes. Depois tudo avança 20 pregões.</p><p>Na prática, isso significa que um único backtest no Testador já é o teste fora da amostra: o robô conta os pregões e retreina sozinho conforme o tempo simulado anda, e o Testador não deixa ver barras futuras. O modelo que opera um trecho nunca viu aquele trecho.</p><p>De 2023 a outubro de 2026 foram 957 pregões e 48 ciclos. Cada ciclo leva cerca de 4 segundos: são 8 florestas, mais a simulação das 78 combinações na validação. Na proposta tínhamos medido que a ALGLIB treinava em segundos, e isso se confirmou.</p><p>Se nenhuma combinação cumpre os mínimos na validação, 20 operações e fator de lucro de 1,05, o robô não opera naquele ciclo. Isso aconteceu em 8 dos 48.</p></aside>
@@ -414,55 +435,54 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
 
   <!-- 07 parametros -->
   <section class="slide enx">
-    <div class="secao">Funcionamento · <b>parâmetros de entrada</b></div>
+    <div class="secao">Funcionamento · <b>Parâmetros de entrada</b></div>
     <h2>Parâmetros configuráveis e modos de operação</h2>
     <div class="cols c-larga">
       <div class="card preenche">
-        <span class="k">grupos de parâmetros · padrão entre parênteses</span>
+        <span class="k">Grupos de parâmetros</span>
         <table class="apertada">
-          <tr><td class="campo">Regra</td><td class="desc">período do DMI (12), ADX mínimo (20)</td></tr>
+          <tr><td class="campo">Regra</td><td class="desc">Período do DMI (12), ADX mínimo (20)</td></tr>
           <tr><td class="campo">Saídas</td><td class="desc">ATR (14), stop (1,5), alvo (3,0), zero a zero (1,5)</td></tr>
-          <tr><td class="campo">Tamanho da posição</td><td class="desc">por risco ou lote fixo, risco por operação, teto de contratos</td></tr>
-          <tr><td class="campo">Horários</td><td class="desc">primeira entrada, última entrada, encerramento</td></tr>
-          <tr><td class="campo">Limites diários</td><td class="desc">ganho, perda, operações, stops seguidos</td></tr>
-          <tr><td class="campo">Modelo</td><td class="desc">modo do filtro, janelas (90, 30, 20), árvores (100), semente, custo</td></tr>
-          <tr><td class="campo">Execução</td><td class="desc">magic number, símbolo das ordens, diário detalhado</td></tr>
+          <tr><td class="campo">Tamanho da posição</td><td class="desc">Por risco ou lote fixo, risco por operação, teto de contratos</td></tr>
+          <tr><td class="campo">Horários</td><td class="desc">Primeira entrada, última entrada, encerramento</td></tr>
+          <tr><td class="campo">Limites diários</td><td class="desc">Ganho, perda, operações, stops seguidos</td></tr>
+          <tr><td class="campo">Modelo</td><td class="desc">Modo do filtro, janelas (90, 30, 20), árvores (100), semente, custo</td></tr>
+          <tr><td class="campo">Execução</td><td class="desc">Magic number, símbolo das ordens, diário detalhado</td></tr>
         </table>
       </div>
-      <div class="card no-verde">
-        <span class="k">modo do filtro · a comparação do enunciado</span>
+      <div class="card">
+        <span class="k">Modo do filtro</span>
         <div class="passo"><i style="border-color:var(--dim)"></i><div><h3>Desligado</h3><p>Opera todo candidato da regra.</p></div></div>
         <div class="passo"><i style="background:var(--amb);border-color:var(--amb)"></i><div><h3>Padrão</h3><p>Floresta com parâmetros fixos: p* 0,50, fração 0,35, 4 variáveis.</p></div></div>
         <div class="passo"><i style="background:var(--mint)"></i><div><h3>Otimizado</h3><p>Parâmetros escolhidos na validação a cada ciclo. É o robô da proposta.</p></div></div>
       </div>
     </div>
-    <div class="nota">Parâmetro sem sentido é recusado na inicialização, com o motivo no diário: testamos <b>seis casos</b>, e os seis foram recusados.</div>
     <aside class="notas"><p>Todos os valores do robô são parâmetros de entrada, organizados em sete grupos, e podem ser alterados sem tocar no código: a regra, as saídas, o tamanho da posição, os horários, os limites diários, o modelo e a execução.</p><p>O parâmetro que organiza a comparação pedida no enunciado é o modo do filtro. Desligado, o robô opera todo candidato da regra. Padrão, usa a floresta com parâmetros fixos, sem busca. Otimizado, escolhe os parâmetros na validação a cada ciclo, que é o robô da proposta. Os três rodam no mesmo código, com o mesmo período e os mesmos custos.</p><p>E o robô valida o que recebe: parâmetro sem sentido é recusado logo na inicialização, com a mensagem do motivo. Testamos seis casos, como stop zero, horário fora do formato e limite negativo, e os seis foram recusados.</p><p>Na demonstração, esta é a tela de parâmetros do MetaTrader: é só arrastar o robô para o gráfico de WIN$ em 15 minutos e abrir a aba de parâmetros de entrada.</p></aside>
   </section>
 
   <!-- 08 backtest -->
   <section class="slide enx">
-    <div class="secao">Backtest · <b>relatório do Testador de Estratégias</b></div>
+    <div class="secao">Backtest · <b>Relatório do Testador de Estratégias</b></div>
     <h2>Backtest no WIN$, de 2023 a outubro de 2026</h2>
     <div class="nums">
-      <div><div class="v up">R$ 6.562</div><div class="l">lucro líquido, sobre R$ 20 mil</div></div>
-      <div><div class="v">1,15</div><div class="l">fator de lucro</div></div>
-      <div><div class="v amb">10,20%</div><div class="l">rebaixamento máximo (R$ 2.074,20)</div></div>
-      <div><div class="v">52,6%</div><div class="l">de acerto em 813 operações</div></div>
+      <div><div class="v up">R$ 6.562</div><div class="l">Lucro líquido, sobre R$ 20 mil</div></div>
+      <div><div class="v">1,15</div><div class="l">Fator de lucro</div></div>
+      <div><div class="v amb">10,20%</div><div class="l">Rebaixamento máximo (R$ 2.074,20)</div></div>
+      <div><div class="v">52,6%</div><div class="l">Taxa de acerto em 813 operações</div></div>
     </div>
     <div class="cols c2" style="margin-top:20px">
       <div class="card">
-        <span class="k">configuração do teste</span>
+        <span class="k">Configuração do teste</span>
         <table class="apertada">
           <tr><td class="campo">Ativo e período</td><td class="desc"><code>WIN$</code>, M15</td></tr>
           <tr><td class="campo">Datas</td><td class="desc">02/01/2023 a 30/10/2026</td></tr>
           <tr><td class="campo">Modelagem</td><td class="desc">OHLC de 1 minuto, 96% de qualidade</td></tr>
           <tr><td class="campo">Conta</td><td class="desc">R$ 20.000, netting, 1:1</td></tr>
-          <tr><td class="campo">Robô</td><td class="desc">filtro otimizado, parâmetros padrão</td></tr>
+          <tr><td class="campo">Robô</td><td class="desc">Filtro otimizado, parâmetros padrão</td></tr>
         </table>
       </div>
-      <div class="card no-amb">
-        <span class="k">o mesmo teste, com custos</span>
+      <div class="card">
+        <span class="k">O mesmo teste, com custos</span>
         <table class="apertada">
           <tr><td class="campo">Lucro líquido</td><td class="num">R$ 4.108,40</td></tr>
           <tr><td class="campo">Fator de lucro</td><td class="num">1,09</td></tr>
@@ -476,67 +496,55 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
   </section>
 
   <!-- 09 comparacao -->
-  <section class="slide enx resultados">
-    <div class="secao">Resultados · <b>padrão × otimizado × sem filtro</b></div>
+  <section class="slide enx resultados comparacao">
+    <div class="secao">Resultados · <b>Padrão × otimizado × sem filtro</b></div>
     <h2>Comparação entre parâmetros padrão e otimizados</h2>
     <div class="cols c2">
       <div class="card">
-        <span class="k">resultado acumulado com custos · R$</span>
-        <div class="fig" style="padding:12px 10px 6px"><svg viewBox="0 0 500 268" role="img" aria-label="Resultado acumulado com custos, de 2023 a outubro de 2026, das três versões"><line x1="70" y1="238.0" x2="374" y2="238.0" stroke="#1C3229" stroke-width="1"/><text x="62" y="242.0" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">−2,5 mil</text><line x1="70" y1="192.8" x2="374" y2="192.8" stroke="#284A3C" stroke-width="1"/><text x="62" y="196.8" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">R$ 0</text><line x1="70" y1="147.6" x2="374" y2="147.6" stroke="#1C3229" stroke-width="1"/><text x="62" y="151.6" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">2,5 mil</text><line x1="70" y1="102.4" x2="374" y2="102.4" stroke="#1C3229" stroke-width="1"/><text x="62" y="106.4" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">5 mil</text><line x1="70" y1="57.2" x2="374" y2="57.2" stroke="#1C3229" stroke-width="1"/><text x="62" y="61.2" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">7,5 mil</text><line x1="70" y1="12.0" x2="374" y2="12.0" stroke="#1C3229" stroke-width="1"/><text x="62" y="16.0" text-anchor="end" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">10 mil</text><line x1="70.0" y1="238" x2="70.0" y2="243" stroke="#284A3C"/><text x="109.3" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">2023</text><line x1="149.3" y1="238" x2="149.3" y2="243" stroke="#284A3C"/><text x="188.8" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">2024</text><line x1="228.7" y1="238" x2="228.7" y2="243" stroke="#284A3C"/><text x="268.0" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">2025</text><line x1="308.0" y1="238" x2="308.0" y2="243" stroke="#284A3C"/><text x="340.8" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#7F9C8E">2026</text><path d="M70.0 192.8 L71.1 188.2 L72.6 196.2 L74.1 193.0 L75.6 206.3 L77.2 193.6 L78.7 213.7 L80.2 216.4 L81.7 216.5 L83.2 223.9 L84.8 229.8 L86.3 226.1 L87.8 217.7 L89.3 207.9 L90.6 201.0 L92.4 200.8 L93.7 210.5 L95.4 219.6 L96.9 197.9 L98.4 203.1 L100.0 211.3 L101.5 225.6 L103.0 228.9 L104.5 227.0 L106.0 227.0 L107.6 228.5 L109.1 205.1 L110.6 212.8 L112.1 188.6 L113.6 177.6 L115.2 167.5 L116.7 179.1 L118.2 176.4 L119.7 182.6 L121.2 172.3 L122.8 159.8 L124.3 159.4 L125.8 168.3 L127.3 157.9 L128.8 146.5 L130.4 141.2 L131.9 129.9 L133.4 137.6 L134.9 144.4 L136.4 135.1 L138.0 133.1 L139.5 119.2 L141.0 121.6 L142.5 120.2 L144.0 125.5 L145.6 123.9 L147.1 130.9 L148.4 129.7 L150.1 122.5 L151.6 124.0 L153.2 111.2 L154.7 107.8 L156.2 111.8 L157.7 104.2 L159.2 96.8 L160.8 96.6 L162.3 95.3 L163.8 103.5 L165.3 111.9 L166.8 111.4 L168.1 116.2 L169.9 112.6 L171.4 103.4 L172.9 104.7 L174.4 105.1 L176.0 108.2 L177.5 109.6 L179.0 111.3 L180.5 112.9 L182.0 111.5 L183.6 112.5 L185.1 113.4 L186.6 130.3 L188.1 130.4 L189.6 132.9 L191.2 140.1 L192.7 132.6 L194.2 131.1 L195.7 125.8 L197.2 108.7 L198.8 106.1 L200.3 92.2 L201.8 98.1 L203.3 93.1 L204.8 93.4 L206.4 86.8 L207.9 93.9 L209.4 97.5 L210.9 107.8 L212.4 115.5 L214.0 134.0 L215.5 124.6 L217.0 121.6 L218.3 132.4 L220.0 132.4 L221.6 131.4 L223.1 130.7 L224.6 120.7 L226.1 112.1 L227.6 113.8 L229.2 113.3 L230.7 113.6 L232.2 104.6 L233.7 107.8 L235.2 100.1 L236.8 107.1 L238.3 93.8 L239.8 97.4 L241.3 83.3 L242.8 76.5 L244.4 66.8 L245.9 58.7 L247.4 65.9 L248.9 66.9 L250.4 86.2 L251.7 107.9 L253.5 109.2 L255.0 111.3 L256.5 106.4 L258.0 99.4 L259.6 89.0 L261.1 99.4 L262.6 104.0 L264.1 123.6 L265.6 117.7 L267.2 124.9 L268.7 118.2 L270.2 111.8 L271.7 117.9 L273.2 117.1 L274.8 129.2 L276.3 136.7 L277.8 136.2 L279.3 118.3 L280.8 115.4 L282.4 111.5 L283.9 117.0 L285.4 115.7 L286.9 119.9 L288.4 117.9 L290.0 116.9 L291.5 133.7 L293.0 139.9 L294.5 136.3 L296.0 124.4 L297.6 126.9 L299.1 138.3 L300.6 134.3 L302.1 131.8 L303.6 139.4 L305.2 139.3 L306.7 133.2 L308.2 135.2 L309.7 131.5 L311.2 121.6 L312.8 84.5 L314.3 98.0 L315.8 89.6 L317.3 84.9 L318.8 71.0 L320.4 76.1 L321.9 70.8 L323.4 78.0 L324.9 81.4 L326.4 89.8 L327.7 104.4 L329.5 111.2 L331.0 113.7 L332.5 115.8 L333.8 98.9 L335.6 91.7 L337.1 90.6 L338.6 80.8 L340.1 87.6 L341.6 76.2 L343.2 82.5 L344.7 86.8 L346.2 91.8 L347.7 105.1 L349.2 95.2 L350.8 96.8 L352.3 97.9 L353.8 97.2 L355.3 86.8 L356.8 83.1 L358.4 69.3 L359.9 71.3 L361.4 53.4 L362.9 43.7 L364.4 61.0 L366.0 59.1 L367.5 55.8 L369.0 93.4 L370.5 108.9 L372.0 109.9 L373.6 66.6" fill="none" stroke="#8BA89A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M70.0 192.8 L71.1 196.5 L72.6 197.0 L74.1 201.4 L75.6 200.9 L77.2 200.7 L78.3 206.2 L80.2 213.5 L81.7 208.7 L83.2 210.5 L84.8 205.7 L86.3 199.5 L87.8 207.3 L88.7 205.0 L90.4 195.6 L92.4 203.5 L93.7 204.3 L94.8 203.0 L96.3 204.9 L98.4 208.9 L100.0 208.9 L101.1 218.1 L102.6 220.1 L104.1 220.4 L106.0 216.0 L107.1 221.8 L108.7 221.8 L113.6 214.1 L114.5 209.4 L116.7 208.4 L117.8 210.9 L119.5 215.9 L121.2 207.9 L122.5 205.6 L123.9 205.6 L125.8 209.5 L126.9 206.2 L128.6 201.4 L130.1 201.5 L131.5 193.3 L133.4 194.1 L134.9 202.0 L136.0 199.8 L138.0 198.3 L139.5 198.4 L141.0 195.7 L142.5 200.1 L144.0 200.4 L145.6 200.3 L146.7 202.9 L148.4 205.3 L149.9 197.7 L151.6 187.9 L152.9 186.0 L154.7 183.0 L156.2 184.2 L157.7 174.0 L160.5 173.4 L162.3 172.9 L163.6 175.8 L165.3 178.1 L166.4 183.1 L168.1 183.9 L169.9 181.3 L170.8 178.4 L172.9 173.0 L174.4 171.4 L176.0 172.9 L177.5 175.0 L179.0 180.8 L180.3 178.9 L182.0 179.6 L183.1 179.8 L185.1 181.8 L186.2 181.8 L187.9 177.8 L189.4 178.4 L191.2 186.6 L192.5 184.3 L194.0 186.9 L195.3 187.0 L198.8 180.0 L200.1 176.7 L201.4 172.9 L202.7 173.0 L204.8 175.3 L205.9 179.2 L207.5 182.1 L208.5 183.7 L210.9 184.9 L212.4 184.8 L213.7 186.3 L215.3 189.9 L216.8 192.3 L220.0 191.1 L221.6 194.1 L223.1 193.2 L224.6 178.7 L226.1 180.7 L227.6 183.5 L229.2 180.9 L230.7 181.2 L232.2 180.3 L233.5 181.6 L235.2 185.0 L236.8 183.8 L238.3 164.1 L239.8 161.1 L241.3 165.4 L242.8 167.8 L244.4 161.3 L245.0 161.5 L247.4 164.9 L248.7 169.8 L251.5 171.2 L253.3 169.3 L255.0 171.0 L256.3 168.2 L257.8 168.3 L258.7 168.4 L261.1 166.4 L262.6 171.1 L263.9 171.6 L265.6 166.2 L266.9 163.3 L268.7 161.0 L271.7 162.9 L273.0 161.8 L274.3 162.1 L276.1 149.5 L277.8 148.7 L279.3 139.8 L280.6 134.7 L282.4 135.3 L283.9 135.2 L285.2 135.4 L286.9 134.1 L288.4 127.8 L290.0 127.2 L291.5 129.7 L292.1 131.0 L294.3 130.1 L296.0 124.2 L298.4 126.2 L300.6 126.3 L302.1 121.9 L303.0 117.8 L305.2 116.3 L306.0 113.2 L307.6 114.8 L309.7 111.0 L310.8 105.9 L312.3 103.8 L315.6 97.9 L316.9 92.6 L318.8 89.5 L320.1 95.2 L321.0 98.5 L323.4 95.6 L324.7 96.4 L326.2 104.1 L327.7 107.6 L329.3 115.3 L330.6 117.5 L332.3 117.0 L333.6 113.9 L335.3 111.8 L336.2 114.7 L338.6 106.4 L340.1 114.1 L341.2 103.9 L342.9 100.9 L344.7 99.5 L346.0 97.9 L347.5 96.2 L349.2 93.7 L350.8 98.7 L352.3 105.5 L353.4 107.6 L355.1 108.3 L356.6 106.3 L358.1 96.9 L359.9 109.1 L361.4 99.1 L362.7 92.1 L364.2 99.8 L366.0 106.1 L367.5 109.7 L368.8 114.8 L370.1 110.3 L372.0 116.4 L373.6 113.9" fill="none" stroke="#F2B84B" stroke-width="2" stroke-linejoin="round"/><path d="M70.0 192.8 L71.1 196.5 L72.6 198.6 L74.1 202.8 L75.6 200.2 L77.2 204.9 L78.7 215.9 L80.2 223.4 L81.7 221.5 L83.2 220.6 L84.8 214.7 L86.3 212.6 L87.8 209.6 L88.9 204.6 L90.4 193.5 L92.4 196.1 L93.7 196.0 L95.4 204.0 L96.9 195.8 L98.4 193.0 L100.0 190.2 L101.5 195.6 L114.7 195.7 L116.7 188.4 L118.2 183.8 L119.7 189.8 L121.2 181.5 L122.8 172.4 L124.3 172.3 L125.8 178.1 L127.3 180.4 L128.6 175.7 L130.1 175.9 L131.5 167.7 L133.4 168.4 L134.9 170.9 L136.0 173.4 L138.0 171.9 L139.3 171.9 L141.0 170.7 L142.5 172.2 L144.0 172.6 L145.6 174.2 L146.9 176.3 L148.4 181.2 L150.1 168.6 L151.6 158.9 L153.2 152.6 L154.7 151.6 L156.2 152.7 L157.7 149.2 L160.8 145.7 L162.3 138.6 L163.6 142.8 L165.3 148.9 L166.4 150.5 L168.1 151.3 L169.9 148.7 L170.8 145.7 L172.9 139.5 L174.4 137.9 L176.0 137.6 L177.5 137.8 L179.0 139.1 L180.5 142.4 L182.0 142.4 L183.3 147.2 L184.4 149.2 L190.9 148.2 L192.3 148.2 L194.0 150.2 L195.3 150.3 L203.1 149.7 L204.8 147.4 L206.4 147.1 L207.9 151.3 L209.2 149.2 L210.9 151.7 L212.4 153.9 L214.0 156.6 L215.5 153.7 L217.0 153.5 L218.3 155.5 L220.0 154.4 L221.6 153.2 L223.1 154.2 L224.6 139.7 L226.1 139.2 L227.6 143.6 L229.2 144.6 L230.7 145.0 L232.2 144.0 L233.7 150.4 L235.2 147.0 L236.8 149.8 L238.3 135.0 L239.8 135.9 L241.3 131.5 L242.8 133.9 L244.4 124.4 L245.5 126.7 L247.4 128.8 L248.7 135.7 L250.0 139.1 L251.5 144.6 L253.3 142.7 L254.6 144.3 L268.5 141.2 L271.7 143.0 L273.0 140.2 L274.3 138.1 L276.1 129.8 L277.8 127.2 L279.3 122.0 L280.6 116.7 L282.4 117.3 L283.9 116.3 L285.2 116.2 L286.9 117.5 L288.4 117.9 L290.0 116.2 L291.5 116.8 L292.1 115.7 L294.3 114.8 L296.0 112.2 L296.7 112.3 L299.1 120.5 L300.6 119.0 L302.1 122.0 L303.6 120.6 L305.2 117.1 L306.0 113.8 L308.2 113.9 L309.7 110.6 L311.2 104.6 L312.3 98.4 L314.3 101.5 L315.6 95.6 L317.3 93.2 L318.8 86.4 L320.4 100.2 L321.7 97.2 L323.4 102.8 L324.7 106.6 L326.2 107.3 L327.7 113.7 L329.5 117.8 L330.6 119.8 L338.6 113.4 L340.1 116.4 L341.2 106.2 L343.2 100.5 L344.7 102.5 L346.0 99.0 L347.7 99.8 L349.2 97.4 L350.8 104.1 L352.3 105.7 L353.4 107.7 L355.1 108.5 L356.6 106.5 L357.9 102.4 L359.9 112.1 L361.4 100.7 L362.9 90.6 L364.4 104.2 L366.0 114.1 L367.5 113.4 L368.4 118.5" fill="none" stroke="#5EE6A8" stroke-width="2" stroke-linejoin="round" style="filter:drop-shadow(0 0 4px rgba(94,230,168,.55))"/><circle cx="382" cy="63.6" r="4" fill="#8BA89A"/><text x="391" y="66.6" font-family="Schibsted Grotesk" font-size="13" font-weight="600" fill="#E6F2EC">Regra sem filtro</text><text x="391" y="81.6" font-family="IBM Plex Mono" font-size="12" fill="#8BA89A">R$ 6.980</text><circle cx="382" cy="110.9" r="4" fill="#F2B84B"/><text x="391" y="113.9" font-family="Schibsted Grotesk" font-size="13" font-weight="600" fill="#E6F2EC">Filtro padrão</text><text x="391" y="128.9" font-family="IBM Plex Mono" font-size="12" fill="#8BA89A">R$ 4.364</text><circle cx="382" cy="144.9" r="4" fill="#5EE6A8"/><text x="391" y="147.9" font-family="Schibsted Grotesk" font-size="13" font-weight="600" fill="#E6F2EC">Filtro otimizado</text><text x="391" y="162.9" font-family="IBM Plex Mono" font-size="12" fill="#8BA89A">R$ 4.108</text></svg></div>
-        <div class="legenda"><span><i class="n"></i>regra sem filtro</span><span><i class="a"></i>filtro padrão</span><span><i></i>filtro otimizado</span></div>
+        <span class="k">Resultado acumulado com custos · R$</span>
+        <div class="fig"><svg viewBox="0 0 660 330" role="img" aria-label="Resultado acumulado com custos, de 2023 a outubro de 2026, das três versões"><line x1="62" y1="300.0" x2="646" y2="300.0" stroke="#1C3229" stroke-width="1"/><text x="54" y="304.0" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">−2,5 mil</text><line x1="62" y1="242.4" x2="646" y2="242.4" stroke="#284A3C" stroke-width="1"/><text x="54" y="246.4" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">R$ 0</text><line x1="62" y1="184.8" x2="646" y2="184.8" stroke="#1C3229" stroke-width="1"/><text x="54" y="188.8" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">2,5 mil</text><line x1="62" y1="127.2" x2="646" y2="127.2" stroke="#1C3229" stroke-width="1"/><text x="54" y="131.2" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">5 mil</text><line x1="62" y1="69.6" x2="646" y2="69.6" stroke="#1C3229" stroke-width="1"/><text x="54" y="73.6" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">7,5 mil</text><line x1="62" y1="12.0" x2="646" y2="12.0" stroke="#1C3229" stroke-width="1"/><text x="54" y="16.0" text-anchor="end" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">10 mil</text><line x1="62.0" y1="300" x2="62.0" y2="305" stroke="#284A3C"/><text x="137.5" y="322" text-anchor="middle" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">2023</text><line x1="214.3" y1="300" x2="214.3" y2="305" stroke="#284A3C"/><text x="290.2" y="322" text-anchor="middle" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">2024</text><line x1="366.9" y1="300" x2="366.9" y2="305" stroke="#284A3C"/><text x="442.4" y="322" text-anchor="middle" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">2025</text><line x1="519.2" y1="300" x2="519.2" y2="305" stroke="#284A3C"/><text x="582.2" y="322" text-anchor="middle" font-family="IBM Plex Mono" font-size="13.2" fill="#7F9C8E">2026</text><path d="M62.0 242.4 L64.1 236.5 L67.0 246.7 L69.9 242.7 L72.8 259.6 L75.8 243.5 L78.7 269.0 L81.6 272.4 L84.5 272.6 L87.4 282.0 L90.4 289.5 L93.3 284.8 L96.2 274.1 L99.1 261.6 L101.6 252.9 L105.0 252.5 L107.5 265.0 L110.8 276.6 L113.7 248.9 L116.6 255.5 L119.6 266.0 L122.5 284.2 L125.4 288.4 L128.3 286.0 L131.2 286.0 L134.2 288.0 L137.1 258.1 L140.0 267.8 L142.9 237.1 L145.8 223.0 L148.8 210.1 L151.7 224.9 L154.6 221.5 L157.5 229.4 L160.4 216.2 L163.4 200.4 L166.3 199.8 L169.2 211.1 L172.1 197.9 L175.0 183.4 L178.0 176.6 L180.9 162.3 L183.8 172.1 L186.7 180.7 L189.6 168.9 L192.6 166.3 L195.5 148.6 L198.4 151.7 L201.3 149.9 L204.2 156.6 L207.2 154.6 L210.1 163.5 L212.6 162.0 L215.9 152.8 L218.8 154.8 L221.8 138.4 L224.7 134.1 L227.6 139.2 L230.5 129.5 L233.4 120.0 L236.4 119.8 L239.3 118.1 L242.2 128.6 L245.1 139.3 L248.0 138.6 L250.5 144.8 L253.9 140.2 L256.8 128.4 L259.7 130.1 L262.6 130.7 L265.6 134.5 L268.5 136.3 L271.4 138.5 L274.3 140.6 L277.2 138.9 L280.2 140.0 L283.1 141.2 L286.0 162.8 L288.9 162.9 L291.8 166.1 L294.8 175.2 L297.7 165.6 L300.6 163.8 L303.5 157.0 L306.4 135.2 L309.4 131.9 L312.3 114.3 L315.2 121.7 L318.1 115.3 L321.0 115.7 L324.0 107.3 L326.9 116.3 L329.8 120.9 L332.7 134.1 L335.6 143.9 L338.6 167.5 L341.5 155.4 L344.4 151.7 L346.9 165.5 L350.2 165.4 L353.2 164.2 L356.1 163.2 L359.0 150.5 L361.9 139.6 L364.8 141.7 L367.8 141.1 L370.7 141.5 L373.6 130.0 L376.5 134.1 L379.4 124.3 L382.4 133.2 L385.3 116.2 L388.2 120.9 L391.1 102.9 L394.0 94.2 L397.0 81.9 L399.9 71.5 L402.8 80.7 L405.7 81.9 L408.6 106.6 L411.1 134.3 L414.5 135.8 L417.4 138.6 L420.3 132.3 L423.2 123.3 L426.2 110.2 L429.1 123.3 L432.0 129.3 L434.9 154.2 L437.8 146.7 L440.8 155.9 L443.7 147.3 L446.6 139.2 L449.5 147.0 L452.4 145.9 L455.4 161.3 L458.3 170.9 L461.2 170.3 L464.1 147.5 L467.0 143.7 L470.0 138.8 L472.9 145.7 L475.8 144.1 L478.7 149.5 L481.6 146.9 L484.6 145.7 L487.5 167.0 L490.4 175.0 L493.3 170.4 L496.2 155.2 L499.2 158.5 L502.1 173.0 L505.0 167.8 L507.9 164.6 L510.8 174.4 L513.8 174.2 L516.7 166.5 L519.6 169.0 L522.5 164.3 L525.4 151.7 L528.4 104.4 L531.3 121.6 L534.2 110.9 L537.1 104.9 L540.0 87.2 L543.0 93.7 L545.9 86.9 L548.8 96.1 L551.7 100.5 L554.6 111.2 L557.1 129.8 L560.5 138.4 L563.4 141.6 L566.3 144.2 L568.8 122.8 L572.2 113.6 L575.1 112.1 L578.0 99.7 L580.9 108.4 L583.8 93.9 L586.8 101.9 L589.7 107.4 L592.6 113.7 L595.5 130.7 L598.4 118.0 L601.4 120.0 L604.3 121.4 L607.2 120.6 L610.1 107.3 L613.0 102.6 L616.0 85.0 L618.9 87.5 L621.8 64.7 L624.7 52.4 L627.6 74.4 L630.6 72.1 L633.5 67.8 L636.4 115.8 L639.3 135.5 L642.2 136.8 L645.2 81.6" fill="none" stroke="#8BA89A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M62.0 242.4 L64.1 247.2 L67.0 247.7 L69.9 253.3 L72.8 252.7 L75.8 252.4 L77.9 259.5 L81.6 268.8 L84.5 262.6 L87.4 264.9 L90.4 258.8 L93.3 251.0 L96.2 260.9 L97.9 258.0 L101.2 245.9 L105.0 256.0 L107.5 257.0 L109.6 255.4 L112.5 257.8 L116.6 262.9 L119.6 262.9 L121.7 274.7 L124.6 277.2 L127.5 277.6 L131.2 272.0 L133.3 279.3 L136.3 279.4 L145.8 269.6 L147.5 263.5 L151.7 262.3 L153.8 265.5 L157.1 271.8 L160.4 261.6 L162.9 258.7 L165.5 258.7 L169.2 263.7 L171.3 259.4 L174.6 253.4 L177.5 253.5 L180.1 243.1 L183.8 244.1 L186.7 254.2 L188.8 251.3 L192.6 249.4 L195.5 249.6 L198.4 246.1 L201.3 251.7 L204.2 252.1 L207.2 252.0 L209.3 255.3 L212.6 258.4 L215.5 248.6 L218.8 236.2 L221.3 233.7 L224.7 229.8 L227.6 231.4 L230.5 218.5 L235.9 217.7 L239.3 217.0 L241.8 220.7 L245.1 223.7 L247.2 230.1 L250.5 231.1 L253.9 227.7 L255.6 224.0 L259.7 217.1 L262.6 215.1 L265.6 217.1 L268.5 219.7 L271.4 227.1 L273.9 224.7 L277.2 225.6 L279.3 225.9 L283.1 228.4 L285.2 228.3 L288.5 223.3 L291.4 224.1 L294.8 234.6 L297.3 231.6 L300.2 234.8 L302.7 235.0 L309.4 226.1 L311.9 221.8 L314.4 217.1 L316.9 217.1 L321.0 220.1 L323.1 225.0 L326.1 228.8 L328.1 230.7 L332.7 232.4 L335.6 232.2 L338.1 234.2 L341.1 238.7 L344.0 241.7 L350.2 240.2 L353.2 244.1 L356.1 242.9 L359.0 224.4 L361.9 227.0 L364.8 230.6 L367.8 227.3 L370.7 227.6 L373.6 226.5 L376.1 228.1 L379.4 232.5 L382.4 230.9 L385.3 205.8 L388.2 202.0 L391.1 207.5 L394.0 210.6 L397.0 202.3 L398.2 202.5 L402.8 206.9 L405.3 213.1 L410.7 214.8 L414.1 212.5 L417.4 214.7 L419.9 211.1 L422.8 211.2 L424.5 211.3 L429.1 208.7 L432.0 214.8 L434.5 215.3 L437.8 208.4 L440.3 204.8 L443.7 201.8 L449.5 204.2 L452.0 202.9 L454.5 203.3 L457.9 187.2 L461.2 186.3 L464.1 174.9 L466.6 168.4 L470.0 169.1 L472.9 168.9 L475.4 169.3 L478.7 167.6 L481.6 159.6 L484.6 158.8 L487.5 162.0 L488.7 163.7 L492.9 162.5 L496.2 155.0 L500.8 157.5 L505.0 157.6 L507.9 152.0 L509.6 146.8 L513.8 145.0 L515.4 141.0 L518.4 142.9 L522.5 138.2 L524.6 131.7 L527.5 129.0 L533.8 121.4 L536.3 114.6 L540.0 110.7 L542.5 118.0 L544.2 122.2 L548.8 118.6 L551.3 119.5 L554.2 129.4 L557.1 133.9 L560.1 143.7 L562.6 146.4 L565.9 145.8 L568.4 141.9 L571.7 139.1 L573.4 142.8 L578.0 132.3 L580.9 142.2 L583.0 129.1 L586.3 125.3 L589.7 123.5 L592.2 121.5 L595.1 119.3 L598.4 116.2 L601.4 122.5 L604.3 131.2 L606.4 133.8 L609.7 134.8 L612.6 132.2 L615.5 120.2 L618.9 135.8 L621.8 123.0 L624.3 114.1 L627.2 123.9 L630.6 131.9 L633.5 136.5 L636.0 143.0 L638.5 137.2 L642.2 145.0 L645.2 141.9" fill="none" stroke="#F2B84B" stroke-width="2" stroke-linejoin="round"/><path d="M62.0 242.4 L64.1 247.2 L67.0 249.8 L69.9 255.1 L72.8 251.8 L75.8 257.8 L78.7 271.8 L81.6 281.4 L84.5 278.9 L87.4 277.9 L90.4 270.3 L93.3 267.7 L96.2 263.8 L98.3 257.5 L101.2 243.3 L105.0 246.7 L107.5 246.5 L110.8 256.7 L113.7 246.3 L116.6 242.6 L119.6 239.1 L122.5 246.0 L147.9 246.2 L151.7 236.8 L154.6 230.9 L157.5 238.6 L160.4 228.0 L163.4 216.4 L166.3 216.3 L169.2 223.7 L172.1 226.6 L174.6 220.6 L177.5 220.8 L180.1 210.4 L183.8 211.3 L186.7 214.5 L188.8 217.7 L192.6 215.8 L195.1 215.8 L198.4 214.3 L201.3 216.2 L204.2 216.6 L207.2 218.7 L209.7 221.3 L212.6 227.6 L215.9 211.6 L218.8 199.2 L221.8 191.2 L224.7 189.8 L227.6 191.3 L230.5 186.9 L236.4 182.3 L239.3 173.3 L241.8 178.7 L245.1 186.5 L247.2 188.5 L250.5 189.6 L253.9 186.2 L255.6 182.4 L259.7 174.5 L262.6 172.5 L265.6 172.0 L268.5 172.3 L271.4 174.0 L274.3 178.2 L277.2 178.2 L279.7 184.3 L281.8 186.9 L294.3 185.6 L296.9 185.6 L300.2 188.1 L302.7 188.3 L317.7 187.5 L321.0 184.6 L324.0 184.1 L326.9 189.6 L329.4 186.9 L332.7 190.0 L335.6 192.8 L338.6 196.3 L341.5 192.5 L344.4 192.3 L346.9 194.8 L350.2 193.4 L353.2 191.9 L356.1 193.2 L359.0 174.7 L361.9 174.1 L364.8 179.7 L367.8 181.0 L370.7 181.5 L373.6 180.2 L376.5 188.4 L379.4 184.1 L382.4 187.6 L385.3 168.8 L388.2 169.9 L391.1 164.3 L394.0 167.4 L397.0 155.2 L399.1 158.1 L402.8 160.8 L405.3 169.7 L407.8 173.9 L410.7 181.0 L414.1 178.6 L416.6 180.6 L443.3 176.6 L449.5 178.9 L452.0 175.3 L454.5 172.7 L457.9 162.1 L461.2 158.8 L464.1 152.2 L466.6 145.5 L470.0 146.2 L472.9 144.9 L475.4 144.8 L478.7 146.5 L481.6 146.9 L484.6 144.8 L487.5 145.6 L488.7 144.2 L492.9 143.0 L496.2 139.7 L497.5 139.8 L502.1 150.2 L505.0 148.4 L507.9 152.2 L510.8 150.3 L513.8 146.0 L515.4 141.7 L519.6 141.8 L522.5 137.6 L525.4 130.0 L527.5 122.1 L531.3 126.1 L533.8 118.6 L537.1 115.5 L540.0 106.9 L543.0 124.4 L545.5 120.6 L548.8 127.7 L551.3 132.5 L554.2 133.4 L557.1 141.6 L560.5 146.8 L562.6 149.4 L578.0 141.3 L580.9 145.1 L583.0 132.0 L586.8 124.7 L589.7 127.3 L592.2 122.8 L595.5 123.9 L598.4 120.8 L601.4 129.4 L604.3 131.4 L606.4 134.0 L609.7 134.9 L612.6 132.4 L615.1 127.2 L618.9 139.6 L621.8 125.0 L624.7 112.1 L627.6 129.5 L630.6 142.1 L633.5 141.2 L635.2 147.7" fill="none" stroke="#5EE6A8" stroke-width="2" stroke-linejoin="round" style="filter:drop-shadow(0 0 4px rgba(94,230,168,.55))"/><circle cx="645.2" cy="81.6" r="4" fill="#8BA89A" stroke="#0E1D17" stroke-width="2"/><circle cx="645.2" cy="141.9" r="4" fill="#F2B84B" stroke="#0E1D17" stroke-width="2"/><circle cx="635.2" cy="147.7" r="4" fill="#5EE6A8" stroke="#0E1D17" stroke-width="2"/></svg></div>
+        <div class="legenda"><span><i class="n"></i>Sem filtro <b>R$ 6.980</b></span><span><i class="a"></i>Padrão <b>R$ 4.364</b></span><span><i class=""></i>Otimizado <b>R$ 4.108</b></span></div>
       </div>
       <div class="card preenche">
-        <span class="k">com custos · mesmo período</span>
-        <table>
-          <tr><th></th><th style="text-align:right">sem filtro</th><th style="text-align:right">padrão</th><th style="text-align:right">otimizado</th></tr>
+        <span class="k">Com custos · Mesmo período</span>
+        <table class="cheia">
+          <tr><th></th><th style="text-align:right">Sem filtro</th><th style="text-align:right">Padrão</th><th style="text-align:right">Otimizado</th></tr>
           <tr><td class="campo">Operações</td><td class="num">2.672</td><td class="num">604</td><td class="num">813</td></tr>
-          <tr><td class="campo">Lucro líquido</td><td class="num">R$ 6.980</td><td class="num">R$ 4.364</td><td class="num">R$ 4.108</td></tr>
+          <tr><td class="campo">Lucro líquido <small>R$</small></td><td class="num">6.980</td><td class="num">4.364</td><td class="num">4.108</td></tr>
           <tr><td class="campo">Fator de lucro</td><td class="num">1,05</td><td class="num">1,15</td><td class="num">1,09</td></tr>
-          <tr><td class="campo">Rebaixamento</td><td class="num">R$ 4.990</td><td class="num">R$ 1.943</td><td class="num">R$ 2.182</td></tr>
+          <tr><td class="campo">Rebaixamento <small>R$</small></td><td class="num">4.990</td><td class="num">1.943</td><td class="num">2.182</td></tr>
           <tr class="destaque"><td class="campo">Recuperação</td><td class="num">1,40</td><td class="num">2,25</td><td class="num">1,88</td></tr>
         </table>
       </div>
     </div>
-    <div class="nota">Os dois filtros superam a regra sem filtro em <b>fator de recuperação</b>, a medida que escolhemos na proposta. O filtro com parâmetros fixos foi melhor que o otimizado.</div>
     <aside class="notas"><p>Agora a comparação que o enunciado pede, no mesmo período e com os mesmos custos: a regra sem filtro, o filtro com parâmetros padrão e o filtro otimizado.</p><p>O gráfico é o resultado acumulado, em reais, já com custos. A linha tracejada é a regra sem filtro: ganha mais no total, R$ 6.980, mas com um caminho muito mais acidentado. As duas linhas do filtro terminam perto de R$ 4.100 a R$ 4.400, com oscilação bem menor.</p><p>Na tabela: o filtro opera entre um quarto e um terço das vezes, 604 e 813 operações contra 2.672. O fator de lucro sobe de 1,05 para 1,15 no padrão e 1,09 no otimizado. E o rebaixamento cai de R$ 4.990 para cerca de R$ 2 mil, menos da metade.</p><p>A medida que escolhemos na proposta foi o fator de recuperação, lucro dividido pelo rebaixamento. Nela, os dois filtros superam a regra sem filtro: 2,25 e 1,88 contra 1,40.</p><p>Um resultado que não esperávamos: o filtro com parâmetros fixos foi melhor que o otimizado. Voltamos a isso na próxima lâmina.</p></aside>
   </section>
 
   <!-- 10 hipotese e o que o modelo aprendeu -->
-  <section class="slide enx resultados">
-    <div class="secao">Resultados · <b>análise do modelo</b></div>
+  <section class="slide enx resultados analise">
+    <div class="secao">Resultados · <b>Análise do modelo</b></div>
     <h2>Avaliação da hipótese e importância das variáveis</h2>
+    <div class="nums">
+      <div><div class="v up">0,68</div><div class="l">AUC média fora da amostra</div></div>
+      <div><div class="v">40 de 48</div><div class="l">Ciclos aprovados na validação, no modo otimizado</div></div>
+      <div><div class="v amb">27 de 48</div><div class="l">Ciclos em que o filtro padrão supera a regra sem filtro</div></div>
+      <div><div class="v">23 de 48</div><div class="l">Ciclos em que o filtro otimizado supera a regra sem filtro</div></div>
+    </div>
     <div class="cols c2">
       <div class="card">
-        <span class="k">filtro supera a regra sem filtro em fator de recuperação?</span>
-        <table>
-          <tr><th></th><th>padrão</th><th>otimizado</th></tr>
-          <tr><td class="campo">Na curva completa</td><td><span class="tag ok">sim · 2,25</span></td><td><span class="tag ok">sim · 1,88</span></td></tr>
-          <tr><td class="campo">Na maioria dos ciclos</td><td><span class="tag ok">sim · 27 de 48</span></td><td><span class="tag no">não · 23 de 48</span></td></tr>
+        <span class="k">Fator de lucro por ano, com custos</span>
+        <table class="cheia">
+          <tr><th></th><th style="text-align:right">2023</th><th style="text-align:right">2024</th><th style="text-align:right">2025</th><th style="text-align:right">2026</th></tr>
+          <tr><td class="campo">Sem filtro</td><td class="num">1,09</td><td class="num">1,03</td><td class="num">0,96</td><td class="num">1,10</td></tr><tr><td class="campo">Filtro padrão</td><td class="num">0,92</td><td class="num">1,19</td><td class="num">1,60</td><td class="num">1,01</td></tr><tr><td class="campo">Filtro otimizado</td><td class="num">1,04</td><td class="num">1,27</td><td class="num">1,18</td><td class="num">0,99</td></tr>
         </table>
-        <ul class="topicos"><li><b>A otimização se ajustou ao ruído:</b> fator de lucro médio de 1,90 na validação e 1,09 fora da amostra</li><li><b>Nenhuma versão é estável ano a ano:</b> o otimizado fez 1,04, 1,27, 1,18 e 0,99</li><li><b>Em 8 ciclos o robô não operou:</b> nenhuma combinação cumpriu os mínimos da validação</li></ul>
       </div>
-      <div class="card no-verde">
-        <span class="k">o que mais pesa na decisão · queda da AUC ao embaralhar a variável</span>
-        <div class="fig" style="padding:12px 14px 6px"><svg viewBox="0 0 500 196" role="img" aria-label="Importância das variáveis: queda média da AUC ao embaralhar cada uma"><text x="184" y="21" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">minutos desde a abertura</text><path d="M196 8 h238.0 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-238.0 z" fill="#5EE6A8" opacity="1"/><text x="446.0" y="21" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,067</text><text x="184" y="52" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">candidatos no dia</text><path d="M196 39 h49.8 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-49.8 z" fill="#5EE6A8" opacity="0.55"/><text x="257.8" y="52" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,015</text><text x="184" y="83" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">dia da semana</text><path d="M196 70 h31.1 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-31.1 z" fill="#5EE6A8" opacity="0.55"/><text x="239.1" y="83" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,010</text><text x="184" y="114" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">ATR ÷ preço</text><path d="M196 101 h20.6 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-20.6 z" fill="#5EE6A8" opacity="0.55"/><text x="228.6" y="114" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,007</text><text x="184" y="145" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">gap de abertura</text><path d="M196 132 h14.9 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-14.9 z" fill="#5EE6A8" opacity="0.55"/><text x="222.9" y="145" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,005</text><text x="184" y="176" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">amplitude do dia</text><path d="M196 163 h14.5 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-14.5 z" fill="#5EE6A8" opacity="0.55"/><text x="222.5" y="176" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,005</text></svg></div>
-        <p><b>AUC fora da amostra: 0,68</b>, acima de 0,5 em todos os ciclos. O modelo ordena os sinais, e o que ele mais usa é o horário.</p>
+      <div class="card">
+        <span class="k">Importância das variáveis por permutação</span>
+        <div class="fig"><svg viewBox="0 0 500 196" role="img" aria-label="Importância das variáveis: queda média da AUC ao embaralhar cada uma"><text x="184" y="21" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">Minutos desde a abertura</text><path d="M196 8 h238.0 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-238.0 z" fill="#5EE6A8" opacity="1"/><text x="446.0" y="21" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,067</text><text x="184" y="52" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">Candidatos no dia</text><path d="M196 39 h49.8 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-49.8 z" fill="#5EE6A8" opacity="0.55"/><text x="257.8" y="52" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,015</text><text x="184" y="83" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">Dia da semana</text><path d="M196 70 h31.1 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-31.1 z" fill="#5EE6A8" opacity="0.55"/><text x="239.1" y="83" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,010</text><text x="184" y="114" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">ATR ÷ preço</text><path d="M196 101 h20.6 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-20.6 z" fill="#5EE6A8" opacity="0.55"/><text x="228.6" y="114" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,007</text><text x="184" y="145" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">Gap de abertura</text><path d="M196 132 h14.9 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-14.9 z" fill="#5EE6A8" opacity="0.55"/><text x="222.9" y="145" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,005</text><text x="184" y="176" text-anchor="end" font-family="Schibsted Grotesk" font-size="13" fill="#E6F2EC">Amplitude do dia</text><path d="M196 163 h14.5 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 h-14.5 z" fill="#5EE6A8" opacity="0.55"/><text x="222.5" y="176" font-family="IBM Plex Mono" font-size="12.5" fill="#E6F2EC">0,005</text></svg></div>
+        <p>Queda média da AUC na validação ao embaralhar cada variável. O horário do sinal é a variável de maior peso.</p>
       </div>
     </div>
-    <div class="nota alerta">O rótulo conta como erro a operação que fecha com lucro às 17:30. Um sinal tardio não tem tempo de andar 3 ATR, e <b>o modelo aprendeu sobretudo a evitar entradas tardias</b>.</div>
     <aside class="notas"><p>Na proposta escrevemos que a hipótese se confirmaria se o filtro superasse a regra sem filtro em fator de recuperação na curva completa e na maioria dos ciclos, e que, se não superasse, isso seria relatado. Então o resultado, sem arredondar a favor: confirmou em parte.</p><p>Na curva completa, os dois filtros superam. Na maioria dos ciclos, só o filtro padrão supera, 27 de 48. O otimizado supera em 23 de 48, contando como não superados os 8 ciclos em que ele não operou.</p><p>Por que o otimizado foi pior que o padrão: a escolha entre 78 combinações, em 30 pregões de validação, se ajustou ao ruído. Nos ciclos aprovados, o fator de lucro médio na validação era 1,90; fora da amostra, a curva completa ficou em 1,09. É o risco que Bailey e coautores descrevem, e que tentamos conter com a grade pequena. E nenhuma versão é estável ano a ano: o otimizado teve um ano em 0,99.</p><p>À direita, o que o modelo aprendeu. Medimos a importância por permutação: embaralhamos uma variável por vez na validação e vemos quanto a AUC cai. A AUC fora da amostra foi de 0,68 em média, acima de 0,5 em todos os ciclos, então o modelo de fato ordena os sinais. Mas a variável que mais pesa, de longe, é o horário do sinal.</p><p>A explicação está no rótulo. Ele conta como erro a operação que fecha com lucro às 17h30, e um sinal tardio não tem tempo de andar 3 ATR. O modelo aprendeu sobretudo a evitar entradas tardias. Isso já estava anotado como pendência na proposta: 27,7% dos candidatos fecham com lucro no encerramento e contam como zero.</p></aside>
-  </section>
-
-  <!-- 11 conferencias -->
-  <section class="slide enx janelas">
-    <div class="secao">Verificação · <b>conferências e testes funcionais</b></div>
-    <h2>Testes de verificação do robô</h2>
-    <div class="cols c2" style="margin-top:22px;gap:18px">
-      <div class="card no-verde"><span class="k"><span class="ponto v"></span>contra o robô do Trabalho 01</span><h3>383 operações nos dois, R$ 1.567,00 nos dois</h3><ul class="topicos"><li>Modelo desligado e parâmetros do Trabalho 01, mesmo símbolo e período</li><li>Mesmas compras e vendas, mesmo rebaixamento</li></ul></div>
-      <div class="card"><span class="k"><span class="ponto v"></span>reprodutibilidade</span><h3>Semente fixa, o mesmo relatório</h3><ul class="topicos"><li>Duas execuções do filtro otimizado: as mesmas 813 operações</li><li>Os mesmos parâmetros escolhidos nos 48 ciclos</li></ul></div>
-      <div class="card"><span class="k"><span class="ponto a"></span>robustez · outras janelas de treino</span><h3>Relatar, não escolher</h3><ul class="topicos"><li><b>60 pregões:</b> fator de lucro 1,05 e recuperação 0,72</li><li><b>250 pregões:</b> fator de lucro 1,09 e recuperação 1,32</li></ul></div>
-      <div class="card"><span class="k"><span class="ponto a"></span>no repositório</span><h3>14 testes, um por pasta</h3><ul class="topicos"><li>Parâmetros, relatório do Testador, operações, ciclos e diário</li><li>Travas, lote, limites e parâmetros inválidos têm teste próprio</li></ul></div>
-    </div>
-    <div class="nota" style="margin-top:18px">As três janelas dão lucro com custos, mas só a de 90 pregões da proposta supera a regra sem filtro em fator de recuperação (1,40).</div>
-    <aside class="notas"><p>Antes de confiar nos números, conferimos o código contra o que já conhecíamos.</p><p>Primeiro, contra o robô do Trabalho 01. Com o modelo desligado e os parâmetros do Trabalho 01, saídas fixas em pontos, horários e travas, o robô novo tem de repetir o antigo. Rodamos os dois no mesmo símbolo e período e os relatórios coincidem: 383 operações, R$ 1.567,00, as mesmas compras e vendas e o mesmo rebaixamento. Se perguntarem por que não são as 533 operações da entrega do Trabalho 01: o contrato WINV26 venceu e saiu do cadastro da corretora, então usamos a cópia local, que cobre menos pregões.</p><p>Segundo, reprodutibilidade. Com a semente fixa, duas execuções do filtro otimizado deram as mesmas 813 operações e os mesmos parâmetros nos 48 ciclos.</p><p>Terceiro, robustez. Na proposta nos comprometemos a rodar janelas de 60 e de 250 pregões só para relatar, sem escolher a melhor depois. As duas dão lucro com custos, mas ficam abaixo da regra sem filtro em fator de recuperação: 0,72 e 1,32 contra 1,40. O resultado do filtro otimizado depende do tamanho da janela.</p><p>E tudo isso está no repositório: 14 testes, cada um na sua pasta, com os parâmetros, o relatório do Testador, os arquivos de operações e de ciclos e o diário.</p></aside>
   </section>
 
   <!-- 12 encerramento -->
@@ -545,8 +553,8 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
     <div style="max-width:600px">
       <div class="secao">Cata-vento Seletivo · <b>WIN$ · B3</b></div>
       <h1 style="font-size:4.6rem">Conclusões</h1>
-      <ul class="topicos"><li><b>Entregamos</b> o robô da proposta em um único arquivo MQL5, que treina e retreina sozinho dentro do MetaTrader 5.</li><li><b>O filtro reduz o risco:</b> fator de recuperação de 1,88, contra 1,40 da regra sem filtro, com custos e fora da amostra.</li><li><b>A otimização não se sustentou:</b> parâmetros fixos foram melhores, e o modelo aprendeu sobretudo o horário.</li><li><b>Próximo passo:</b> um rótulo que não trate como erro o lucro no encerramento.</li></ul>
-      <p class="lede" style="margin-top:26px"><b>Agradecemos a atenção.</b> Ficamos à disposição para as perguntas.</p>
+      <ul class="topicos"><li><b>Entrega:</b> robô em um único arquivo MQL5, com treinamento e retreinamento do modelo dentro do MetaTrader 5.</li><li><b>Gestão de risco:</b> stop e alvo em todas as ordens, limites diários de ganho e de perda e encerramento às 17:30.</li><li><b>Resultado:</b> com custos, o filtro eleva o fator de recuperação de 1,40 para 1,88 no modo otimizado e 2,25 no modo padrão.</li><li><b>Modelo:</b> AUC média de 0,68 fora da amostra; o horário do sinal é a variável de maior peso.</li></ul>
+      <p class="lede" style="margin-top:26px;max-width:none;text-align:left"><b>Agradecemos a atenção.</b><br>Ficamos à disposição para as perguntas.</p>
     </div>
     <aside class="notas"><p>Resumindo. Entregamos o robô da proposta em um único arquivo MQL5, que treina e retreina sozinho dentro do MetaTrader 5, com todos os parâmetros configuráveis, stop e alvo em toda ordem e as travas diárias.</p><p>No backtest de 2023 a outubro de 2026, sempre fora da amostra e com custos, o filtro reduz o risco: fator de recuperação de 1,88, contra 1,40 da regra sem filtro, com menos da metade do rebaixamento.</p><p>A hipótese se confirmou em parte. A otimização a cada ciclo não se sustentou fora da amostra, os parâmetros fixos foram melhores, e o modelo aprendeu sobretudo o horário do sinal.</p><p>O próximo passo que enxergamos é o rótulo: definir o acerto de um jeito que não trate como erro a operação que fecha com lucro no encerramento.</p><p>Agradecemos a atenção e ficamos à disposição para as perguntas.</p><p>Perguntas prováveis. O robô dá lucro? Dá, com margem fina: fator de lucro de 1,09 com custos. Por que o padrão foi melhor que o otimizado? Porque a escolha em 30 pregões de validação se ajusta ao ruído. O modelo prevê alguma coisa? A AUC fora da amostra é 0,68, mas quase toda vem do horário. Dá para treinar dentro do MT5? Sim, cerca de 4 segundos por ciclo. Como o robô opera o WIN$ na conta real? Os indicadores vêm do WIN$ e as ordens vão para o contrato vigente, informado num parâmetro.</p></aside>
   </section>
