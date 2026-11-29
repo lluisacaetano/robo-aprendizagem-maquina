@@ -280,7 +280,7 @@
   <!-- 02 o que foi entregue -->
   <section class="slide enx">
     <div class="secao">Entrega · <b>do proposto ao implementado</b></div>
-    <h2>O que propusemos virou um único robô em MQL5</h2>
+    <h2>Visão geral da entrega</h2>
     <div class="nums">
       <div><div class="v up">1</div><div class="l">arquivo .mq5, sem Python nem biblioteca externa</div></div>
       <div><div class="v">0</div><div class="l">erros e avisos na compilação</div></div>
@@ -304,7 +304,7 @@
   <!-- 03 estrategia -->
   <section class="slide folgada">
     <div class="secao">Estratégia · <b>indicadores e entrada</b></div>
-    <h2>A regra propõe. A floresta decide.</h2>
+    <h2>Regra de entrada e filtro por Random Forest</h2>
     <p class="lede">A regra é a do nosso Trabalho 01, mais permissiva de propósito (ADX ≥ 20, não 25): gera candidatos em excesso, e o modelo seleciona.</p>
     <div class="cols c-larga">
       <div class="card">
@@ -332,7 +332,7 @@
   <!-- 04 saidas e gestao de risco -->
   <section class="slide enx">
     <div class="secao">Estratégia · <b>saída e gestão de risco</b></div>
-    <h2>Toda ordem sai protegida, e o dia tem limite</h2>
+    <h2>Stop, alvo e limites diários</h2>
     <div class="cols c2">
       <div class="card">
         <span class="k">saídas · enviadas junto com a ordem</span>
@@ -364,7 +364,7 @@
   <!-- 05 tecnica de ML -->
   <section class="slide enx">
     <div class="secao">Aprendizado de máquina · <b>Random Forest dentro do MetaTrader 5</b></div>
-    <h2>O robô treina a própria floresta</h2>
+    <h2>Treinamento do modelo com a ALGLIB</h2>
     <div class="cols c2">
       <div class="card">
         <span class="k">o que o modelo vê e o que aprende</span>
@@ -390,8 +390,8 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
 
   <!-- 06 janela movel -->
   <section class="slide enx ampla">
-    <div class="secao">Arquitetura temporal · <b>janela móvel</b></div>
-    <h2>Um único backtest já é o teste fora da amostra</h2>
+    <div class="secao">Aprendizado de máquina · <b>walk-forward</b></div>
+    <h2>Janela móvel de treino, validação e operação</h2>
     <div class="fig" style="margin-top:24px">
       <svg viewBox="0 0 1110 196" aria-hidden="true">
         <g font-family="IBM Plex Mono" font-size="13">
@@ -415,7 +415,7 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
   <!-- 07 parametros -->
   <section class="slide enx">
     <div class="secao">Funcionamento · <b>parâmetros de entrada</b></div>
-    <h2>Tudo se ajusta sem tocar no código</h2>
+    <h2>Parâmetros configuráveis e modos de operação</h2>
     <div class="cols c-larga">
       <div class="card preenche">
         <span class="k">grupos de parâmetros · padrão entre parênteses</span>
@@ -443,7 +443,7 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
   <!-- 08 backtest -->
   <section class="slide enx">
     <div class="secao">Backtest · <b>relatório do Testador de Estratégias</b></div>
-    <h2>Três anos e dez meses, sempre fora da amostra</h2>
+    <h2>Backtest no WIN$, de 2023 a outubro de 2026</h2>
     <div class="nums">
       <div><div class="v up">R$ 6.562</div><div class="l">lucro líquido, sobre R$ 20 mil</div></div>
       <div><div class="v">1,15</div><div class="l">fator de lucro</div></div>
@@ -478,7 +478,7 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
   <!-- 09 comparacao -->
   <section class="slide enx resultados">
     <div class="secao">Resultados · <b>padrão × otimizado × sem filtro</b></div>
-    <h2>O filtro reduz o risco à metade e ganha menos em reais</h2>
+    <h2>Comparação entre parâmetros padrão e otimizados</h2>
     <div class="cols c2">
       <div class="card">
         <span class="k">resultado acumulado com custos · R$</span>
@@ -503,8 +503,8 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
 
   <!-- 10 hipotese e o que o modelo aprendeu -->
   <section class="slide enx resultados">
-    <div class="secao">Resultados · <b>a hipótese e o que o modelo aprendeu</b></div>
-    <h2>A hipótese se confirmou em parte</h2>
+    <div class="secao">Resultados · <b>análise do modelo</b></div>
+    <h2>Avaliação da hipótese e importância das variáveis</h2>
     <div class="cols c2">
       <div class="card">
         <span class="k">filtro supera a regra sem filtro em fator de recuperação?</span>
@@ -527,8 +527,8 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
 
   <!-- 11 conferencias -->
   <section class="slide enx janelas">
-    <div class="secao">Verificação · <b>antes de confiar no número</b></div>
-    <h2>Conferimos o código contra o que já conhecíamos</h2>
+    <div class="secao">Verificação · <b>conferências e testes funcionais</b></div>
+    <h2>Testes de verificação do robô</h2>
     <div class="cols c2" style="margin-top:22px;gap:18px">
       <div class="card no-verde"><span class="k"><span class="ponto v"></span>contra o robô do Trabalho 01</span><h3>383 operações nos dois, R$ 1.567,00 nos dois</h3><ul class="topicos"><li>Modelo desligado e parâmetros do Trabalho 01, mesmo símbolo e período</li><li>Mesmas compras e vendas, mesmo rebaixamento</li></ul></div>
       <div class="card"><span class="k"><span class="ponto v"></span>reprodutibilidade</span><h3>Semente fixa, o mesmo relatório</h3><ul class="topicos"><li>Duas execuções do filtro otimizado: as mesmas 813 operações</li><li>Os mesmos parâmetros escolhidos nos 48 ciclos</li></ul></div>
@@ -544,7 +544,7 @@ DFProcess(floresta, x, saida);  <span class="c">// saida[1] = P</span></pre>
     <svg class="arv" viewBox="0 0 560 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true" data-arvore="2" style="opacity:.8"></svg>
     <div style="max-width:600px">
       <div class="secao">Cata-vento Seletivo · <b>WIN$ · B3</b></div>
-      <h1 style="font-size:4.6rem">Em resumo</h1>
+      <h1 style="font-size:4.6rem">Conclusões</h1>
       <ul class="topicos"><li><b>Entregamos</b> o robô da proposta em um único arquivo MQL5, que treina e retreina sozinho dentro do MetaTrader 5.</li><li><b>O filtro reduz o risco:</b> fator de recuperação de 1,88, contra 1,40 da regra sem filtro, com custos e fora da amostra.</li><li><b>A otimização não se sustentou:</b> parâmetros fixos foram melhores, e o modelo aprendeu sobretudo o horário.</li><li><b>Próximo passo:</b> um rótulo que não trate como erro o lucro no encerramento.</li></ul>
       <p class="lede" style="margin-top:26px"><b>Agradecemos a atenção.</b> Ficamos à disposição para as perguntas.</p>
     </div>
